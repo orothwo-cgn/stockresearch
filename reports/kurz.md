@@ -1,9 +1,9 @@
-# Kurzfassung 30.11.2026 23:11
+# Kurzfassung 30.11.2026 23:41
 
 **Markt:** Nasdaq 100 +1,3 % (200T -3,7 %), S&P 500 +0,6 % (200T -0,2 %), DAX -0,3 % (200T +1,5 %)
 **Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 29 (Angst, Vorwoche 15), VIX 22,0
 **Zinsen:** US 10 Jahre 4,92 % (90T 4,93 %, 200T 4,62 %, Hoch 12 M 5,31 %), 30 Jahre 5,30 %, Kurve 10J−3M +0,78
-**Depot:** 329.022 € (+4.929 € heute), seit Kauf +56,2 %
+**Depot:** 329.039 € (+4.929 € heute), seit Kauf +56,2 %
 **Schwächste:** UTD THERAP. (DEL.) DL- -7,3 %, XPENG INC. SP.ADS/2 CL -4,2 %, Nemetschek SE -3,8 %, Dropbox Inc. -3,4 %
 **Stärkste:** CLOUDFLARE INC. A DL-, +11,8 %, Palo Alto Networks Inc +10,1 %, Zscaler Inc. +8,8 %, CROWDSTRIKE HLD. DL-,0 +8,3 %
 
@@ -41,6 +41,6 @@
 - Enphase Energy: 20,11 €, Zone 20,50 € (-1,9 %)
 - Enphase Energy: Kursziel −40 % vom Hoch = 43,40, Kurs 21,89 (-49,6 %)
 - Schneider Electric: 225,35 €, Zone 228,00 € (-1,2 %)
-- HSBC: 15,09 €, Zone 15,10 € (-0,0 %)
+- HSBC: 15,10 €, Zone 15,10 € (-0,0 %)
 
-Weitere Hinweise: 5 neu, 333 aktiv. Vollständig: reports/2026-11-30_2311.md
+Weitere Hinweise: 0 neu, 333 aktiv. Vollständig: reports/2026-11-30_2341.md
