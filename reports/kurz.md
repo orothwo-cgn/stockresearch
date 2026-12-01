@@ -1,9 +1,9 @@
-# Kurzfassung 02.12.2026 00:11
+# Kurzfassung 02.12.2026 00:41
 
 **Markt:** Nasdaq 100 +1,7 % (200T -2,1 %), S&P 500 +0,8 % (200T +0,6 %), DAX +0,8 % (200T +2,3 %)
 **Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 35 (Angst, Vorwoche 11), VIX 19,3
 **Zinsen:** US 10 Jahre 5,05 % (90T 4,93 %, 200T 4,63 %, Hoch 12 M 5,31 %), 30 Jahre 5,41 %, Kurve 10J−3M +0,85
-**Depot:** 332.127 € (+2.651 € heute), seit Kauf +57,7 %
+**Depot:** 332.131 € (+2.673 € heute), seit Kauf +57,7 %
 **Schwächste:** Okta Inc. -4,6 %, CAL-MAINE FOODS DL-,01 -4,5 %, JD.com Inc. -3,4 %, Sony Group Corp. -3,0 %
 **Stärkste:** QUANTA SVCS DL-,00001 +9,4 %, MONOLITHIC POWER DL-,0 +8,4 %, DATADOG INC. A DL-,000 +8,2 %, Vertiv Holdings Co. +7,9 %
 
@@ -39,4 +39,4 @@
 - Schneider Electric: 230,20 €, Zone 228,00 € (+1,0 %)
 - HSBC: 15,34 €, Zone 15,10 € (+1,6 %)
 
-Weitere Hinweise: 1 neu, 326 aktiv. Vollständig: reports/2026-12-02_0011.md
+Weitere Hinweise: 0 neu, 326 aktiv. Vollständig: reports/2026-12-02_0041.md
