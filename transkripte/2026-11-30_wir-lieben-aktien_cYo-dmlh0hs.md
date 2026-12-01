@@ -1,0 +1,11 @@
+# Gold crasht: DIESE Marke musst du jetzt kennen!
+
+- Kanal: Wir lieben Aktien
+- Quelle: Wir lieben Aktien
+- Datum: 30.11.2026
+- Link: https://www.youtube.com/watch?v=cYo-dmlh0hs
+- Ausgewertet: ja
+
+## Transkript
+
+Massiver Crash beim Goldkurs in diesem Jahr. Die Frage ist, sollte man jetzt halten, kaufen oder verkaufen? Gib mir 60 Sekunden Zeit, ich sage dir ganz genau, worauf es zu achten gilt. Schauen wir uns Gold mal an, dann haben wir seit dem Hoch hier eine Korrektur von ja fast 40 % gehabt. Und wenn wir jetzt aber mal ein bisschen rauszoomen, dann muss man natürlich so eine Korrektur auch im Vergleich oder in Relation zum letzten Impuls einordnen. Und das ist einfach eine Korrektur vom gesamten Impuls seit 2022, die einen Bruchteil von diesem Impuls wettmacht. Das ist völlig in Ordnung. Wir sehen auch die letzte größere Korrektur war hier und Gold macht tatsächlich gerne immer mal wieder auch so längere Korrekturen. Das Problem bei Gold ist nur immer, dass es sehr empfänglich dafür ist, dass hier oben dann Weltuntergangsstimmung erzeugt wird und alle flüchten in Gold und so weiter. Das klingt immer alles nett, am Ende bleibt es aber immer wieder dasselbe. So, schauen wir uns Gold mal an, haben wir hier die Unterstützung nicht gehalten, da unter war gar keine Unterstützung. Entsprechend sind wir schnell durchgerasselt und jetzt sind wir hier auf dem wichtigen Niveau, welches im optimal verhält, also 3200 bis 3400 US-Dollar. Wir haben das Niveau auch das erste Mal getestet, prompt eine Reaktion bekommen. Da soll noch mal einer sagen, technische Analyse funktioniert nicht. Ganz klare Reaktion auf dieses Niveau. Mein Optimal Case wäre jetzt längere Bodenbildung, bitte hier ein bisschen seitwärts laufen, dass wir das Niveau auch annehmen, ähnlich wie wir es hier mit dem Boden gemacht haben, der zumindest für diesen temporären Impuls gesorgt hat. Und dann, wenn der erste Impuls zur Oberseite kommt, werden wir mit hoher Wahrscheinlichkeit hier scheitern. Die Frage ist dann, wie geht's weiter? Korrigieren wir langsam und kriegen den nächsten Impuls oder verkaufen wir schnell wieder ab? Das ist genau der Unterschied zwischen Trendwechsel und einfach nur einer Aufwärtskorrektur. Das werden wir dann bewerten, wenn es soweit ist. Ich halte euch dazu auf jeden Fall auf dem Laufenden, also folgt mir, um die Videos nicht zu verpassen.
