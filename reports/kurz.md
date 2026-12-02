@@ -1,9 +1,9 @@
-# Kurzfassung 02.12.2026 22:41
+# Kurzfassung 02.12.2026 23:11
 
 **Markt:** Nasdaq 100 -0,6 % (200T -2,7 %), S&P 500 -0,0 % (200T +0,5 %), DAX +0,9 % (200T +3,2 %)
 **Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 32 (Angst, Vorwoche 21), VIX 18,4
 **Zinsen:** US 10 Jahre 5,08 % (90T 4,94 %, 200T 4,63 %, Hoch 12 M 5,31 %), 30 Jahre 5,43 %, Kurve 10J−3M +0,86
-**Depot:** 334.944 € (+2.443 € heute), seit Kauf +59,0 %
+**Depot:** 334.967 € (+2.443 € heute), seit Kauf +59,0 %
 **Schwächste:** XPENG INC. SP.ADS/2 CL -5,4 %, Lam Research Corp. -3,9 %, MONOLITHIC POWER DL-,0 -3,8 %, Nu Holdings Ltd. -3,1 %
 **Stärkste:** ARGENX SE EO -,10 +16,7 %, QUANTA SVCS DL-,00001 +4,2 %, Vertex Pharmaceuticals +3,9 %, IQVIA HLDGS DL-,01 +3,5 %
 
@@ -37,4 +37,4 @@
 - Schneider Electric: 232,95 €, Zone 228,00 € (+2,2 %)
 - HSBC: 15,53 €, Zone 15,10 € (+2,8 %)
 
-Weitere Hinweise: 0 neu, 315 aktiv. Vollständig: reports/2026-12-02_2241.md
+Weitere Hinweise: 0 neu, 315 aktiv. Vollständig: reports/2026-12-02_2311.md
