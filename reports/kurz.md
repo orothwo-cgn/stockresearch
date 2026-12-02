@@ -1,11 +1,11 @@
-# Kurzfassung 02.12.2026 05:59
+# Kurzfassung 02.12.2026 09:31
 
-**Markt:** Nasdaq 100 +1,7 % (200T -2,1 %), S&P 500 +0,8 % (200T +0,6 %), DAX +0,7 % (200T +2,2 %)
-**Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 35 (Angst, Vorwoche 11), VIX 19,3
+**Markt:** Nasdaq 100 +1,7 % (200T -2,1 %), S&P 500 +0,8 % (200T +0,6 %), DAX +0,1 % (200T +2,4 %)
+**Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 31 (Angst, Vorwoche 21), VIX 19,9
 **Zinsen:** US 10 Jahre 5,05 % (90T 4,93 %, 200T 4,63 %, Hoch 12 M 5,31 %), 30 Jahre 5,41 %, Kurve 10J−3M +0,85
-**Depot:** 332.083 € (+2.767 € heute), seit Kauf +57,7 %
+**Depot:** 332.402 € (+2.336 € heute), seit Kauf +57,8 %
 **Schwächste:** Okta Inc. -4,6 %, CAL-MAINE FOODS DL-,01 -4,5 %, INTUITIVE SURGIC. DL-, -2,9 %, Incyte Corp. -2,5 %
-**Stärkste:** QUANTA SVCS DL-,00001 +9,4 %, MONOLITHIC POWER DL-,0 +8,4 %, DATADOG INC. A DL-,000 +8,2 %, Vertiv Holdings Co. +7,9 %
+**Stärkste:** ARGENX SE EO -,10 +13,0 %, QUANTA SVCS DL-,00001 +9,4 %, MONOLITHIC POWER DL-,0 +8,4 %, DATADOG INC. A DL-,000 +8,2 %
 
 **Wichtig heute:**
 - nichts
@@ -30,13 +30,13 @@
 - Astera Labs: Kursziel −50 % vom Hoch = 241,51, Kurs 226,33 (-6,3 %)
 - Marvell Technology: 141,42 €, Zone 198,00 € (-28,6 %)
 - Marvell Technology: Kursziel −40 % vom Hoch = 189,77, Kurs 153,67 (-19,0 %)
-- Hermès: 1.274,50 €, Zone 1.250,00 € (+2,0 %)
-- Hermès: Kursziel −40 % vom Hoch = 1.330,59, Kurs 1.274,50 (-4,2 %)
+- Hermès: 1.281,00 €, Zone 1.250,00 € (+2,5 %)
+- Hermès: Kursziel −40 % vom Hoch = 1.330,59, Kurs 1.281,00 (-3,7 %)
 - First Solar: 143,25 €, Zone 141,00 € (+1,6 %)
 - First Solar: Kursziel −40 % vom Hoch = 190,95, Kurs 155,66 (-18,5 %)
 - Enphase Energy: 20,81 €, Zone 20,50 € (+1,5 %)
 - Enphase Energy: Kursziel −40 % vom Hoch = 43,40, Kurs 22,61 (-47,9 %)
-- Schneider Electric: 230,20 €, Zone 228,00 € (+1,0 %)
-- HSBC: 15,34 €, Zone 15,10 € (+1,6 %)
+- Schneider Electric: 231,10 €, Zone 228,00 € (+1,4 %)
+- HSBC: 15,35 €, Zone 15,10 € (+1,6 %)
 
-Weitere Hinweise: 0 neu, 325 aktiv. Vollständig: reports/2026-12-02_0559.md
+Weitere Hinweise: 5 neu, 330 aktiv. Vollständig: reports/2026-12-02_0931.md
