@@ -1,0 +1,11 @@
+# NVIDIA: Warum ich jetzt NICHT kaufe
+
+- Kanal: Wir lieben Aktien
+- Quelle: Wir lieben Aktien
+- Datum: 02.12.2026
+- Link: https://www.youtube.com/watch?v=4HVuGbtSuuQ
+- Ausgewertet: ja
+
+## Transkript
+
+Die Nvidia Aktie hat seit dem Hoch 50% an Wert verloren und jetzt scheint sie sich zu stabilisieren. Ist das jetzt also eine richtig gute Kaufchance? Gib mir 60 Sekunden Zeit. Ich sag dir ganz genau, auf was es zu achten geht. Schauen wir uns den Nvidia erstmal langfristig an. Da muss man sagen, ist die Aktien im gesunden Aufwärtstrend und sie macht ja auch immer wieder Korrekturen in einem solchen Ausmaß wie aktuell. Das ist also nichts völlig untypisches. Ansonsten haben wir diese Woche sehr viele spannende News. Eigentlich sollte bis 4. Dezember der 10Q Bericht rauskommen. Die SCC ist ja immer noch im Haus. Mal schauen, ob sie das in der Regelzeit schaffen. Jenson Wang ist bei der Anhörung. Mal schauen, was da so ist. Es ist insgesamt viel Unsicherheit in der Aktie. Was wir aber sagen können, ist wir haben unter uns hier eine sehr, sehr starke Unterstützungszone hier so in diesem Bereich und hier ist auch eine Umkehr wahrscheinlich. Allerdings ist das alles noch recht wacklig. Wer also einen sicheren Play sucht mit einer schönen Bodenbildung, der ist mit den Nvidia sowieso bei der falschen Aktie. Also, der ist an der falschen Stelle. Ansonsten wäre der kurzige Aussuch über 172 US-Dollar wichtig. Da drüber liegt zwar direkt hier auch dieser gesamte Widerstandsbereich, aber wenn der gelingen sollte, dann haben wir einen neuen kurzfristigen Aufwärtstrend. Wenn wir uns hier kurzfristig jetzt weiter stabilisieren und zur Oberseite durchpreschen, dann ist eben auch mit neuem Aufwärtsdruck in Richtung der Hochs zu rechnen. Aber ich persönlich ziehe definitiv andere Aktien vor, die ich besser einschätzen kann. Beispielsweise BE Semiconductor wäre so ein Play aus dem Halleiterbereich. Die Aktie macht hier eine viele schönere Bodenbildung. Wir haben eine viel schönere Unterstützungszone. Können das viel besser einschätzen, was sie hier macht. Das heißt nicht, dass BE Semikondakte jetzt zwangsläufig steigen muss und Nvidia fallen muss. Das heißt nur, dass ich die besser einschätzen kann, deswegen die z.B. vorziehen würde. Ich halte euch zu Nvidia auf jeden Fall auf dem Laufenden. Also folgt mir, um Updates nicht zu verpassen.
