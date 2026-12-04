@@ -1,11 +1,11 @@
 {
  "fenster_tage": 30,
- "videos": 533,
+ "videos": 541,
  "titel": [
   {
    "ticker": "NVDA",
    "name": "Nvidia",
-   "anzahl": 112,
+   "anzahl": 113,
    "kanaele": [
     "ALWAYS AHEAD (François Bloch / payOFF The Week)",
     "Beating Beta",
@@ -14,16 +14,24 @@
     "Wir lieben Aktien",
     "aktienlust"
    ],
-   "hauptthema": 89,
+   "hauptthema": 90,
    "tendenzen": {
+    "meiden": 2,
     "kaufen": 12,
     "neutral": 24,
     "beobachten": 67,
     "halten": 7,
-    "meiden": 1,
     "nachkaufen": 1
    },
    "letzte": [
+    {
+     "datum": "2026-12-03",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "meiden",
+     "these": "Aussagen im Zusammenhang mit Chips, die nach China gelangten, und die Gefahr weiterer Nachrichten, dazu bei Wegfall des Chinageschäfts sinkende Margen; die Aktie ist mit 16er KGV nicht teuer, aber im Vergleich zu Alternativen wie BE Semiconductor derzeit der unattraktivste Kandidat.",
+     "kaufzone_oder_ziel": "Interessanter nach Test oder Ausweitung der Tiefs und längerer Bodenbildung mit mehr Volumen unter dem Kurs",
+     "titel": "8 Aktien im Check: NVIDIA und Cybersecurity Aktien JETZT kaufen?"
+    },
     {
      "datum": "2026-12-02",
      "kanal": "aktienlust",
@@ -47,14 +55,6 @@
      "these": "Langfristig gesunder Aufwärtstrend, starke Unterstützungszone und mögliche Umkehr, aber viel Unsicherheit; wer einen sicheren Play mit sauberer Bodenbildung sucht, ist hier falsch. Er bevorzugt andere Aktien.",
      "kaufzone_oder_ziel": "Kurzfristiger Ausbruch über 172 US-Dollar wäre wichtig",
      "titel": "NVIDIA: Warum ich jetzt NICHT kaufe"
-    },
-    {
-     "datum": "2026-12-02",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "Korrektur noch nicht abgeschlossen und kann tiefer gehen, keine nachhaltige Stabilisierung, Termine machen die Aktie volatil; der Sprecher hält sich raus und schaut sich lieber andere Aktien an.",
-     "kaufzone_oder_ziel": "Unterstützung bei 115 bis 120 $ (wird unter 140 $ relevant); Widerstandszone bis 172 $, darüber kurzfristiger Aufwärtstrend",
-     "titel": "NVIDIA Aktie: Ist JETZT der Einstieg?"
     }
    ]
   },
@@ -114,7 +114,7 @@
   {
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "anzahl": 49,
+   "anzahl": 50,
    "kanaele": [
     "Beating Beta",
     "InvestIngenieur",
@@ -122,15 +122,23 @@
     "Wir lieben Aktien",
     "aktienlust"
    ],
-   "hauptthema": 24,
+   "hauptthema": 25,
    "tendenzen": {
-    "kaufen": 22,
+    "kaufen": 23,
     "halten": 4,
     "neutral": 5,
     "beobachten": 12,
     "nachkaufen": 6
    },
    "letzte": [
+    {
+     "datum": "2026-12-03",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "kaufen",
+     "these": "Gemini holt Marktanteile und ist bei den Frontier-Modellen vorn dabei; man bekomme viel Unternehmen zu einem nicht allzu teuren Preis.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Ist Google die BESTE KI-Aktie?"
+    },
     {
      "datum": "2026-12-02",
      "kanal": "aktienlust",
@@ -154,14 +162,6 @@
      "these": "Für den Sprecher eine Top-Aktie.",
      "kaufzone_oder_ziel": null,
      "titel": "19 Jahre alt: Ich bewerte sein Aktiendepot!"
-    },
-    {
-     "datum": "2026-12-01",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "kaufen",
-     "these": "Auf spannendem Niveau, nachdem die großen Titel zuletzt hinter den Nebenwerten zurückblieben.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Der HEIMLICHE Bärenmarkt, den kaum einer sieht!"
     }
    ]
   },
@@ -326,7 +326,7 @@
   {
    "ticker": "BTC-USD",
    "name": "Bitcoin",
-   "anzahl": 7,
+   "anzahl": 6,
    "kanaele": [
     "Beating Beta",
     "Tim Schäfer",
@@ -337,8 +337,7 @@
    "tendenzen": {
     "halten": 2,
     "beobachten": 2,
-    "meiden": 2,
-    "kaufen": 1
+    "meiden": 2
    },
    "letzte": [
     {
@@ -475,6 +474,57 @@
      "these": "Würde er Kraft Heinz vorziehen.",
      "kaufzone_oder_ziel": null,
      "titel": "Dividenden-Depot im Check: SO kommt regelmäßig Geld rein! 💸"
+    }
+   ]
+  },
+  {
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "anzahl": 7,
+   "kanaele": [
+    "ALWAYS AHEAD (François Bloch / payOFF The Week)",
+    "Beating Beta",
+    "Wir lieben Aktien",
+    "aktienlust"
+   ],
+   "hauptthema": 3,
+   "tendenzen": {
+    "halten": 1,
+    "meiden": 1,
+    "kaufen": 5
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-03",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "halten",
+     "these": "Cybersecurity ist wichtig wie nie, aber mit einem Kurs-Umsatz-Verhältnis von etwa 40 ist die Aktie hoch bewertet und der Aufwärtstrend noch kurz; die Zcaler-Übernahme per Aktien hält er für gut rechtfertigbar, die Aktie sei ein typischer Halte-Kandidat.",
+     "kaufzone_oder_ziel": null,
+     "titel": "8 Aktien im Check: NVIDIA und Cybersecurity Aktien JETZT kaufen?"
+    },
+    {
+     "datum": "2026-12-01",
+     "kanal": "ALWAYS AHEAD (François Bloch / payOFF The Week)",
+     "tendenz": "meiden",
+     "these": "Im Tiefflug; der Zukauf von ZScaler (im Transkript 'ZS') sei aus seiner Sicht zu teuer gewesen.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Nvidia jetzt kaufen? (22 Top-Aktien mit François Bloch)"
+    },
+    {
+     "datum": "2026-11-23",
+     "kanal": "aktienlust",
+     "tendenz": "kaufen",
+     "these": "Kurs fällt rund 10 % wegen der angekündigten Übernahme von Zscaler (Aktientausch, über 43 Mrd. USD, 34 % Aufschlag); der Sprecher findet die Übernahme strategisch sinnvoll, gut zusammenpassend und rät Zscaler-Haltern eher, in CrowdStrike zu wechseln.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Nvidia-Comeback von Jensen Huang – ist das die Kehrtwende an der Börse?"
+    },
+    {
+     "datum": "2026-11-22",
+     "kanal": "aktienlust",
+     "tendenz": "kaufen",
+     "these": "Spezialist für intelligente Hacker-Abwehr und Endgerätesicherheit mit Cloud-Plattform und KI-Assistent; Umsatz +26 % auf 1,47 Mrd. USD, wiederkehrende Erlöse +25 %; je raffinierter die Angriffe, desto mehr Nachfrage, 'Must-have-Aktie'.",
+     "kaufzone_oder_ziel": "Basisinvestment, Einstieg in Tranchen über 2 bis 3 Jahre",
+     "titel": "Hacker-Gefahr steigt: Meine Top 7 Cybersecurity-Aktien!"
     }
    ]
   },
@@ -837,9 +887,61 @@
    ]
   },
   {
+   "ticker": "ASML.AS",
+   "name": "ASML",
+   "anzahl": 14,
+   "kanaele": [
+    "Beating Beta",
+    "Wir lieben Aktien",
+    "aktienlust"
+   ],
+   "hauptthema": 4,
+   "tendenzen": {
+    "beobachten": 4,
+    "neutral": 3,
+    "halten": 2,
+    "kaufen": 4,
+    "nachkaufen": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-03",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Langfristiger Dauerläufer, der sich in Korrekturen gut nachkaufen lässt und bewertungsmäßig günstig ist; die aktuelle Korrektur ist aber im Vergleich zu früheren relativ klein, daher Einstieg bei Stabilisierung und Ausbruch.",
+     "kaufzone_oder_ziel": "Am liebsten im Bereich 900 bis 1000 (Euro); alternativ nach Stabilisierung, Test der Tiefs und Ausbruch nach oben",
+     "titel": "ASML so günstig wie lange nicht – Chance des Jahres?"
+    },
+    {
+     "datum": "2026-12-02",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "neutral",
+     "these": "ASML erzielt rund 55 % des Umsatzes in China und Taiwan zusammen und ist damit stark vom Konflikt abhängig.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Dieser Crash PULVERISIERT dein Depot!"
+    },
+    {
+     "datum": "2026-12-02",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Langfristig intakter Aufwärtstrend, die aktuelle Korrektur ist aber im Vergleich zu früheren noch nicht lang genug und kann sich verlängern; derzeit fehlt die charttechnische Struktur für ein Kaufsignal.",
+     "kaufzone_oder_ziel": "Sichere Kaufchance bei 900 bis 1000 € oder nach Ausbruch aus einer Seitwärtsphase nach oben",
+     "titel": "ASML Aktie nach dem Absturz: Jetzt die Chance?"
+    },
+    {
+     "datum": "2026-12-02",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "neutral",
+     "these": "ASML baut die Maschinen für die Chipfertigung.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Warum die ganze Chipwelt an Taiwan hängt"
+    }
+   ]
+  },
+  {
    "ticker": "INTC",
    "name": "Intel",
-   "anzahl": 12,
+   "anzahl": 11,
    "kanaele": [
     "Tim Schäfer",
     "Wir lieben Aktien",
@@ -850,7 +952,7 @@
     "beobachten": 1,
     "meiden": 4,
     "halten": 3,
-    "neutral": 3,
+    "neutral": 2,
     "kaufen": 1
    },
    "letzte": [
@@ -885,6 +987,55 @@
      "these": "War zwischenzeitlich viel zu teuer, nun zurecht gefallen; technisches Erholungspotenzial von 50 bis 60 %.",
      "kaufzone_oder_ziel": null,
      "titel": "Nvidia nach den Zahlen: SO geht's jetzt weiter!"
+    }
+   ]
+  },
+  {
+   "ticker": "FTNT",
+   "name": "Fortinet",
+   "anzahl": 6,
+   "kanaele": [
+    "ALWAYS AHEAD (François Bloch / payOFF The Week)",
+    "Wir lieben Aktien",
+    "aktienlust"
+   ],
+   "hauptthema": 4,
+   "tendenzen": {
+    "beobachten": 2,
+    "kaufen": 4
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-03",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Die Korrektur nach den Zahlen läuft schon; bei einer weiteren Ausweitung nach unten (KGV dann etwa 30, auf Basis der Erwartungen 20 bis 25) wäre es ein sehr guter Deal, jetzt aber noch nicht kaufen.",
+     "kaufzone_oder_ziel": "Kauf erst bei Rückkehr in die alte Allzeithoch-Region nach einem zweiten Abwärtsimpuls",
+     "titel": "8 Aktien im Check: NVIDIA und Cybersecurity Aktien JETZT kaufen?"
+    },
+    {
+     "datum": "2026-12-01",
+     "kanal": "ALWAYS AHEAD (François Bloch / payOFF The Week)",
+     "tendenz": "kaufen",
+     "these": "Cybersicherheit, KGV relativ günstig, Wachstumsstory intakt, weniger China-Risiko als Chipwerte; im Sektor setzt er selektiv nur auf Fortinet. Hinweis auf gedeckte Calls, da es schnell nach unten gehen kann.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Nvidia jetzt kaufen? (22 Top-Aktien mit François Bloch)"
+    },
+    {
+     "datum": "2026-11-22",
+     "kanal": "aktienlust",
+     "tendenz": "kaufen",
+     "these": "Nach Zahlen von rund 210 USD fast halbiert und stabilisiert sich; hochprofitabel, führend bei Netzwerksicherheit mit eigenen Sicherheitschips (Umsatz +20 % auf 2,08 Mrd. USD, operative Marge 34 %, FCF 865 Mio. USD), stetiges Wachstum; auf dem aktuellen Niveau spannender Einstieg.",
+     "kaufzone_oder_ziel": "Einstieg auf aktuellem Niveau, Basisinvestment, in Tranchen",
+     "titel": "Hacker-Gefahr steigt: Meine Top 7 Cybersecurity-Aktien!"
+    },
+    {
+     "datum": "2026-11-13",
+     "kanal": "aktienlust",
+     "tendenz": "kaufen",
+     "these": "Cybersecurity als Megatrend, Kandidat für die Aktienrente des Sprechers; Palo Alto und CrowdStrike sind ihm zu teuer.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Cisco-Zahlen & Nvidia-Beben – Nvidia braucht neuen Visionär!"
     }
    ]
   },
@@ -935,58 +1086,6 @@
      "these": "Saubere, gut einschätzbare Trendstruktur, als Alternative zu AMD genannt.",
      "kaufzone_oder_ziel": null,
      "titel": "8 AKTIEN IM CHECK: Welche Aktien würde ich JETZT kaufen?"
-    }
-   ]
-  },
-  {
-   "ticker": "ASML.AS",
-   "name": "ASML",
-   "anzahl": 13,
-   "kanaele": [
-    "Beating Beta",
-    "Wir lieben Aktien",
-    "aktienlust"
-   ],
-   "hauptthema": 3,
-   "tendenzen": {
-    "beobachten": 3,
-    "neutral": 3,
-    "halten": 2,
-    "kaufen": 4,
-    "nachkaufen": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-02",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Langfristig intakter Aufwärtstrend, die aktuelle Korrektur ist aber im Vergleich zu früheren noch nicht lang genug und kann sich verlängern; derzeit fehlt die charttechnische Struktur für ein Kaufsignal.",
-     "kaufzone_oder_ziel": "Sichere Kaufchance bei 900 bis 1000 € oder nach Ausbruch aus einer Seitwärtsphase nach oben",
-     "titel": "ASML Aktie nach dem Absturz: Jetzt die Chance?"
-    },
-    {
-     "datum": "2026-12-02",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "ASML erzielt rund 55 % des Umsatzes in China und Taiwan zusammen und ist damit stark vom Konflikt abhängig.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Dieser Crash PULVERISIERT dein Depot!"
-    },
-    {
-     "datum": "2026-12-02",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "ASML baut die Maschinen für die Chipfertigung.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Warum die ganze Chipwelt an Taiwan hängt"
-    },
-    {
-     "datum": "2026-11-30",
-     "kanal": "aktienlust",
-     "tendenz": "neutral",
-     "these": "Auf die Frage, ob die Korrektur zu Ende ist, sagt Jürgen, das sei kaum zu beantworten; im Halbleiterbereich sieht er in den nächsten vier bis fünf Jahren Swing-Chancen (in Tiefen einsteigen, in Höhen Gewinne mitnehmen).",
-     "kaufzone_oder_ziel": null,
-     "titel": "Letzte Chance für die Weihnachtsrally: Nvidia und Fed im Fokus!"
     }
    ]
   },
@@ -1092,56 +1191,6 @@
    ]
   },
   {
-   "ticker": "MSTR",
-   "name": "Strategy (MicroStrategy)",
-   "anzahl": 6,
-   "kanaele": [
-    "Beating Beta",
-    "Wir lieben Aktien",
-    "aktienlust"
-   ],
-   "hauptthema": 3,
-   "tendenzen": {
-    "neutral": 2,
-    "halten": 3,
-    "beobachten": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-11-30",
-     "kanal": "aktienlust",
-     "tendenz": "neutral",
-     "these": "Jürgen sagt, Strategy sei einfach eine Bitcoin-Wette; man könne Bitcoin oder Strategy kaufen, der MSCI-Ausschluss sei daher irrelevant, der Bitcoin-Chart entscheide.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Letzte Chance für die Weihnachtsrally: Nvidia und Fed im Fokus!"
-    },
-    {
-     "datum": "2026-11-30",
-     "kanal": "Beating Beta",
-     "tendenz": "halten",
-     "these": "Strategy muss aus den MSCI-Indizes, was nicht heißt, dass sie Bitcoin verkaufen muss; die Aktie ist aktuell weniger wert als die gehaltenen Bitcoin (Abschlag, kleiner Hebel nach oben); er ist vorsichtig, erst nach dem Durchstehen könnte es wieder hochgehen, bis dahin nur kleine Sparpläne.",
-     "kaufzone_oder_ziel": null,
-     "titel": "HEUTE Bitcoins letzter Crash? Strategy fliegt jetzt aus dem MSCI World"
-    },
-    {
-     "datum": "2026-11-27",
-     "kanal": "Beating Beta",
-     "tendenz": "beobachten",
-     "these": "MSCI will Firmen, die nur Kryptowerte halten, zum 30. November aus dem Index werfen; das könne bis dahin Verkaufsdruck auf die Aktie und den Bitcoin ausüben, man solle abwarten und vorsichtig sein.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Warum fällt Bitcoin so stark?"
-    },
-    {
-     "datum": "2026-11-25",
-     "kanal": "Beating Beta",
-     "tendenz": "neutral",
-     "these": "MSCI will Kryptoaktien wie MicroStrategy zum 30. November aus den Indizes entfernen, was Verkaufsdruck auf die Aktie und auf Bitcoin auslösen könnte; der Sprecher rät zur Vorsicht.",
-     "kaufzone_oder_ziel": null,
-     "titel": "DAS ENDE DES BITCOIN? Was Anleger jetzt zu Kryptowährungen wissen müssen"
-    }
-   ]
-  },
-  {
    "ticker": "SAP.DE",
    "name": "SAP",
    "anzahl": 6,
@@ -1238,55 +1287,6 @@
      "these": "Starkes Quartal und Ausblick, erstmals mehr Umsatz im kommerziellen Bereich als bei Behörden, Partnerschaft mit Nvidia; Rapold ist seit über 10 Jahren dabei und hat bei Rückgängen zugekauft, rechnet aber mit starken Schwankungen.",
      "kaufzone_oder_ziel": null,
      "titel": "KI-Crash und Anthropic-Börsengang: Das sind die Profiteure!"
-    }
-   ]
-  },
-  {
-   "ticker": "FTNT",
-   "name": "Fortinet",
-   "anzahl": 5,
-   "kanaele": [
-    "ALWAYS AHEAD (François Bloch / payOFF The Week)",
-    "Wir lieben Aktien",
-    "aktienlust"
-   ],
-   "hauptthema": 3,
-   "tendenzen": {
-    "kaufen": 4,
-    "beobachten": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-01",
-     "kanal": "ALWAYS AHEAD (François Bloch / payOFF The Week)",
-     "tendenz": "kaufen",
-     "these": "Cybersicherheit, KGV relativ günstig, Wachstumsstory intakt, weniger China-Risiko als Chipwerte; im Sektor setzt er selektiv nur auf Fortinet. Hinweis auf gedeckte Calls, da es schnell nach unten gehen kann.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Nvidia jetzt kaufen? (22 Top-Aktien mit François Bloch)"
-    },
-    {
-     "datum": "2026-11-22",
-     "kanal": "aktienlust",
-     "tendenz": "kaufen",
-     "these": "Nach Zahlen von rund 210 USD fast halbiert und stabilisiert sich; hochprofitabel, führend bei Netzwerksicherheit mit eigenen Sicherheitschips (Umsatz +20 % auf 2,08 Mrd. USD, operative Marge 34 %, FCF 865 Mio. USD), stetiges Wachstum; auf dem aktuellen Niveau spannender Einstieg.",
-     "kaufzone_oder_ziel": "Einstieg auf aktuellem Niveau, Basisinvestment, in Tranchen",
-     "titel": "Hacker-Gefahr steigt: Meine Top 7 Cybersecurity-Aktien!"
-    },
-    {
-     "datum": "2026-11-13",
-     "kanal": "aktienlust",
-     "tendenz": "kaufen",
-     "these": "Cybersecurity als Megatrend, Kandidat für die Aktienrente des Sprechers; Palo Alto und CrowdStrike sind ihm zu teuer.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Cisco-Zahlen & Nvidia-Beben – Nvidia braucht neuen Visionär!"
-    },
-    {
-     "datum": "2026-11-11",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Langfristiger Dauerläufer, Korrektur gehört dazu; Aktie läuft auf Unterstützungsniveau zu, daher abwarten.",
-     "kaufzone_oder_ziel": "Auf der Lauer bei ca. 100 USD",
-     "titel": "Nasdaq-Crash: Diese 3 Aktien würde ich mir JETZT ansehen!"
     }
    ]
   },
@@ -1444,51 +1444,52 @@
    ]
   },
   {
-   "ticker": "CRWD",
-   "name": "CrowdStrike",
-   "anzahl": 6,
+   "ticker": "MSTR",
+   "name": "Strategy (MicroStrategy)",
+   "anzahl": 5,
    "kanaele": [
-    "ALWAYS AHEAD (François Bloch / payOFF The Week)",
     "Beating Beta",
+    "Wir lieben Aktien",
     "aktienlust"
    ],
    "hauptthema": 2,
    "tendenzen": {
-    "meiden": 1,
-    "kaufen": 5
+    "neutral": 2,
+    "halten": 2,
+    "beobachten": 1
    },
    "letzte": [
     {
-     "datum": "2026-12-01",
-     "kanal": "ALWAYS AHEAD (François Bloch / payOFF The Week)",
-     "tendenz": "meiden",
-     "these": "Im Tiefflug; der Zukauf von ZScaler (im Transkript 'ZS') sei aus seiner Sicht zu teuer gewesen.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Nvidia jetzt kaufen? (22 Top-Aktien mit François Bloch)"
-    },
-    {
-     "datum": "2026-11-23",
+     "datum": "2026-11-30",
      "kanal": "aktienlust",
-     "tendenz": "kaufen",
-     "these": "Kurs fällt rund 10 % wegen der angekündigten Übernahme von Zscaler (Aktientausch, über 43 Mrd. USD, 34 % Aufschlag); der Sprecher findet die Übernahme strategisch sinnvoll, gut zusammenpassend und rät Zscaler-Haltern eher, in CrowdStrike zu wechseln.",
+     "tendenz": "neutral",
+     "these": "Jürgen sagt, Strategy sei einfach eine Bitcoin-Wette; man könne Bitcoin oder Strategy kaufen, der MSCI-Ausschluss sei daher irrelevant, der Bitcoin-Chart entscheide.",
      "kaufzone_oder_ziel": null,
-     "titel": "Nvidia-Comeback von Jensen Huang – ist das die Kehrtwende an der Börse?"
+     "titel": "Letzte Chance für die Weihnachtsrally: Nvidia und Fed im Fokus!"
     },
     {
-     "datum": "2026-11-22",
-     "kanal": "aktienlust",
-     "tendenz": "kaufen",
-     "these": "Spezialist für intelligente Hacker-Abwehr und Endgerätesicherheit mit Cloud-Plattform und KI-Assistent; Umsatz +26 % auf 1,47 Mrd. USD, wiederkehrende Erlöse +25 %; je raffinierter die Angriffe, desto mehr Nachfrage, 'Must-have-Aktie'.",
-     "kaufzone_oder_ziel": "Basisinvestment, Einstieg in Tranchen über 2 bis 3 Jahre",
-     "titel": "Hacker-Gefahr steigt: Meine Top 7 Cybersecurity-Aktien!"
-    },
-    {
-     "datum": "2026-11-22",
+     "datum": "2026-11-30",
      "kanal": "Beating Beta",
-     "tendenz": "kaufen",
-     "these": "Cybersecurity zu Unrecht von der Anthropic-Sorge abgestraft; Anthropic setzt die Software selbst ein. Rappold investiert über einen Cyber-Security-Index mit 15 Werten, nicht in Einzelwerte.",
+     "tendenz": "halten",
+     "these": "Strategy muss aus den MSCI-Indizes, was nicht heißt, dass sie Bitcoin verkaufen muss; die Aktie ist aktuell weniger wert als die gehaltenen Bitcoin (Abschlag, kleiner Hebel nach oben); er ist vorsichtig, erst nach dem Durchstehen könnte es wieder hochgehen, bis dahin nur kleine Sparpläne.",
      "kaufzone_oder_ziel": null,
-     "titel": "BÖRSEN-CRASH: Diese Aktien kauft Tech-Millionär Thomas Rappold jetzt massiv zu"
+     "titel": "HEUTE Bitcoins letzter Crash? Strategy fliegt jetzt aus dem MSCI World"
+    },
+    {
+     "datum": "2026-11-27",
+     "kanal": "Beating Beta",
+     "tendenz": "beobachten",
+     "these": "MSCI will Firmen, die nur Kryptowerte halten, zum 30. November aus dem Index werfen; das könne bis dahin Verkaufsdruck auf die Aktie und den Bitcoin ausüben, man solle abwarten und vorsichtig sein.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Warum fällt Bitcoin so stark?"
+    },
+    {
+     "datum": "2026-11-25",
+     "kanal": "Beating Beta",
+     "tendenz": "neutral",
+     "these": "MSCI will Kryptoaktien wie MicroStrategy zum 30. November aus den Indizes entfernen, was Verkaufsdruck auf die Aktie und auf Bitcoin auslösen könnte; der Sprecher rät zur Vorsicht.",
+     "kaufzone_oder_ziel": null,
+     "titel": "DAS ENDE DES BITCOIN? Was Anleger jetzt zu Kryptowährungen wissen müssen"
     }
    ]
   },
@@ -1640,56 +1641,6 @@
      "these": "Buy-and-Hold-Wert und Gelddruckmaschine mit über 4 % Dividendenrendite, bei dem man gut schlafen kann.",
      "kaufzone_oder_ziel": null,
      "titel": "München Baader Tradingdays + Rundgang durch New York! Irre Preise beim Bäcker + Supermarkt in NYC"
-    }
-   ]
-  },
-  {
-   "ticker": "O",
-   "name": "Realty Income",
-   "anzahl": 4,
-   "kanaele": [
-    "InvestIngenieur",
-    "Tim Schäfer",
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 1,
-   "tendenzen": {
-    "neutral": 1,
-    "beobachten": 2,
-    "halten": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-11-15",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "Sprecher findet Public Storage oder Ähnliches besser; ob Cashflow-Aktien zur Strategie passen, sei fraglich.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Depot Roast: DAS würde ich sofort ändern! 🔥"
-    },
-    {
-     "datum": "2026-11-09",
-     "kanal": "Tim Schäfer",
-     "tendenz": "beobachten",
-     "these": "Monatszahler, Vermieter von Gewerbeflächen; gute Aktie, die man sich anschauen kann.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Diese US-Aktien sind heiß, ihre Profite steigen schneller... Gewinneraktien, die kaum jemand kennt"
-    },
-    {
-     "datum": "2026-11-06",
-     "kanal": "Tim Schäfer",
-     "tendenz": "halten",
-     "these": "Gehört zu den verbliebenen Dividendenwerten im Privatdepot; auch im Spendendepot der Community (Sprecher unsicher).",
-     "kaufzone_oder_ziel": null,
-     "titel": "1,5% statt 30%: Mit diesem Trick sparst du viel Steuern auf deine Aktiengewinne: Lennard verrät es"
-    },
-    {
-     "datum": "2026-11-03",
-     "kanal": "InvestIngenieur",
-     "tendenz": "beobachten",
-     "these": "Defensivster der drei: über 15.500 Triple-Net-Immobilien, 5,75 % Rendite, 31 Jahre Steigerung; Kurs zuletzt zu hoch gelaufen, Fair Value laut Modellen 48 € bei Kurs 51 €.",
-     "kaufzone_oder_ziel": "Nachkauf erwägen um 52 $",
-     "titel": "Monatszahler im Check: Hohe Dividende oder echte Qualität?"
     }
    ]
   },
@@ -2020,14 +1971,14 @@
   {
    "ticker": "AMD",
    "name": "AMD",
-   "anzahl": 12,
+   "anzahl": 11,
    "kanaele": [
     "Wir lieben Aktien",
     "aktienlust"
    ],
    "hauptthema": 6,
    "tendenzen": {
-    "neutral": 3,
+    "neutral": 2,
     "meiden": 2,
     "beobachten": 4,
     "kaufen": 2,
@@ -2219,6 +2170,56 @@
    ]
   },
   {
+   "ticker": "CRM",
+   "name": "Salesforce",
+   "anzahl": 8,
+   "kanaele": [
+    "Wir lieben Aktien",
+    "aktienlust"
+   ],
+   "hauptthema": 3,
+   "tendenzen": {
+    "beobachten": 5,
+    "halten": 1,
+    "neutral": 1,
+    "kaufen": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-03",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Unternehmen wächst noch und ist mit KGV 11 nicht teuer, das verlangsamte Wachstum (cRPO) ist aber ein Warnsignal; er würde nicht eingreifen und eine Stabilisierung abwarten.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Salesforce stürzt nach den Zahlen ab – was jetzt?"
+    },
+    {
+     "datum": "2026-12-03",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Nach den Zahlen etwa 10 % Kursrückgang, doch er findet sie nicht schlecht (KGV etwa 11, Kundenbeziehungen schwer ersetzbar); Wachstumsverlangsamung und Intransparenz bei Agentforce sieht er als Risiko.",
+     "kaufzone_oder_ziel": "Fängt sie sich schnell und setzt sich nach oben durch, könne es gute Nachkaufchancen geben; sonst Test der Tiefs abwarten",
+     "titel": "8 Aktien im Check: NVIDIA und Cybersecurity Aktien JETZT kaufen?"
+    },
+    {
+     "datum": "2026-11-30",
+     "kanal": "aktienlust",
+     "tendenz": "halten",
+     "these": "Zahlen kommen diese Woche; Jürgen sagt, wäre er nicht investiert, wäre es definitiv eine Überlegung, den Zahlen vorzugreifen; Software-Aktien wurden am Tag wegen KI-Disruption verkauft, das sieht er anders.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Letzte Chance für die Weihnachtsrally: Nvidia und Fed im Fokus!"
+    },
+    {
+     "datum": "2026-11-28",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "neutral",
+     "these": "Steht auf Aschenbrenners Liste der Titel, die er meiden würde.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Ex-OpenAI-Insider warnt: NVIDIA, ASML & Apple werden VERLIEREN"
+    }
+   ]
+  },
+  {
    "ticker": "MCD",
    "name": "McDonald's",
    "anzahl": 6,
@@ -2359,6 +2360,104 @@
      "these": "KGV um 10, übergeordneter Aufwärtstrend noch intakt, Stabilisierung in der Volumenzone; Aufwärtsbewegung bisher zu langsam, erneuter Test der Tiefs mit anschließendem Momentum wäre ihm lieber; langfristig auf diesem Niveau spannend.",
      "kaufzone_oder_ziel": "Ausbruch über 340 DKK, Bruch des mittelfristigen Abwärtstrends über 410 DKK",
      "titel": "8 AKTIEN IM CHECK! Welche würde ich JETZT kaufen?"
+    }
+   ]
+  },
+  {
+   "ticker": "PANW",
+   "name": "Palo Alto Networks",
+   "anzahl": 4,
+   "kanaele": [
+    "Wir lieben Aktien",
+    "aktienlust"
+   ],
+   "hauptthema": 3,
+   "tendenzen": {
+    "beobachten": 1,
+    "halten": 1,
+    "kaufen": 2
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-03",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Mag das Unternehmen und den langfristigen Aufwärtstrend, aber ein KGV von 93 ist ihm zu teuer; er wartet auf eine Korrektur und kauft auf aktuellem Niveau nicht.",
+     "kaufzone_oder_ziel": "Fällt die Aktie unter 310 bis 300 US-Dollar, sieht er eine Topbildung und eine Korrektur; erst nach einer Korrektur wird sie für ihn interessant.",
+     "titel": "8 Aktien im Check: NVIDIA und Cybersecurity Aktien JETZT kaufen?"
+    },
+    {
+     "datum": "2026-11-30",
+     "kanal": "aktienlust",
+     "tendenz": "halten",
+     "these": "Cybersecurity ist Sektor des Tages und für Jürgen ein Jahrzehnte-Wachstumsthema, hohe Bewertungen gerechtfertigt; Palo Alto mit starken Zahlen, Übernahme Applied Compute und Google-Cloud-Kooperation, Konsolidierung wohl vorbei, Angriff aufs Allzeithoch; bei starker Hitze aber an Teilgewinne denken.",
+     "kaufzone_oder_ziel": "Angriff auf das Allzeithoch erwartet, keine Zahl",
+     "titel": "Letzte Chance für die Weihnachtsrally: Nvidia und Fed im Fokus!"
+    },
+    {
+     "datum": "2026-11-22",
+     "kanal": "aktienlust",
+     "tendenz": "kaufen",
+     "these": "Schwergewicht, entwickelt sich vom Firewall-Anbieter zum umfassenden Cybersecurity-Konzern; frische Quartalszahlen (Umsatz +9 % auf 3,44 Mrd. USD, bereinigter Gewinn +66 %, Prognose angehoben) und geschickte Zukäufe (CyberArk, Applied Compute); Risiko ist die hohe Bewertung.",
+     "kaufzone_oder_ziel": "Fuß in die Tür stellen und in den nächsten Jahren in Tranchen nachkaufen; Hoch bei ca. 430 USD, Rücksetzer auf rund 350 bzw. 300 USD",
+     "titel": "Hacker-Gefahr steigt: Meine Top 7 Cybersecurity-Aktien!"
+    },
+    {
+     "datum": "2026-11-18",
+     "kanal": "aktienlust",
+     "tendenz": "kaufen",
+     "these": "Cybersecurity bleibt Favorit und werde wichtiger; Aktie kaum korrigiert, man müsse in den sauren Apfel beißen und teuer einsteigen.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Nvidia nach den Zahlen: SO geht's jetzt weiter!"
+    }
+   ]
+  },
+  {
+   "ticker": "MRVL",
+   "name": "Marvell Technology",
+   "anzahl": 10,
+   "kanaele": [
+    "Wir lieben Aktien",
+    "aktienlust"
+   ],
+   "hauptthema": 2,
+   "tendenzen": {
+    "neutral": 3,
+    "kaufen": 6,
+    "beobachten": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-03",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "neutral",
+     "these": "Profitiert vom Rechenzentrenausbau, das niedrige KGV spiegelt nur die bullische Erwartung; als kaufenswert einstufbar, aber er bevorzugt andere Halbleiterwerte, die er besser einschätzen kann, und führt Marvell nicht auf der Watchlist.",
+     "kaufzone_oder_ziel": "Positiv bei Ausbruch über 157 und danach über 175 US-Dollar",
+     "titel": "8 Aktien im Check: NVIDIA und Cybersecurity Aktien JETZT kaufen?"
+    },
+    {
+     "datum": "2026-11-25",
+     "kanal": "aktienlust",
+     "tendenz": "kaufen",
+     "these": "Der Sprecher sieht Marvell auf dem aktuellen Niveau als Schnäppchen und will allmählich in Tranchen einsteigen.",
+     "kaufzone_oder_ziel": "Einstieg in Tranchen",
+     "titel": "KI-Aktien wieder im Sinkflug: „All in“ rückt wieder näher!"
+    },
+    {
+     "datum": "2026-11-23",
+     "kanal": "aktienlust",
+     "tendenz": "kaufen",
+     "these": "Hat die Aktie schon letzte Woche als Schnäppchen angesehen; Übernahme von Lumentum hält er für strategisch sinnvoll, auch wenn sie zunächst belastet.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Nvidia-Comeback von Jensen Huang – ist das die Kehrtwende an der Börse?"
+    },
+    {
+     "datum": "2026-11-19",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Zyklischer und schlechter einschätzbar als andere Halbleiter; bei weiterer Korrektur auf das genannte Niveau Kaufchance, langfristig positiv, aber spannendere Kandidaten vorhanden.",
+     "kaufzone_oder_ziel": null,
+     "titel": "CRASH am AKTIENMARKT"
     }
    ]
   },
@@ -2713,55 +2812,6 @@
    ]
   },
   {
-   "ticker": "MRVL",
-   "name": "Marvell Technology",
-   "anzahl": 9,
-   "kanaele": [
-    "Wir lieben Aktien",
-    "aktienlust"
-   ],
-   "hauptthema": 1,
-   "tendenzen": {
-    "kaufen": 6,
-    "beobachten": 1,
-    "neutral": 2
-   },
-   "letzte": [
-    {
-     "datum": "2026-11-25",
-     "kanal": "aktienlust",
-     "tendenz": "kaufen",
-     "these": "Der Sprecher sieht Marvell auf dem aktuellen Niveau als Schnäppchen und will allmählich in Tranchen einsteigen.",
-     "kaufzone_oder_ziel": "Einstieg in Tranchen",
-     "titel": "KI-Aktien wieder im Sinkflug: „All in“ rückt wieder näher!"
-    },
-    {
-     "datum": "2026-11-23",
-     "kanal": "aktienlust",
-     "tendenz": "kaufen",
-     "these": "Hat die Aktie schon letzte Woche als Schnäppchen angesehen; Übernahme von Lumentum hält er für strategisch sinnvoll, auch wenn sie zunächst belastet.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Nvidia-Comeback von Jensen Huang – ist das die Kehrtwende an der Börse?"
-    },
-    {
-     "datum": "2026-11-19",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Zyklischer und schlechter einschätzbar als andere Halbleiter; bei weiterer Korrektur auf das genannte Niveau Kaufchance, langfristig positiv, aber spannendere Kandidaten vorhanden.",
-     "kaufzone_oder_ziel": null,
-     "titel": "CRASH am AKTIENMARKT"
-    },
-    {
-     "datum": "2026-11-19",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "Weniger sauberer Trend als Applied Materials, Bewertung in Ordnung, aber nicht mehr bereit zu zahlen; für ihn kein Kaufkandidat, weil er im Halbleitersektor schönere, besser einschätzbare Werte hat.",
-     "kaufzone_oder_ziel": "Bullish bei Ausbruch mit Momentum und gleichzeitig Ausbruch des Halbleiterindex über 175 US-Dollar; bei Korrektur spätestens bei 90 US-Dollar Stabilisierung kaufen.",
-     "titel": "8 AKTIEN IM CHECK! NVIDIA nach dem Schock – jetzt kaufen?!"
-    }
-   ]
-  },
-  {
    "ticker": "PG",
    "name": "Procter & Gamble",
    "anzahl": 8,
@@ -2909,56 +2959,6 @@
    ]
   },
   {
-   "ticker": "CRM",
-   "name": "Salesforce",
-   "anzahl": 6,
-   "kanaele": [
-    "Wir lieben Aktien",
-    "aktienlust"
-   ],
-   "hauptthema": 1,
-   "tendenzen": {
-    "halten": 1,
-    "neutral": 1,
-    "beobachten": 3,
-    "kaufen": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-11-30",
-     "kanal": "aktienlust",
-     "tendenz": "halten",
-     "these": "Zahlen kommen diese Woche; Jürgen sagt, wäre er nicht investiert, wäre es definitiv eine Überlegung, den Zahlen vorzugreifen; Software-Aktien wurden am Tag wegen KI-Disruption verkauft, das sieht er anders.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Letzte Chance für die Weihnachtsrally: Nvidia und Fed im Fokus!"
-    },
-    {
-     "datum": "2026-11-28",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "Steht auf Aschenbrenners Liste der Titel, die er meiden würde.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Ex-OpenAI-Insider warnt: NVIDIA, ASML & Apple werden VERLIEREN"
-    },
-    {
-     "datum": "2026-11-26",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Gut zurückgekommen, KI-Risiko für Enterprise-Software nur bedingt ein Problem.",
-     "kaufzone_oder_ziel": null,
-     "titel": "8 AKTIEN IM CHECK: Welche Aktien würde ich JETZT kaufen?"
-    },
-    {
-     "datum": "2026-11-19",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Gesunde mittelfristige Korrektur; bei Stabilisierung gute Nachkaufchancen, Kaufsignal im Screener abwarten.",
-     "kaufzone_oder_ziel": null,
-     "titel": "CRASH am AKTIENMARKT"
-    }
-   ]
-  },
-  {
    "ticker": "BE",
    "name": "Bloom Energy",
    "anzahl": 4,
@@ -3097,34 +3097,43 @@
    ]
   },
   {
-   "ticker": "MAIN",
-   "name": "Main Street Capital",
-   "anzahl": 2,
+   "ticker": null,
+   "name": "Gold",
+   "anzahl": 3,
    "kanaele": [
-    "InvestIngenieur",
-    "Tim Schäfer"
+    "Beating Beta",
+    "Wir lieben Aktien"
    ],
    "hauptthema": 1,
    "tendenzen": {
-    "neutral": 1,
-    "nachkaufen": 1
+    "kaufen": 1,
+    "beobachten": 1,
+    "neutral": 1
    },
    "letzte": [
     {
-     "datum": "2026-11-06",
-     "kanal": "Tim Schäfer",
-     "tendenz": "neutral",
-     "these": "Von der Community für das Spendendepot gewählt, Dividenden werden gespendet.",
+     "datum": "2026-12-03",
+     "kanal": "Beating Beta",
+     "tendenz": "kaufen",
+     "these": "Nach dem Rückgang von 5500 auf 3500 sieht er auf dem Niveau langfristig wieder ordentliches Potenzial und sagt, man könne in Versuchung kommen, Positionen aufzubauen; als Beimischung nennt er 5 % bis 10 % physisches Gold.",
      "kaufzone_oder_ziel": null,
-     "titel": "1,5% statt 30%: Mit diesem Trick sparst du viel Steuern auf deine Aktiengewinne: Lennard verrät es"
+     "titel": "Anlegern ist noch nicht bewusst, was 2027 auf sie zukommt / Die besten Tipps zu Aktien, Gold, Zinsen"
     },
     {
-     "datum": "2026-11-03",
-     "kanal": "InvestIngenieur",
-     "tendenz": "nachkaufen",
-     "these": "Qualitativ stärkste BDC mit schlanker Kostenstruktur, 7,5 % Rendite, 18 Jahre Dividendensteigerung; Kurs-zu-NAV 1,63 über dem Schnitt von 1,48, Software-Anteil im Portfolio nur rund 4 %.",
-     "kaufzone_oder_ziel": "weitere Tranche um 52 $ (mehrfach getestete Unterstützung)",
-     "titel": "Monatszahler im Check: Hohe Dividende oder echte Qualität?"
+     "datum": "2026-11-30",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Korrektur fast 40 % vom Hoch, Unterstützung darüber nicht gehalten, jetzt wichtiges Niveau mit erster Reaktion; optimaler Fall wäre längeres Seitwärtslaufen, der erste Aufwärtsimpuls werde mit hoher Wahrscheinlichkeit scheitern.",
+     "kaufzone_oder_ziel": "Wichtiges Niveau 3200-3400 US-Dollar",
+     "titel": "Gold crasht: DIESE Marke musst du jetzt kennen!"
+    },
+    {
+     "datum": "2026-11-28",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "neutral",
+     "these": "Aschenbrenner hält Gold auf lange Sicht für sehr bearish, weil der Preis durch das Minen von Asteroiden komplett kollabieren werde; das dauere noch.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Ex-OpenAI-Insider warnt: NVIDIA, ASML & Apple werden VERLIEREN"
     }
    ]
   },
@@ -4027,6 +4036,47 @@
    ]
   },
   {
+   "ticker": "O",
+   "name": "Realty Income",
+   "anzahl": 3,
+   "kanaele": [
+    "Tim Schäfer",
+    "Wir lieben Aktien"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "neutral": 1,
+    "beobachten": 1,
+    "halten": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-11-15",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "neutral",
+     "these": "Sprecher findet Public Storage oder Ähnliches besser; ob Cashflow-Aktien zur Strategie passen, sei fraglich.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Depot Roast: DAS würde ich sofort ändern! 🔥"
+    },
+    {
+     "datum": "2026-11-09",
+     "kanal": "Tim Schäfer",
+     "tendenz": "beobachten",
+     "these": "Monatszahler, Vermieter von Gewerbeflächen; gute Aktie, die man sich anschauen kann.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Diese US-Aktien sind heiß, ihre Profite steigen schneller... Gewinneraktien, die kaum jemand kennt"
+    },
+    {
+     "datum": "2026-11-06",
+     "kanal": "Tim Schäfer",
+     "tendenz": "halten",
+     "these": "Gehört zu den verbliebenen Dividendenwerten im Privatdepot; auch im Spendendepot der Community (Sprecher unsicher).",
+     "kaufzone_oder_ziel": null,
+     "titel": "1,5% statt 30%: Mit diesem Trick sparst du viel Steuern auf deine Aktiengewinne: Lennard verrät es"
+    }
+   ]
+  },
+  {
    "ticker": "MBG.DE",
    "name": "Mercedes-Benz",
    "anzahl": 3,
@@ -4538,16 +4588,25 @@
   {
    "ticker": "BESI.AS",
    "name": "BE Semiconductor",
-   "anzahl": 9,
+   "anzahl": 10,
    "kanaele": [
     "Wir lieben Aktien"
    ],
    "hauptthema": 2,
    "tendenzen": {
+    "neutral": 1,
     "kaufen": 2,
     "beobachten": 7
    },
    "letzte": [
+    {
+     "datum": "2026-12-03",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "neutral",
+     "these": "Als Beispiel für eine langfristig besser einschätzbare Alternative zu Nvidia mit besserer Bodenbildung genannt; wandert aber nicht in sein Portfolio.",
+     "kaufzone_oder_ziel": null,
+     "titel": "8 Aktien im Check: NVIDIA und Cybersecurity Aktien JETZT kaufen?"
+    },
     {
      "datum": "2026-12-02",
      "kanal": "Wir lieben Aktien",
@@ -4571,14 +4630,6 @@
      "these": "Langfristiger Aufwärtstrend, Korrektur gängiger Tiefe, Boden in Arbeit; Kaufsignal (aggressiv) bei Ausbruch über rund 161 beziehungsweise erstes Kaufsignal über das Hoch, bis dahin auf die Watchlist und Position langsam aufbauen.",
      "kaufzone_oder_ziel": "Aggressives Signal bei Ausbruch über rund 161",
      "titel": "WICHTIG: Diese Aktien musst du JETZT KAUFEN!"
-    },
-    {
-     "datum": "2026-11-27",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Taucht im Screener-Filter KI-Crash auf und wird vom Sprecher als richtig spannend bezeichnet, ohne weitere Begründung.",
-     "kaufzone_oder_ziel": null,
-     "titel": "KI-Aktien crashen: So machst du daraus deine Chance"
     }
    ]
   },
@@ -4656,45 +4707,6 @@
      "these": "Mittelfristiger Aufwärtstrend gebrochen, aber starke Unterstützungszone darunter; erst nach Seitwärtsphase, Bodenbildung und Ausbruch nach oben gibt es gute Kaufchancen.",
      "kaufzone_oder_ziel": "Unterstützungszone um 26.000; erst nach Bodenbildung und Ausbruch nach oben kaufen",
      "titel": "KI-Aktien crashen – das musst du jetzt tun ⚠️"
-    }
-   ]
-  },
-  {
-   "ticker": "PANW",
-   "name": "Palo Alto Networks",
-   "anzahl": 3,
-   "kanaele": [
-    "aktienlust"
-   ],
-   "hauptthema": 2,
-   "tendenzen": {
-    "halten": 1,
-    "kaufen": 2
-   },
-   "letzte": [
-    {
-     "datum": "2026-11-30",
-     "kanal": "aktienlust",
-     "tendenz": "halten",
-     "these": "Cybersecurity ist Sektor des Tages und für Jürgen ein Jahrzehnte-Wachstumsthema, hohe Bewertungen gerechtfertigt; Palo Alto mit starken Zahlen, Übernahme Applied Compute und Google-Cloud-Kooperation, Konsolidierung wohl vorbei, Angriff aufs Allzeithoch; bei starker Hitze aber an Teilgewinne denken.",
-     "kaufzone_oder_ziel": "Angriff auf das Allzeithoch erwartet, keine Zahl",
-     "titel": "Letzte Chance für die Weihnachtsrally: Nvidia und Fed im Fokus!"
-    },
-    {
-     "datum": "2026-11-22",
-     "kanal": "aktienlust",
-     "tendenz": "kaufen",
-     "these": "Schwergewicht, entwickelt sich vom Firewall-Anbieter zum umfassenden Cybersecurity-Konzern; frische Quartalszahlen (Umsatz +9 % auf 3,44 Mrd. USD, bereinigter Gewinn +66 %, Prognose angehoben) und geschickte Zukäufe (CyberArk, Applied Compute); Risiko ist die hohe Bewertung.",
-     "kaufzone_oder_ziel": "Fuß in die Tür stellen und in den nächsten Jahren in Tranchen nachkaufen; Hoch bei ca. 430 USD, Rücksetzer auf rund 350 bzw. 300 USD",
-     "titel": "Hacker-Gefahr steigt: Meine Top 7 Cybersecurity-Aktien!"
-    },
-    {
-     "datum": "2026-11-18",
-     "kanal": "aktienlust",
-     "tendenz": "kaufen",
-     "these": "Cybersecurity bleibt Favorit und werde wichtiger; Aktie kaum korrigiert, man müsse in den sauren Apfel beißen und teuer einsteigen.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Nvidia nach den Zahlen: SO geht's jetzt weiter!"
     }
    ]
   },
@@ -5374,81 +5386,6 @@
      "these": "Serveraktien haben massive Rallys hinter sich und sind schlecht einschätzbar; der Sprecher ist kein Fan.",
      "kaufzone_oder_ziel": null,
      "titel": "62 KI-Aktien im Überblick: Diese würde ich kaufen!"
-    }
-   ]
-  },
-  {
-   "ticker": null,
-   "name": "Gold",
-   "anzahl": 2,
-   "kanaele": [
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 1,
-   "tendenzen": {
-    "beobachten": 1,
-    "neutral": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-11-30",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Korrektur fast 40 % vom Hoch, Unterstützung darüber nicht gehalten, jetzt wichtiges Niveau mit erster Reaktion; optimaler Fall wäre längeres Seitwärtslaufen, der erste Aufwärtsimpuls werde mit hoher Wahrscheinlichkeit scheitern.",
-     "kaufzone_oder_ziel": "Wichtiges Niveau 3200-3400 US-Dollar",
-     "titel": "Gold crasht: DIESE Marke musst du jetzt kennen!"
-    },
-    {
-     "datum": "2026-11-28",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "Aschenbrenner hält Gold auf lange Sicht für sehr bearish, weil der Preis durch das Minen von Asteroiden komplett kollabieren werde; das dauere noch.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Ex-OpenAI-Insider warnt: NVIDIA, ASML & Apple werden VERLIEREN"
-    }
-   ]
-  },
-  {
-   "ticker": "AGNC",
-   "name": "AGNC Investment",
-   "anzahl": 1,
-   "kanaele": [
-    "InvestIngenieur"
-   ],
-   "hauptthema": 1,
-   "tendenzen": {
-    "beobachten": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-11-03",
-     "kanal": "InvestIngenieur",
-     "tendenz": "beobachten",
-     "these": "Einer der besten Mortgage REITs, 16,7 % Rendite, Dividende seit vier Jahren nicht gesenkt; aber Hebel 7,9 und steigende Zinsen drücken Kurs und Buchwert, Kurs langfristig im Abwärtstrend.",
-     "kaufzone_oder_ziel": "erste Kauforder um 8,40 $, weitere Wendemarken 7,77 $ und 7 $",
-     "titel": "Monatszahler im Check: Hohe Dividende oder echte Qualität?"
-    }
-   ]
-  },
-  {
-   "ticker": "^SOX",
-   "name": "Halbleiteraktien (SOX)",
-   "anzahl": 1,
-   "kanaele": [
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 1,
-   "tendenzen": {
-    "meiden": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-11-03",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "meiden",
-     "these": "Nach 330 % Rally seit April 2025 fehlt Aufwärtsmomentum, große ABC-Korrektur mit rund 20 % Abwärtspotenzial bis zu den ersten starken Unterstützungen; aktuelles Niveau kein gutes Kaufniveau.",
-     "kaufzone_oder_ziel": "erste starke Unterstützung ca. 20 % tiefer",
-     "titel": "Börsen-Crash: Diese Marken entscheiden jetzt ALLES!"
     }
    ]
   },
@@ -6729,6 +6666,50 @@
    ]
   },
   {
+   "ticker": "SOFI",
+   "name": "SoFi Technologies",
+   "anzahl": 1,
+   "kanaele": [
+    "Wir lieben Aktien"
+   ],
+   "hauptthema": 1,
+   "tendenzen": {
+    "meiden": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-03",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "meiden",
+     "these": "Kein langfristiger Trend, schwer einschätzbar und wenig Unterstützung nach unten; für ein rein langfristiges Portfolio ist die Aktie für ihn nichts.",
+     "kaufzone_oder_ziel": "Erst bei neuer Struktur aus höheren Hochs und Tiefs und Ausbruch über 18 US-Dollar wieder bullisch",
+     "titel": "8 Aktien im Check: NVIDIA und Cybersecurity Aktien JETZT kaufen?"
+    }
+   ]
+  },
+  {
+   "ticker": "SHOP",
+   "name": "Shopify",
+   "anzahl": 1,
+   "kanaele": [
+    "Wir lieben Aktien"
+   ],
+   "hauptthema": 1,
+   "tendenzen": {
+    "halten": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-03",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "halten",
+     "these": "Bewertung mit Kurs-Umsatz von 13 im Vergleich zu Cybersecurity okay und mittelfristiger Aufwärtstrend intakt, aber die Einschätzbarkeit leidet und klare Kaufsignale fehlen; nur halten und auf die Watchlist setzen.",
+     "kaufzone_oder_ziel": "Aufwärtstrend intakt bis 70 US-Dollar; bei nachhaltigem Ausbruch über 150 US-Dollar Richtung neue Allzeithochs",
+     "titel": "8 Aktien im Check: NVIDIA und Cybersecurity Aktien JETZT kaufen?"
+    }
+   ]
+  },
+  {
    "ticker": "LMT",
    "name": "Lockheed Martin",
    "anzahl": 4,
@@ -7531,6 +7512,28 @@
      "these": "Wird als Beispiel genannt, dass Anthropic selbst Datadog und CrowdStrike einsetzt und solche Anbieter nicht von KI bedroht seien.",
      "kaufzone_oder_ziel": null,
      "titel": "KI-Crash und Anthropic-Börsengang: Das sind die Profiteure!"
+    }
+   ]
+  },
+  {
+   "ticker": "MAIN",
+   "name": "Main Street Capital",
+   "anzahl": 1,
+   "kanaele": [
+    "Tim Schäfer"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "neutral": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-11-06",
+     "kanal": "Tim Schäfer",
+     "tendenz": "neutral",
+     "these": "Von der Community für das Spendendepot gewählt, Dividenden werden gespendet.",
+     "kaufzone_oder_ziel": null,
+     "titel": "1,5% statt 30%: Mit diesem Trick sparst du viel Steuern auf deine Aktiengewinne: Lennard verrät es"
     }
    ]
   },
@@ -10897,6 +10900,28 @@
      "these": "Burry setzt auf fallende Kurse; der Sprecher sieht bei den hinteren Titeln Diskussionsspielraum.",
      "kaufzone_oder_ziel": null,
      "titel": "Michael Burry hält DIESE 10 Aktien für zu teuer"
+    }
+   ]
+  },
+  {
+   "ticker": null,
+   "name": "Bitcoin",
+   "anzahl": 1,
+   "kanaele": [
+    "Beating Beta"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "meiden": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-03",
+     "kanal": "Beating Beta",
+     "tendenz": "meiden",
+     "these": "Ihm fehlt jeder faire oder innere Wert, er würde ungedeckte Kryptowährungen nie einem Kunden empfehlen und hält sie zum Investieren für ungeeignet.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Anlegern ist noch nicht bewusst, was 2027 auf sie zukommt / Die besten Tipps zu Aktien, Gold, Zinsen"
     }
    ]
   }
