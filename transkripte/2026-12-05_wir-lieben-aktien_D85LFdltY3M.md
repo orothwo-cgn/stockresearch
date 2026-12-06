@@ -1,0 +1,11 @@
+# NVIDIA-Aktie fällt weiter: Wann einsteigen?
+
+- Kanal: Wir lieben Aktien
+- Quelle: Wir lieben Aktien
+- Datum: 05.12.2026
+- Link: https://www.youtube.com/watch?v=D85LFdltY3M
+- Ausgewertet: ja
+
+## Transkript
+
+Nvidia hat gestern schon wieder 8 % an Wert verloren und viele fragen sich, wird das hier jemals noch wieder gut enden oder nicht? Ich sage euch ganz kurz, was ihr wissen müsst. Schauen wir uns Nvidia erstmal ganz rational auf der langfristigen Zeitebene an. Ich habe es euch schon etliche Male gezeigt, das ist eine gesunde übergeordnete Korrektur. So wichtig ist jetzt das, was kurzfristig passiert und da hatte ich in meinem letzten Update auch immer wieder gesagt, ich ziehe andere Aktien derzeit gegenüber Nvidia vor. Warum? Wir haben hier zwar eine starke Unterstützung, wir dürfen aber auch die Korrektur noch ausweiten, das wäre auch kein Problem und wir haben über uns auch noch diesen Widerstandsbereich und da gibt es einfach andere Aktien mit klareren Chancen. Es gibt einfach keinen rationalen Grund, Nvidia anderen Halbleiteraktien wie Semiconductor nämlich manchmal als Beispiel vorzuziehen. Die müssen clevere Kaufsignale, weniger Widerstände über sich und eine ähnliche Renditeerwartung oder sogar ja teilweise besser, kann man sich jetzt zum Streiten, aber so gilt es für viele Halbleiteraktien. Bei Nvidia ist einfach viel Unsicherheit drin. Was ich sehen möchte ist, dass wir entweder hier richtig impulsive Bullen bekommen, die zur Oberseite ausbrechen, das Hoch rausnehmen und einen neuen kurzfristigen Aufwärtstrend etablieren. Das wäre das undankbarste Szenario, weil es besonders schnell gehen würde und man das schlecht handeln kann. Oder im Optimalfall laufen wir hier runter, bauen einen Boden, lassen uns etwas Zeit, sehen, dass die Marktteilnehmer hier Volumen akkumulieren, dass sie also alle wieder in den Markt zurückkommen, und dann können wir mit gesammelter Kraft zur Oberseite durchstarten. Das wäre das deutlich schönere Szenario für Einstiege. Jetzt gerade geht es einfach abzuwarten. Positive Signale gibt es auf jeden Fall bei 160 und dann über 172, dass wir uns zur Oberseite durchsetzen. Wenn es so kommt, werde ich aber bei Nvidia die Finger rauslassen, dann sehe ich einfach bessere andere Chancen. Ich halte euch zu Nvidia auf dem Laufenden, also folgt mir, um das nicht zu verpassen.
