@@ -1,9 +1,9 @@
-# Kurzfassung 07.12.2026 23:11
+# Kurzfassung 07.12.2026 23:41
 
 **Markt:** Nasdaq 100 -1,6 % (200T -6,1 %), S&P 500 -1,0 % (200T -2,0 %), DAX -0,5 % (200T +3,1 %)
 **Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 32 (Angst, Vorwoche 30), VIX 23,3
 **Zinsen:** US 10 Jahre 5,00 % (90T 4,95 %, 200T 4,65 %, Hoch 12 M 5,31 %), 30 Jahre 5,37 %, Kurve 10J−3M +0,77
-**Depot:** 332.760 € (-3.896 € heute), seit Kauf +58,0 %
+**Depot:** 332.747 € (-3.896 € heute), seit Kauf +58,0 %
 **Schwächste:** SailPoint Inc. -10,3 %, Applied Optoelectronic -9,7 %, Vertiv Holdings Co. -8,8 %, Okta Inc. -8,6 %
 **Stärkste:** Coinbase Global Inc. +7,9 %, Trend Micro Inc. +6,1 %, FRONTLINE PLC DL 1 +4,4 %, META PLATF. A DL-,0000 +4,0 %
 
@@ -44,6 +44,6 @@
 - Broadcom: 285,34 €, Zone 275,00 € (+3,8 %)
 - Broadcom: Kursziel −40 % vom Hoch = 287,96, Kurs 310,22 (+7,7 %)
 - Schneider Electric: 228,05 €, Zone 228,00 € (+0,0 %)
-- HSBC: 15,08 €, Zone 15,10 € (-0,1 %)
+- HSBC: 15,09 €, Zone 15,10 € (-0,1 %)
 
-Weitere Hinweise: 1 neu, 335 aktiv. Vollständig: reports/2026-12-07_2311.md
+Weitere Hinweise: 0 neu, 335 aktiv. Vollständig: reports/2026-12-07_2341.md
