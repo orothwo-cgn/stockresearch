@@ -1,0 +1,11 @@
+# NVIDIA fällt wieder: Ab wann kaufen?
+
+- Kanal: Wir lieben Aktien
+- Quelle: Wir lieben Aktien
+- Datum: 07.12.2026
+- Link: https://www.youtube.com/watch?v=EF4DOPCt-qQ
+- Ausgewertet: ja
+
+## Transkript
+
+Täglich grüßt das Murmeltier. Nvidia vorbörslich wieder -4% Passwort 60 Sekunden auf. Ich sag dir ganz genau, was ist jetzt zu beachten gilt. Diese Woche wird super wichtig. Wir haben nämlich weitere Anhörungen von Jensen Huang hinter verschlossenen Türen. Wir haben eigentlich sollte jetzt der verschobene Geschäftsbericht rauskommen, wo ja schon Material festgestellt wurden. Mal schauen. Wenn wir uns Nvidia auf jeden Fall mal ansehen, dann sehen wir eins nicht und zwar, dass sich hier viele jetzt schon positioniert haben und viel Volumen da ist. Das ist das, was ich gerne noch nachgeliefert bekommen würde. Dann können wir uns auch darüber unterhalten, dass das hier eine schöne Bodenbildung eben wird. Ansonsten, wir sind heute jetzt 4% vorbörslich im Minus. Das ist jetzt nicht wirklich viel, ne? Da sind wir irgendwie hier. Das ist bei der Volatilität der Aktie einfach nicht nennenswert. Es wäre jetzt auch nicht kritisch, wenn wir die Verlaufstiefs noch mal leicht unterbieten. In jedem Fall sollten wir aber nicht deutlich tiefere Korrekturen sehen und was wir sehen wollen, ist eine Bodenbildungsphase, dass wir hier eben Volumen akkumulieren. Das ist auch nicht ohne Grund so, sondern wir wollen, dass die Marktteilnehmer dieses Niveau anscheinend als fair erachten plus die großen Marktteilnehmer auch einsteigen. Die wollen wir auf unserer Seite haben. So, also es geht jetzt drauf zu achten, dass wir hier eine Bodenbildung reinbekommen. Alternativ diese Kurslücke, die wir hier am Freitag gerissen haben, direkt bullisch schließen und nach oben über dieses Hoch ausbrechen. Wenn wir das machen und wir kriegen hier Momentum rein über die letzten Verlaufshochs, dann können wir uns über den direkten Bullcase unterhalten. Vorher bitte nicht. Vorher eine Bodenbildung abwarten. Gib der Aktie mal ein paar ein bisschen Zeit. Der Newsflow ist gerade nicht einfach und dann können wir uns darüber unterhalten, wann da Kaufsignale entstehen. Ich halte euch dazu auf dem Laufenden, also folgt mir, um die Videos nicht zu verpassen.
