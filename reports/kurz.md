@@ -1,47 +1,45 @@
-# Kurzfassung 08.12.2026 15:41
+# Kurzfassung 08.12.2026 16:11
 
-**Markt:** Nasdaq 100 +0,6 % (200T -5,5 %), S&P 500 +0,4 % (200T -1,6 %), DAX -0,0 % (200T +3,1 %)
-**Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 32 (Angst, Vorwoche 32), VIX 22,5
-**Zinsen:** US 10 Jahre 4,99 % (90T 4,95 %, 200T 4,65 %, Hoch 12 M 5,31 %), 30 Jahre 5,34 %, Kurve 10J−3M +0,73
-**Depot:** 335.004 € (+2.158 € heute), seit Kauf +59,0 %
-**Schwächste:** IonQ Inc. -5,7 %, Trend Micro Inc. -2,4 %, ENPHASE ENERGY INC.DL- -2,2 %, Tomra Systems ASA -2,2 %
-**Stärkste:** SailPoint Inc. +6,8 %, Atlassian Corp. +3,9 %, Okta Inc. +3,8 %, CROWDSTRIKE HLD. DL-,0 +3,7 %
+**Markt:** Nasdaq 100 +0,5 % (200T -5,6 %), S&P 500 +0,2 % (200T -1,8 %), DAX +0,1 % (200T +3,2 %)
+**Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 33 (Angst, Vorwoche 32), VIX 21,8
+**Zinsen:** US 10 Jahre 5,00 % (90T 4,95 %, 200T 4,65 %, Hoch 12 M 5,31 %), 30 Jahre 5,35 %, Kurve 10J−3M +0,75
+**Depot:** 336.526 € (+3.433 € heute), seit Kauf +59,8 %
+**Schwächste:** ENPHASE ENERGY INC.DL- -4,1 %, PETROLEO BRASILEIRO AD -3,0 %, Tomra Systems ASA -2,2 %, Applied Optoelectronic -2,0 %
+**Stärkste:** DATADOG INC. A DL-,000 +9,9 %, Okta Inc. +9,2 %, Fortinet Inc. +6,7 %, SNOWFLAKE INC. DL-,000 +6,6 %
 
 **Wichtig heute:**
-- Realty Income (O) notiert unter der 200-Tage-Linie (-0,4 %).
-- Schaeffler (SHA0.DE) hat Abstauber-Kauflimit erreicht: 5,09 € ≤ 5,10 € (Ziel 10 €, Schnäppchenliste 11/2026).
+- Realty Income (O) notiert unter der 200-Tage-Linie (-0,6 %).
 
 **Nahe an deinen Kaufzonen (bis 8 %):**
-- Microsoft: 432,16 €, Zone 447,00 € (-3,3 %)
-- Oracle: Kursziel −60 % vom Hoch = 98,55, Kurs 96,51 (-2,1 %)
-- Datadog: 165,64 €, Zone 154,00 € (+7,6 %)
-- Datadog: Kursziel −40 % vom Hoch = 175,96, Kurs 179,98 (+2,3 %)
-- Twilio: 169,88 €, Zone 165,00 € (+3,0 %)
-- Twilio: Kursziel −40 % vom Hoch = 180,76, Kurs 184,60 (+2,1 %)
-- ServiceNow: 78,16 €, Zone 101,50 € (-23,0 %)
-- ServiceNow: Kursziel −40 % vom Hoch = 104,10, Kurs 84,93 (-18,4 %)
-- Vertiv: 160,19 €, Zone 185,00 € (-13,4 %)
-- Vertiv: Kursziel −50 % vom Hoch = 187,93, Kurs 174,06 (-7,4 %)
-- KLA: 130,89 €, Zone 152,00 € (-13,9 %)
-- KLA: Kursziel −50 % vom Hoch = 150,46, Kurs 142,23 (-5,5 %)
-- Onto Innovation: 165,26 €, Zone 217,00 € (-23,8 %)
-- Onto Innovation: Kursziel −50 % vom Hoch = 189,23, Kurs 179,57 (-5,1 %)
-- Qnity Electronics: 101,31 €, Zone 107,00 € (-5,3 %)
-- Qnity Electronics: Kursziel −40 % vom Hoch = 105,24, Kurs 110,08 (+4,6 %)
-- Teradyne: 204,49 €, Zone 287,00 € (-28,7 %)
-- Teradyne: Kursziel −40 % vom Hoch = 290,01, Kurs 222,20 (-23,4 %)
-- Astera Labs: 173,16 €, Zone 218,00 € (-20,6 %)
-- Astera Labs: Kursziel −50 % vom Hoch = 241,51, Kurs 188,16 (-22,1 %)
-- Marvell Technology: 134,98 €, Zone 198,00 € (-31,8 %)
-- Marvell Technology: Kursziel −40 % vom Hoch = 189,77, Kurs 146,67 (-22,7 %)
-- Hermès: 1.255,50 €, Zone 1.250,00 € (+0,4 %)
-- Hermès: Kursziel −40 % vom Hoch = 1.330,59, Kurs 1.255,50 (-5,6 %)
-- First Solar: 135,05 €, Zone 141,00 € (-4,2 %)
-- First Solar: Kursziel −40 % vom Hoch = 190,95, Kurs 146,75 (-23,1 %)
-- Enphase Energy: 19,01 €, Zone 20,50 € (-7,3 %)
-- Enphase Energy: Kursziel −40 % vom Hoch = 43,40, Kurs 20,66 (-52,4 %)
-- Broadcom: 288,29 €, Zone 275,00 € (+4,8 %)
-- Schneider Electric: 229,60 €, Zone 228,00 € (+0,7 %)
-- HSBC: 14,95 €, Zone 15,10 € (-1,0 %)
+- Microsoft: 432,05 €, Zone 447,00 € (-3,3 %)
+- Oracle: Kursziel −60 % vom Hoch = 98,55, Kurs 95,88 (-2,7 %)
+- Twilio: 172,13 €, Zone 165,00 € (+4,3 %)
+- Twilio: Kursziel −40 % vom Hoch = 180,76, Kurs 186,79 (+3,3 %)
+- ServiceNow: 79,48 €, Zone 101,50 € (-21,7 %)
+- ServiceNow: Kursziel −40 % vom Hoch = 104,10, Kurs 86,25 (-17,1 %)
+- Vertiv: 159,46 €, Zone 185,00 € (-13,8 %)
+- Vertiv: Kursziel −50 % vom Hoch = 187,93, Kurs 173,04 (-7,9 %)
+- KLA: 128,86 €, Zone 152,00 € (-15,2 %)
+- KLA: Kursziel −50 % vom Hoch = 150,46, Kurs 139,84 (-7,1 %)
+- Onto Innovation: 164,85 €, Zone 217,00 € (-24,0 %)
+- Onto Innovation: Kursziel −50 % vom Hoch = 189,23, Kurs 178,90 (-5,5 %)
+- Qnity Electronics: 102,29 €, Zone 107,00 € (-4,4 %)
+- Qnity Electronics: Kursziel −40 % vom Hoch = 105,24, Kurs 111,00 (+5,5 %)
+- Teradyne: 204,40 €, Zone 287,00 € (-28,8 %)
+- Teradyne: Kursziel −40 % vom Hoch = 290,01, Kurs 221,81 (-23,5 %)
+- Astera Labs: 171,24 €, Zone 218,00 € (-21,5 %)
+- Astera Labs: Kursziel −50 % vom Hoch = 241,51, Kurs 185,82 (-23,1 %)
+- Marvell Technology: 135,53 €, Zone 198,00 € (-31,6 %)
+- Marvell Technology: Kursziel −40 % vom Hoch = 189,77, Kurs 147,07 (-22,5 %)
+- Hermès: 1.259,50 €, Zone 1.250,00 € (+0,8 %)
+- Hermès: Kursziel −40 % vom Hoch = 1.330,59, Kurs 1.259,50 (-5,3 %)
+- First Solar: 132,00 €, Zone 141,00 € (-6,4 %)
+- First Solar: Kursziel −40 % vom Hoch = 190,95, Kurs 143,24 (-25,0 %)
+- Enphase Energy: 18,67 €, Zone 20,50 € (-8,9 %)
+- Enphase Energy: Kursziel −40 % vom Hoch = 43,40, Kurs 20,26 (-53,3 %)
+- Broadcom: 284,88 €, Zone 275,00 € (+3,6 %)
+- Broadcom: Kursziel −40 % vom Hoch = 287,96, Kurs 309,15 (+7,4 %)
+- Schneider Electric: 228,55 €, Zone 228,00 € (+0,2 %)
+- HSBC: 15,02 €, Zone 15,10 € (-0,5 %)
 
-Weitere Hinweise: 17 neu, 318 aktiv. Vollständig: reports/2026-12-08_1541.md
+Weitere Hinweise: 9 neu, 312 aktiv. Vollständig: reports/2026-12-08_1611.md
