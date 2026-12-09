@@ -1,9 +1,9 @@
-# Kurzfassung 09.12.2026 23:11
+# Kurzfassung 09.12.2026 23:41
 
 **Markt:** Nasdaq 100 +0,6 % (200T -4,7 %), S&P 500 +0,0 % (200T -1,6 %), DAX +0,8 % (200T +3,8 %)
 **Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 29 (Angst, Vorwoche 43), VIX 20,7
 **Zinsen:** US 10 Jahre 4,94 % (90T 4,95 %, 200T 4,66 %, Hoch 12 M 5,31 %), 30 Jahre 5,31 %, Kurve 10J−3M +0,69
-**Depot:** 334.110 € (-1.800 € heute), seit Kauf +58,6 %
+**Depot:** 334.127 € (-1.800 € heute), seit Kauf +58,6 %
 **Schwächste:** SailPoint Inc. -8,6 %, CLOUDFLARE INC. A DL-, -7,0 %, Okta Inc. -6,7 %, FRONTLINE PLC DL 1 -5,5 %
 **Stärkste:** LUMEN TECHNOLOGIES DL +9,1 %, Coinbase Global Inc. +8,8 %, Nu Holdings Ltd. +8,5 %, Applied Optoelectronic +5,1 %
 
@@ -40,6 +40,6 @@
 - Enphase Energy: Kursziel −40 % vom Hoch = 43,40, Kurs 20,68 (-52,3 %)
 - Broadcom: 290,40 €, Zone 275,00 € (+5,6 %)
 - Schneider Electric: 229,90 €, Zone 228,00 € (+0,8 %)
-- HSBC: 15,02 €, Zone 15,10 € (-0,6 %)
+- HSBC: 15,02 €, Zone 15,10 € (-0,5 %)
 
-Weitere Hinweise: 0 neu, 320 aktiv. Vollständig: reports/2026-12-09_2311.md
+Weitere Hinweise: 0 neu, 320 aktiv. Vollständig: reports/2026-12-09_2341.md
