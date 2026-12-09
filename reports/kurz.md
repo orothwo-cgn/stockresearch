@@ -1,9 +1,9 @@
-# Kurzfassung 09.12.2026 07:09
+# Kurzfassung 09.12.2026 09:31
 
-**Markt:** Nasdaq 100 +0,9 % (200T -5,3 %), S&P 500 +0,5 % (200T -1,5 %), DAX -0,2 % (200T +2,9 %)
-**Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 31 (Angst, Vorwoche 43), VIX 21,8
+**Markt:** Nasdaq 100 +0,9 % (200T -5,3 %), S&P 500 +0,5 % (200T -1,5 %), DAX +0,7 % (200T +3,6 %)
+**Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 31 (Angst, Vorwoche 43), VIX 22,7
 **Zinsen:** US 10 Jahre 5,00 % (90T 4,95 %, 200T 4,65 %, Hoch 12 M 5,31 %), 30 Jahre 5,37 %, Kurve 10J−3M +0,76
-**Depot:** 336.284 € (+3.440 € heute), seit Kauf +59,6 %
+**Depot:** 336.803 € (+4.212 € heute), seit Kauf +59,9 %
 **Schwächste:** Bristol-Myers Squibb C -4,0 %, Generate Biomedicines -3,7 %, BioNTech SE -2,8 %, Incyte Corp. -2,7 %
 **Stärkste:** LUMEN TECHNOLOGIES DL +13,3 %, SailPoint Inc. +11,1 %, Fortinet Inc. +9,6 %, The Trade Desk Inc. +8,2 %
 
@@ -32,14 +32,14 @@
 - Astera Labs: Kursziel −50 % vom Hoch = 241,51, Kurs 181,20 (-25,0 %)
 - Marvell Technology: 135,09 €, Zone 198,00 € (-31,8 %)
 - Marvell Technology: Kursziel −40 % vom Hoch = 189,77, Kurs 146,79 (-22,6 %)
-- Hermès: 1.250,50 €, Zone 1.250,00 € (+0,0 %)
-- Hermès: Kursziel −40 % vom Hoch = 1.330,59, Kurs 1.250,50 (-6,0 %)
+- Hermès: 1.256,50 €, Zone 1.250,00 € (+0,5 %)
+- Hermès: Kursziel −40 % vom Hoch = 1.330,59, Kurs 1.256,50 (-5,6 %)
 - First Solar: 133,48 €, Zone 141,00 € (-5,3 %)
 - First Solar: Kursziel −40 % vom Hoch = 190,95, Kurs 145,04 (-24,0 %)
 - Enphase Energy: 19,05 €, Zone 20,50 € (-7,1 %)
 - Enphase Energy: Kursziel −40 % vom Hoch = 43,40, Kurs 20,70 (-52,3 %)
 - Broadcom: 287,17 €, Zone 275,00 € (+4,4 %)
-- Schneider Electric: 226,90 €, Zone 228,00 € (-0,5 %)
-- HSBC: 14,92 €, Zone 15,10 € (-1,2 %)
+- Schneider Electric: 228,70 €, Zone 228,00 € (+0,3 %)
+- HSBC: 15,02 €, Zone 15,10 € (-0,6 %)
 
-Weitere Hinweise: 0 neu, 314 aktiv. Vollständig: reports/2026-12-09_0709.md
+Weitere Hinweise: 7 neu, 313 aktiv. Vollständig: reports/2026-12-09_0931.md
