@@ -1,20 +1,14 @@
-# Kurzfassung 10.12.2026 23:41
+# Kurzfassung 11.12.2026 00:11
 
-**Markt:** Nasdaq 100 -3,2 % (200T -7,8 %), S&P 500 -2,9 % (200T -4,4 %), DAX -1,4 % (200T +2,3 %)
+**Markt:** Nasdaq 100 -3,2 % (200T -7,8 %), S&P 500 -2,9 % (200T -4,4 %), DAX -1,5 % (200T +2,3 %)
 **Stimmung:** Crash-Muster Korrektur (55/100), Fear & Greed 24 (extreme Angst, Vorwoche 42), VIX 26,2
 **Zinsen:** US 10 Jahre 4,93 % (90T 4,96 %, 200T 4,66 %, Hoch 12 M 5,31 %), 30 Jahre 5,30 %, Kurve 10J−3M +0,69
-**Depot:** 327.476 € (-9.077 € heute), seit Kauf +55,5 %
+**Depot:** 327.577 € (-8.988 € heute), seit Kauf +55,5 %
 **Schwächste:** Vertiv Holdings Co. -7,9 %, LUMEN TECHNOLOGIES DL -7,7 %, Lam Research Corp. -7,2 %, Hewlett Packard Enterp -7,2 %
 **Stärkste:** XPENG INC. SP.ADS/2 CL +7,2 %, CTS Eventim AG & Co. K +3,6 %, BROADCOM INC. DL-,001 +2,0 %, JD.com Inc. +1,6 %
 
 **Wichtig heute:**
-- Nasdaq 100 fällt heute um -3,2 %.
-- Nasdaq 100 liegt 16,8 % unter dem 52-Wochen-Hoch (Stufe 15 %).
-- S&P 500 fällt heute um -2,9 %.
-- DAX nähert sich der 200-Tage-Linie: nur noch 2,3 % darüber.
-- BNY Mellon (BNY) notiert unter der 200-Tage-Linie (-1,8 %).
-- Brookfield Corporation (BN) notiert unter der 200-Tage-Linie (-2,4 %).
-- Tempus AI Inc (TEM) fällt heute um -12,4 %.
+- nichts
 
 **Nahe an deinen Kaufzonen (bis 8 %):**
 - Microsoft: 410,16 €, Zone 447,00 € (-8,2 %)
@@ -40,13 +34,13 @@
 - Astera Labs: Kursziel −50 % vom Hoch = 241,51, Kurs 179,50 (-25,7 %)
 - Marvell Technology: 134,83 €, Zone 198,00 € (-31,9 %)
 - Marvell Technology: Kursziel −40 % vom Hoch = 189,77, Kurs 145,17 (-23,5 %)
-- Hermès: 1.234,50 €, Zone 1.250,00 € (-1,2 %)
-- Hermès: Kursziel −40 % vom Hoch = 1.330,59, Kurs 1.234,50 (-7,2 %)
+- Hermès: 1.234,00 €, Zone 1.250,00 € (-1,3 %)
+- Hermès: Kursziel −40 % vom Hoch = 1.330,59, Kurs 1.234,00 (-7,3 %)
 - First Solar: 130,72 €, Zone 141,00 € (-7,3 %)
 - First Solar: Kursziel −40 % vom Hoch = 190,95, Kurs 140,74 (-26,3 %)
 - Enphase Energy: 18,30 €, Zone 20,50 € (-10,7 %)
 - Enphase Energy: Kursziel −40 % vom Hoch = 43,40, Kurs 19,70 (-54,6 %)
-- Schneider Electric: 228,55 €, Zone 228,00 € (+0,2 %)
+- Schneider Electric: 228,70 €, Zone 228,00 € (+0,3 %)
 - HSBC: 14,94 €, Zone 15,10 € (-1,1 %)
 
-Weitere Hinweise: 0 neu, 376 aktiv. Vollständig: reports/2026-12-10_2341.md
+Weitere Hinweise: 1 neu, 376 aktiv. Vollständig: reports/2026-12-11_0011.md
