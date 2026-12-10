@@ -1,0 +1,11 @@
+# NVIDIA wieder auf Tiefständen: Das mache ich jetzt
+
+- Kanal: Wir lieben Aktien
+- Quelle: Wir lieben Aktien
+- Datum: 08.12.2026
+- Link: https://www.youtube.com/watch?v=r6l7eFyKZXM
+- Ausgewertet: ja
+
+## Transkript
+
+Die Nvidia Aktie ist nach dem Sprung dadurch, dass Jensen Huang wieder zurückgekommen ist, wieder komplett auf die Verlaufstiefs abgerutscht und ich habe euch schon die ganze Zeit gesagt, ich ziehe andere Aktien vor. Ich erkläre euch jetzt noch mal warum. So, wenn wir uns Nvidia ansehen, dann haben wir langfristig erstmal einen übergeordneten Aufwärtstrend. Der ist intakt, der hat eine gesunde Korrektur jetzt durchlaufen. Die darf noch ein bisschen tiefer gehen. Soweit, so gut. Wir sehen aber der Trend, der verhält sich nicht immer ganz gleichmäßig. Schauen wir uns das Ganze kurzfristig an, stellt sich mir als Investor natürlich immer die Frage, okay, wo kann ich alles maximieren? Möglichst wenig Risiko, möglichst viel Rendite und möglichst gut einschätzbar. So, jetzt haben wir bei Nvidia das Problem, die sind zwar hier auf guten langfristigen potenziellen Kaufniveaus, aber wir haben keine schöne Bodenbildung. Wir sehen noch nicht, dass die Marktteilnehmer hier das Preisniveau annehmen und dann den Ausbruch äh bevorsteht. Das haben wir alles nicht. Wir haben gleichzeitig den Widerstand über uns und Risiko und Einschätzbarkeit brauchen wir bei Nvidia, glaube ich, nicht sagen. Die SEC ist im Haus, der Quartalsbericht ist noch nicht da, Jensen Huang, keine Ahnung. Es ist einfach sehr, sehr viel. Und wenn ich mir dagegen eine andere Aktie ansehe, das ist eine BE Semiconductor, schaut mal, wie schön die hier schon einen Boden bildet. Die läuft schön seitwärts, hier wird akkumuliert. Hier wäre ein klares Ausbruchslevel zu nennen. Wir haben keine wirkliche äh Widerstandszone über uns. Jetzt müsste das Volumen hier äh Wir haben das vor allem unter uns und nicht über uns. Und langfristig befinden wir uns sehr solide und gesund in diesem übergeordneten Aufwärtstrend, der viel gleichmäßiger läuft. Zugleich ist die Renditeerwartung für mich nicht geringer. Und dann stellt sich die Frage, okay, ich kann natürlich wie alle jetzt Nvidia hinterherlaufen. Ich sehe die auch gar nicht negativ. Aber wenn ich die Wahl habe, warum? Ich halte euch zu Nvidia trotzdem auf dem Laufenden. Also folgt mir, um das nicht zu verpassen.
