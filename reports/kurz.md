@@ -1,15 +1,14 @@
-# Kurzfassung 11.12.2026 23:41
+# Kurzfassung 12.12.2026 00:11
 
-**Markt:** Nasdaq 100 +1,3 % (200T -6,7 %), S&P 500 +0,3 % (200T -4,2 %), DAX -1,1 % (200T +1,1 %)
+**Markt:** Nasdaq 100 +1,3 % (200T -6,7 %), S&P 500 +0,3 % (200T -4,2 %), DAX -1,3 % (200T +0,9 %)
 **Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 24 (extreme Angst, Vorwoche 34), VIX 23,2
 **Zinsen:** US 10 Jahre 4,88 % (90T 4,96 %, 200T 4,66 %, Hoch 12 M 5,31 %), 30 Jahre 5,27 %, Kurve 10J−3M +0,64
-**Depot:** 323.831 € (-3.121 € heute), seit Kauf +53,7 %
+**Depot:** 323.662 € (-3.277 € heute), seit Kauf +53,7 %
 **Schwächste:** Generate Biomedicines -8,7 %, Trend Micro Inc. -7,3 %, FRONTLINE PLC DL 1 -6,5 %, CLOUDFLARE INC. A DL-, -6,5 %
 **Stärkste:** BROADCOM INC. DL-,001 +8,7 %, META PLATF. A DL-,0000 +5,9 %, MONOLITHIC POWER DL-,0 +5,6 %, SailPoint Inc. +5,3 %
 
 **Wichtig heute:**
-- DAX nähert sich der 200-Tage-Linie: nur noch 1,1 % darüber.
-- Brookfield Corporation (BN) notiert unter der 200-Tage-Linie (-0,3 %).
+- nichts
 
 **Nahe an deinen Kaufzonen (bis 8 %):**
 - Microsoft: 407,66 €, Zone 447,00 € (-8,8 %)
@@ -35,14 +34,14 @@
 - Astera Labs: Kursziel −50 % vom Hoch = 241,51, Kurs 187,07 (-22,5 %)
 - Marvell Technology: 137,95 €, Zone 198,00 € (-30,3 %)
 - Marvell Technology: Kursziel −40 % vom Hoch = 189,77, Kurs 148,86 (-21,6 %)
-- Hermès: 1.230,00 €, Zone 1.250,00 € (-1,6 %)
-- Hermès: Kursziel −40 % vom Hoch = 1.330,59, Kurs 1.230,00 (-7,6 %)
+- Hermès: 1.231,50 €, Zone 1.250,00 € (-1,5 %)
+- Hermès: Kursziel −40 % vom Hoch = 1.330,59, Kurs 1.231,50 (-7,4 %)
 - First Solar: 133,96 €, Zone 141,00 € (-5,0 %)
 - First Solar: Kursziel −40 % vom Hoch = 190,95, Kurs 144,56 (-24,3 %)
 - Enphase Energy: 18,79 €, Zone 20,50 € (-8,3 %)
 - Enphase Energy: Kursziel −40 % vom Hoch = 43,40, Kurs 20,28 (-53,3 %)
-- Schneider Electric: 226,00 €, Zone 228,00 € (-0,9 %)
+- Schneider Electric: 224,60 €, Zone 228,00 € (-1,5 %)
 - HSBC: 14,60 €, Zone 15,10 € (-3,3 %)
-- Münchener Rück: 577,80 €, Zone 538,00 € (+7,4 %)
+- Münchener Rück: 576,40 €, Zone 538,00 € (+7,1 %)
 
-Weitere Hinweise: 0 neu, 375 aktiv. Vollständig: reports/2026-12-11_2341.md
+Weitere Hinweise: 1 neu, 376 aktiv. Vollständig: reports/2026-12-12_0011.md
