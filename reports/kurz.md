@@ -1,4 +1,4 @@
-# Kurzfassung 11.12.2026 23:11
+# Kurzfassung 11.12.2026 23:41
 
 **Markt:** Nasdaq 100 +1,3 % (200T -6,7 %), S&P 500 +0,3 % (200T -4,2 %), DAX -1,1 % (200T +1,1 %)
 **Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 24 (extreme Angst, Vorwoche 34), VIX 23,2
@@ -45,4 +45,4 @@
 - HSBC: 14,60 €, Zone 15,10 € (-3,3 %)
 - Münchener Rück: 577,80 €, Zone 538,00 € (+7,4 %)
 
-Weitere Hinweise: 0 neu, 375 aktiv. Vollständig: reports/2026-12-11_2311.md
+Weitere Hinweise: 0 neu, 375 aktiv. Vollständig: reports/2026-12-11_2341.md
