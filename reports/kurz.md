@@ -1,9 +1,9 @@
-# Kurzfassung 12.12.2026 01:49
+# Kurzfassung 12.12.2026 08:28
 
-**Markt:** Nasdaq 100 +1,3 % (200T -6,7 %), S&P 500 +0,3 % (200T -4,2 %), DAX -1,3 % (200T +0,9 %)
+**Markt:** Nasdaq 100 +1,3 % (200T -6,7 %), S&P 500 +0,3 % (200T -4,2 %), DAX -1,1 % (200T +1,1 %)
 **Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 24 (extreme Angst, Vorwoche 34), VIX 23,2
 **Zinsen:** US 10 Jahre 4,88 % (90T 4,96 %, 200T 4,66 %, Hoch 12 M 5,31 %), 30 Jahre 5,27 %, Kurve 10J−3M +0,64
-**Depot:** 324.202 € (-3.279 € heute), seit Kauf +53,9 %
+**Depot:** 324.210 € (-3.269 € heute), seit Kauf +53,9 %
 **Schwächste:** Generate Biomedicines -8,7 %, Trend Micro Inc. -7,3 %, FRONTLINE PLC DL 1 -6,5 %, CLOUDFLARE INC. A DL-, -6,5 %
 **Stärkste:** BROADCOM INC. DL-,001 +8,7 %, META PLATF. A DL-,0000 +5,9 %, MONOLITHIC POWER DL-,0 +5,6 %, SailPoint Inc. +5,3 %
 
@@ -44,4 +44,4 @@
 - HSBC: 14,61 €, Zone 15,10 € (-3,2 %)
 - Münchener Rück: 576,40 €, Zone 538,00 € (+7,1 %)
 
-Weitere Hinweise: 0 neu, 376 aktiv. Vollständig: reports/2026-12-12_0149.md
+Weitere Hinweise: 1 neu, 377 aktiv. Vollständig: reports/2026-12-12_0828.md
