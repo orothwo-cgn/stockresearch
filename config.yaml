@@ -125,7 +125,8 @@ watchlist:
     DDOG: { name: Datadog, kaufzonen_eur: [154, 142] }   # aufgenommen 11.10.2026; Zonen 05.11.2026 nach Regel (−8 % / −15 %), Kurs 167,52 €
     FTNT: { name: Fortinet, kaufzonen_eur: [107, 99] }   # 29.10.2026: Q3-Marge verfehlt, vorbörslich 116 € (−34 % vom Hoch, knapp über 200T 115 €); Zonen −8 % / −15 % vom Kurs
     TWLO: { name: Twilio, kaufzonen_eur: [165, 153] }   # aufgenommen 30.10.2026, im Depot; schwacher Ausblick, vorbörslich 180 € (−35 % vom Hoch, 200T 168 €); Zonen −8 % / −15 % vom Kurs
-    NOW: { name: ServiceNow, kaufzonen_eur: [101.5, 94] }   # aufgenommen 29.10.2026, im Depot; Q3 knapp verfehlt, vorbörslich 110 € (−36 % vom Hoch, 200T 103 €); Zonen −8 % / −15 % vom Kurs
+    NOW: { name: ServiceNow, kaufzonen_eur: [64.5, 60] }   # Zonen neu 13.12.2026 nach Regel (−8 % / −15 %, Kurs 70,20 € = 75,55 $ liegt am 52-W-Tief); alte Zonen 101,5/94 € unterschritten. Aufgenommen 29.10.2026, im Depot; Q3 knapp verfehlt, vorbörslich 110 € (−36 % vom Hoch, 200T 103 €); Zonen −8 % / −15 % vom Kurs
+    CRM: { name: Salesforce, kaufzonen_eur: [141, 136] }   # aufgenommen 13.12.2026, im Depot; Zonen nach Regel (−8 % / 52-W-Tief 146,32 $ = 136 €), Kurs 152,90 € (164,55 $, −38 % vom 52-W-Hoch)
     VRT: { name: Vertiv, fruehwarnung: true, kaufzonen_eur: [185, 170], ziel_unter_hoch: 50 }   # 14.10.2026: Zonen ca. −45 % / −50 % vom 52-W-Hoch (337,85 €); 23.10.2026: 2 Stück zu 171 € nachgekauft (jetzt 41)
   wartebank:   # interessant, aber aktuell zu teuer: auf Rücksetzer warten (Halbleiter-Ausrüstung/-Test)
     # Kaufzonen: 5 % bzw. 15 % unter der 200-Tage-Linie, Stand 08.10.2026 (200T wandert mit, gelegentlich neu setzen)
