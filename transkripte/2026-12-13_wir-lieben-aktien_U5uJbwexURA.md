@@ -1,0 +1,11 @@
+# Silber -70 %: Die Kaufchance des Jahrzehnts?
+
+- Kanal: Wir lieben Aktien
+- Quelle: Wir lieben Aktien
+- Datum: 13.12.2026
+- Link: https://www.youtube.com/watch?v=U5uJbwexURA
+- Ausgewertet: ja
+
+## Transkript
+
+Was ist hier eigentlich bei Silber los? Seit Anfang des Jahres hat der Silberkurs ungefähr 70 % an Wert einbüßen müssen. Frage ist, ist das jetzt eine richtig gute Kaufchance oder sollte man lieber die Finger weglassen? Um das einzuordnen, was hier gerade passiert, müssen wir erstmal ein bisschen rauszoomen und uns wirklich die langfristige Entwicklung von Silber ansehen. Und die besteht aus temporären Booms und dann immer wieder auch großen Korrekturen, temporären Booms und vielleicht auch mal sehr sehr langen Korrekturen. Und das ist bei Silber eben immer wieder verschieden. Also wir haben hier keine gleichmäßige Struktur. Was man aber in jedem Fall sagen kann, ist, dass so eine 70% Korrektur immer wieder stattfindet. Also das hier z.B. war auch eine 60% Korrektur. Das hier war eine 90% Korrektur. Das hier war eine Korrektur um fast äh um fast 80 %. Also das ist nichts total Untypisches und wichtig ist eben zu wissen, wo sich so ein Kurs wieder stabilisieren kann. Und wir sind hier eben in einer schönen Unterstützungszone der alten Hochs aus 1980 und 2011. Und wenn hier die Stabilisierung gelingt, gehe ich auch vom nächsten Impuls aus. Dafür müssen wir aber wissen, wie so eine Stabilisierung aussehen muss. Wir sind zwar in diesem Unterstützungsbereich, aber was wir noch nicht haben, ist, dass wir diesen Bereich wirklich annehmen. Also das hier ist eine schöne Seitwärtsphase damals gewesen. Hier scheinen sich die Marktteilnehmer gerne aufzuhalten. Und deswegen will ich hier sehen, dass wir diesen Preisbereich eben wieder annehmen, einen Boden bilden und zur Oberseite ausbrechen. Erst wenn so etwas passiert und das geschieht nicht in zwei Wochen, das geschieht, wie wir hier sehen, über einen längeren Zeitraum, genauso, wenn man sich hier die Bodenbildung anzieht. Erst wenn das passiert, kann man Silber wieder falten bullisch sehen. Und wenn wir dann einen dynamischen Trend entwickeln, dann können wir auch auf die nachhaltig bullische Seite in Richtung neuer Allzeithochs denken. Alles andere ist vorher reines Wunschdenken. Ich halte euch dazu auf dem Laufenden, also folgt mir, um das nicht zu verpassen.
