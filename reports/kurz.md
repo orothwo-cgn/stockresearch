@@ -1,9 +1,9 @@
-# Kurzfassung 15.12.2026 23:11
+# Kurzfassung 15.12.2026 23:41
 
 **Markt:** Nasdaq 100 -0,9 % (200T -8,8 %), S&P 500 -1,3 % (200T -6,5 %), DAX -0,9 % (200T +0,4 %)
 **Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 22 (extreme Angst, Vorwoche 29), VIX 25,4
 **Zinsen:** US 10 Jahre 4,84 % (90T 4,96 %, 200T 4,67 %, Hoch 12 M 5,31 %), 30 Jahre 5,24 %, Kurve 10J−3M +0,57
-**Depot:** 320.611 € (-1.712 € heute), seit Kauf +52,2 %
+**Depot:** 320.616 € (-1.713 € heute), seit Kauf +52,2 %
 **Schwächste:** CIRCLE INT.GRP A DL-,0 -6,0 %, Ares Capital Corp. -5,1 %, Pfizer Inc. -4,9 %, Incyte Corp. -4,8 %
 **Stärkste:** CLOUDFLARE INC. A DL-, +10,3 %, Oracle Corp. +9,9 %, DATADOG INC. A DL-,000 +6,3 %, Okta Inc. +5,2 %
 
@@ -45,4 +45,4 @@
 - HSBC: 14,10 €, Zone 15,10 € (-6,6 %)
 - Münchener Rück: 572,20 €, Zone 538,00 € (+6,4 %)
 
-Weitere Hinweise: 2 neu, 398 aktiv. Vollständig: reports/2026-12-15_2311.md
+Weitere Hinweise: 0 neu, 398 aktiv. Vollständig: reports/2026-12-15_2341.md
