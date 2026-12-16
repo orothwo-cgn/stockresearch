@@ -1,14 +1,14 @@
-# Kurzfassung 16.12.2026 23:40
+# Kurzfassung 17.12.2026 00:11
 
-**Markt:** Nasdaq 100 +2,0 % (200T -7,0 %), S&P 500 +1,2 % (200T -5,4 %), DAX -1,3 % (200T -0,9 %)
+**Markt:** Nasdaq 100 +2,0 % (200T -7,0 %), S&P 500 +1,2 % (200T -5,4 %), DAX -1,4 % (200T -1,0 %)
 **Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 23 (extreme Angst, Vorwoche 28), VIX 23,8
 **Zinsen:** US 10 Jahre 4,89 % (90T 4,97 %, 200T 4,68 %, Hoch 12 M 5,31 %), 30 Jahre 5,30 %, Kurve 10J−3M +0,62
-**Depot:** 325.260 € (+2.805 € heute), seit Kauf +54,4 %
-**Schwächste:** Coinbase Global Inc. -4,1 %, Pfizer Inc. -4,1 %, LVMH EO 0,3 -3,4 %, XPENG INC. SP.ADS/2 CL -3,3 %
+**Depot:** 325.248 € (+2.797 € heute), seit Kauf +54,4 %
+**Schwächste:** Coinbase Global Inc. -4,1 %, Pfizer Inc. -4,1 %, LVMH EO 0,3 -3,5 %, ESSILORLUXO. INH. EO - -3,4 %
 **Stärkste:** LUMEN TECHNOLOGIES DL +8,9 %, MONOLITHIC POWER DL-,0 +8,0 %, Lam Research Corp. +7,9 %, Vertiv Holdings Co. +7,7 %
 
 **Wichtig heute:**
-- DAX notiert unter der 200-Tage-Linie (-0,9 %).
+- nichts
 
 **Nahe an deinen Kaufzonen (bis 8 %):**
 - Microsoft: 395,73 €, Zone 447,00 € (-11,5 %)
@@ -33,15 +33,15 @@
 - Astera Labs: Kursziel −50 % vom Hoch = 241,51, Kurs 207,41 (-14,1 %)
 - Marvell Technology: 149,14 €, Zone 198,00 € (-24,7 %)
 - Marvell Technology: Kursziel −40 % vom Hoch = 189,77, Kurs 159,15 (-16,1 %)
-- Hermès: 1.165,00 €, Zone 1.250,00 € (-6,8 %)
-- Hermès: Kursziel −40 % vom Hoch = 1.330,59, Kurs 1.165,00 (-12,4 %)
+- Hermès: 1.166,00 €, Zone 1.250,00 € (-6,7 %)
+- Hermès: Kursziel −40 % vom Hoch = 1.330,59, Kurs 1.166,00 (-12,4 %)
 - BNY Mellon: 126,86 €, Zone 118,00 € (+7,5 %)
 - First Solar: 131,70 €, Zone 141,00 € (-6,6 %)
 - First Solar: Kursziel −40 % vom Hoch = 190,95, Kurs 140,54 (-26,4 %)
 - Enphase Energy: 19,28 €, Zone 20,50 € (-6,0 %)
 - Enphase Energy: Kursziel −40 % vom Hoch = 43,40, Kurs 20,57 (-52,6 %)
-- Schneider Electric: 221,10 €, Zone 228,00 € (-3,0 %)
-- HSBC: 13,81 €, Zone 15,10 € (-8,5 %)
-- Münchener Rück: 571,40 €, Zone 538,00 € (+6,2 %)
+- Schneider Electric: 220,05 €, Zone 228,00 € (-3,5 %)
+- HSBC: 13,81 €, Zone 15,10 € (-8,6 %)
+- Münchener Rück: 571,00 €, Zone 538,00 € (+6,1 %)
 
-Weitere Hinweise: 0 neu, 391 aktiv. Vollständig: reports/2026-12-16_2340.md
+Weitere Hinweise: 0 neu, 390 aktiv. Vollständig: reports/2026-12-17_0011.md
