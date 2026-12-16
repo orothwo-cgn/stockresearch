@@ -1,49 +1,50 @@
-# Kurzfassung 16.12.2026 16:41
+# Kurzfassung 16.12.2026 17:11
 
-**Markt:** Nasdaq 100 +1,0 % (200T -7,9 %), S&P 500 +0,2 % (200T -6,4 %), DAX -1,2 % (200T -0,8 %)
-**Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 22 (extreme Angst, Vorwoche 28), VIX 24,7
-**Zinsen:** US 10 Jahre 4,88 % (90T 4,97 %, 200T 4,68 %, Hoch 12 M 5,31 %), 30 Jahre 5,29 %, Kurve 10J−3M +0,60
-**Depot:** 323.011 € (+1.095 € heute), seit Kauf +53,3 %
-**Schwächste:** Coinbase Global Inc. -5,5 %, Salesforce Inc. -4,2 %, ESSILORLUXO. INH. EO - -4,0 %, CIRCLE INT.GRP A DL-,0 -3,6 %
-**Stärkste:** Lam Research Corp. +7,0 %, MONOLITHIC POWER DL-,0 +6,0 %, LUMEN TECHNOLOGIES DL +6,0 %, Onto Innovation Inc. +5,3 %
+**Markt:** Nasdaq 100 +0,3 % (200T -8,6 %), S&P 500 -0,1 % (200T -6,6 %), DAX -1,2 % (200T -0,9 %)
+**Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 21 (extreme Angst, Vorwoche 28), VIX 24,9
+**Zinsen:** US 10 Jahre 4,87 % (90T 4,97 %, 200T 4,68 %, Hoch 12 M 5,31 %), 30 Jahre 5,29 %, Kurve 10J−3M +0,59
+**Depot:** 321.095 € (-856 € heute), seit Kauf +52,4 %
+**Schwächste:** Coinbase Global Inc. -5,7 %, Salesforce Inc. -4,1 %, ServiceNow Inc. -3,8 %, XPENG INC. SP.ADS/2 CL -3,8 %
+**Stärkste:** LUMEN TECHNOLOGIES DL +6,2 %, Lam Research Corp. +5,1 %, MONOLITHIC POWER DL-,0 +4,5 %, Qnity Electronics Inc. +4,1 %
 
 **Wichtig heute:**
-- DAX notiert unter der 200-Tage-Linie (-0,8 %).
+- DAX notiert unter der 200-Tage-Linie (-0,9 %).
 
 **Nahe an deinen Kaufzonen (bis 8 %):**
-- Apple: 303,15 €, Zone 282,00 € (+7,5 %)
-- Microsoft: 392,97 €, Zone 447,00 € (-12,1 %)
-- Alphabet: 243,34 €, Zone 240,00 € (+1,4 %)
-- Alphabet: Kursziel −40 % vom Hoch = 241,09, Kurs 260,28 (+8,0 %)
-- Datadog: Kursziel −40 % vom Hoch = 175,96, Kurs 186,12 (+5,8 %)
-- Twilio: 168,55 €, Zone 165,00 € (+2,2 %)
-- Twilio: Kursziel −40 % vom Hoch = 180,76, Kurs 180,29 (-0,3 %)
-- ServiceNow: Kursziel −40 % vom Hoch = 95,38, Kurs 74,69 (-21,7 %)
-- Salesforce: 144,32 €, Zone 141,00 € (+2,4 %)
-- Salesforce: Kursziel −40 % vom Hoch = 158,65, Kurs 154,37 (-2,7 %)
-- Vertiv: 165,39 €, Zone 185,00 € (-10,6 %)
-- Vertiv: Kursziel −50 % vom Hoch = 187,93, Kurs 176,91 (-5,9 %)
-- KLA: 131,13 €, Zone 152,00 € (-13,7 %)
-- KLA: Kursziel −50 % vom Hoch = 150,46, Kurs 140,26 (-6,8 %)
-- Onto Innovation: 162,57 €, Zone 217,00 € (-25,1 %)
-- Onto Innovation: Kursziel −50 % vom Hoch = 189,23, Kurs 173,89 (-8,1 %)
-- Qnity Electronics: 100,82 €, Zone 107,00 € (-5,8 %)
-- Qnity Electronics: Kursziel −40 % vom Hoch = 105,24, Kurs 107,84 (+2,5 %)
-- Teradyne: 217,51 €, Zone 287,00 € (-24,2 %)
-- Teradyne: Kursziel −40 % vom Hoch = 290,01, Kurs 232,66 (-19,8 %)
-- Astera Labs: 185,23 €, Zone 218,00 € (-15,0 %)
-- Astera Labs: Kursziel −50 % vom Hoch = 241,51, Kurs 198,13 (-18,0 %)
-- Marvell Technology: 143,99 €, Zone 198,00 € (-27,3 %)
-- Marvell Technology: Kursziel −40 % vom Hoch = 189,77, Kurs 154,02 (-18,8 %)
-- Hermès: 1.171,00 €, Zone 1.250,00 € (-6,3 %)
-- Hermès: Kursziel −40 % vom Hoch = 1.330,59, Kurs 1.171,00 (-12,0 %)
-- BNY Mellon: 125,56 €, Zone 118,00 € (+6,4 %)
-- First Solar: 126,71 €, Zone 141,00 € (-10,1 %)
-- First Solar: Kursziel −40 % vom Hoch = 190,95, Kurs 135,53 (-29,0 %)
-- Enphase Energy: 18,28 €, Zone 20,50 € (-10,8 %)
-- Enphase Energy: Kursziel −40 % vom Hoch = 43,40, Kurs 19,55 (-55,0 %)
-- Schneider Electric: 221,90 €, Zone 228,00 € (-2,7 %)
-- HSBC: 13,73 €, Zone 15,10 € (-9,1 %)
-- Münchener Rück: 570,00 €, Zone 538,00 € (+5,9 %)
+- Apple: 302,75 €, Zone 282,00 € (+7,4 %)
+- Microsoft: 391,78 €, Zone 447,00 € (-12,4 %)
+- Alphabet: 243,02 €, Zone 240,00 € (+1,3 %)
+- Alphabet: Kursziel −40 % vom Hoch = 241,09, Kurs 259,86 (+7,8 %)
+- Datadog: Kursziel −40 % vom Hoch = 175,96, Kurs 180,66 (+2,7 %)
+- Twilio: 166,26 €, Zone 165,00 € (+0,8 %)
+- Twilio: Kursziel −40 % vom Hoch = 180,76, Kurs 177,78 (-1,6 %)
+- ServiceNow: 69,49 €, Zone 64,50 € (+7,7 %)
+- ServiceNow: Kursziel −40 % vom Hoch = 95,38, Kurs 74,31 (-22,1 %)
+- Salesforce: 144,47 €, Zone 141,00 € (+2,5 %)
+- Salesforce: Kursziel −40 % vom Hoch = 158,65, Kurs 154,48 (-2,6 %)
+- Vertiv: 163,68 €, Zone 185,00 € (-11,5 %)
+- Vertiv: Kursziel −50 % vom Hoch = 187,93, Kurs 175,02 (-6,9 %)
+- KLA: 129,41 €, Zone 152,00 € (-14,9 %)
+- KLA: Kursziel −50 % vom Hoch = 150,46, Kurs 138,38 (-8,0 %)
+- Onto Innovation: 159,84 €, Zone 217,00 € (-26,3 %)
+- Onto Innovation: Kursziel −50 % vom Hoch = 189,23, Kurs 170,91 (-9,7 %)
+- Qnity Electronics: 100,04 €, Zone 107,00 € (-6,5 %)
+- Qnity Electronics: Kursziel −40 % vom Hoch = 105,24, Kurs 106,97 (+1,6 %)
+- Teradyne: 214,04 €, Zone 287,00 € (-25,4 %)
+- Teradyne: Kursziel −40 % vom Hoch = 290,01, Kurs 228,87 (-21,1 %)
+- Astera Labs: 180,36 €, Zone 218,00 € (-17,3 %)
+- Astera Labs: Kursziel −50 % vom Hoch = 241,51, Kurs 192,85 (-20,1 %)
+- Marvell Technology: 142,23 €, Zone 198,00 € (-28,2 %)
+- Marvell Technology: Kursziel −40 % vom Hoch = 189,77, Kurs 152,09 (-19,9 %)
+- Hermès: 1.173,00 €, Zone 1.250,00 € (-6,2 %)
+- Hermès: Kursziel −40 % vom Hoch = 1.330,59, Kurs 1.173,00 (-11,8 %)
+- BNY Mellon: 126,50 €, Zone 118,00 € (+7,2 %)
+- First Solar: 126,66 €, Zone 141,00 € (-10,2 %)
+- First Solar: Kursziel −40 % vom Hoch = 190,95, Kurs 135,44 (-29,1 %)
+- Enphase Energy: 18,32 €, Zone 20,50 € (-10,6 %)
+- Enphase Energy: Kursziel −40 % vom Hoch = 43,40, Kurs 19,59 (-54,9 %)
+- Schneider Electric: 220,60 €, Zone 228,00 € (-3,2 %)
+- HSBC: 13,71 €, Zone 15,10 € (-9,2 %)
+- Münchener Rück: 569,80 €, Zone 538,00 € (+5,9 %)
 
-Weitere Hinweise: 13 neu, 398 aktiv. Vollständig: reports/2026-12-16_1641.md
+Weitere Hinweise: 13 neu, 398 aktiv. Vollständig: reports/2026-12-16_1711.md
