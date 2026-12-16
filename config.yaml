@@ -158,7 +158,7 @@ watchlist:
     IEF: { name: US-Staatsanleihen 7-10 Jahre (iShares IEF) }
     TLT: { name: US-Staatsanleihen 20+ Jahre (iShares TLT) }
   dividende:
-    HSBA.L: { name: HSBC, kaufzonen_eur: [15.10, 14.15] }   # Nachkauf-Tranchen: −20 % / −25 % vom 52-W-Hoch (18,84 €), Stand 08.10.2026; 27.10.2026: 40 Stück zu 15,24 € nachgekauft (jetzt 1.156)
+    HSBA.L: { name: HSBC, kaufzonen_eur: [15.10, 14.15, 13.30, 11.95] }   # 16.12.2026: Zone 3 = 1-J-Tief/Jefferies-Ziel (~1.115 p), Zone 4 = Kurs bei Ø5J-Dividendenrendite 5,6 % (~1.000 p); Kurs 13,77 € (1.154,6 p), Nutzer sieht HSBC als langfristige Dividendenposition (keine UK-Quellensteuer). Nachkauf-Tranchen: −20 % / −25 % vom 52-W-Hoch (18,84 €), Stand 08.10.2026; 27.10.2026: 40 Stück zu 15,24 € nachgekauft (jetzt 1.156)
     ALV.DE: { name: Allianz, kaufzonen_eur: [380, 350] }   # Zonen 05.11.2026 nach Regel (Rendite 3.9 % → Ø5J 4.68), Kurs 458,4 €
     MUV2.DE: { name: Münchener Rück, kaufzonen_eur: [538, 495] }   # Zonen 05.11.2026 nach Regel (−8 %), Kurs 584,4 €
     BATS.L: { name: British American Tobacco, kaufzonen_eur: [44.5, 41.0] }   # Zonen 05.11.2026 nach Regel (Rendite 5.4 % → Ø5J 7.03), Kurs 55,72 €
