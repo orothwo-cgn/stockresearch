@@ -1,11 +1,11 @@
 {
  "fenster_tage": 30,
- "videos": 667,
+ "videos": 673,
  "titel": [
   {
    "ticker": "MSFT",
    "name": "Microsoft",
-   "anzahl": 23,
+   "anzahl": 24,
    "kanaele": [
     "ALWAYS AHEAD (François Bloch / payOFF The Week)",
     "ALWAYS AHEAD (François Bloch)",
@@ -15,14 +15,22 @@
     "Wir lieben Aktien",
     "aktienlust"
    ],
-   "hauptthema": 3,
+   "hauptthema": 4,
    "tendenzen": {
+    "beobachten": 2,
     "neutral": 14,
     "kaufen": 6,
-    "halten": 2,
-    "beobachten": 1
+    "halten": 2
    },
    "letzte": [
+    {
+     "datum": "2026-12-15",
+     "kanal": "InvestIngenieur",
+     "tendenz": "beobachten",
+     "these": "Von ca. 560 auf 430 $ gefallen wegen Capex (175 Mrd. $) und FCF −27 %; These Azure/OpenAI, Auftragsbestand 678 Mrd. $. Platz 4, weil im Chart noch kein Boden; Position des Sprechers schon gefüllt.",
+     "kaufzone_oder_ziel": "Support um 428 $ (ca. 395 €), zweite Zone um 357 $ (ca. 332 €); dort will er 10–15 Stück nachlegen",
+     "titel": "Warren Buffetts Erfolgsprinzip: Diese 4 Aktien sind jetzt spannend!"
+    },
     {
      "datum": "2026-12-14",
      "kanal": "Wir lieben Aktien",
@@ -46,21 +54,13 @@
      "these": "Azure und Copilot wachsen stark, direkter Zugriff auf OpenAI; Bewertung höher als bei den anderen Hyperscalern, aber nicht teuer.",
      "kaufzone_oder_ziel": null,
      "titel": "Weihnachtsgeschenke: Hier lohnt es sich zuzugreifen!"
-    },
-    {
-     "datum": "2026-12-10",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "halten",
-     "these": "KGV 24, erwartet 15,7 für 2029, konservativste Hyperscaler-Strategie, verliert aber Momentum und hängt an OpenAI; Alphabet wird im direkten Vergleich vorgezogen.",
-     "kaufzone_oder_ziel": "Bei tieferer Korrektur und Bodenbildung in der Unterstützungszone/Kurslücke weiter unten Kaufkandidat (kein Wert genannt)",
-     "titel": "8 Aktien im Check: NVIDIA 10Q ist da - JETZT KAUFEN?!"
     }
    ]
   },
   {
    "ticker": "NVDA",
    "name": "Nvidia",
-   "anzahl": 119,
+   "anzahl": 114,
    "kanaele": [
     "ALWAYS AHEAD (François Bloch / payOFF The Week)",
     "Beating Beta",
@@ -69,14 +69,13 @@
     "Wir lieben Aktien",
     "aktienlust"
    ],
-   "hauptthema": 94,
+   "hauptthema": 92,
    "tendenzen": {
     "beobachten": 71,
-    "neutral": 27,
-    "halten": 7,
-    "kaufen": 10,
-    "meiden": 3,
-    "nachkaufen": 1
+    "neutral": 26,
+    "halten": 5,
+    "kaufen": 9,
+    "meiden": 3
    },
    "letzte": [
     {
@@ -116,7 +115,7 @@
   {
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "anzahl": 56,
+   "anzahl": 55,
    "kanaele": [
     "Beating Beta",
     "InvestIngenieur",
@@ -126,13 +125,21 @@
    ],
    "hauptthema": 27,
    "tendenzen": {
-    "kaufen": 38,
+    "kaufen": 37,
     "neutral": 3,
     "beobachten": 12,
     "halten": 2,
     "nachkaufen": 1
    },
    "letzte": [
+    {
+     "datum": "2026-12-15",
+     "kanal": "InvestIngenieur",
+     "tendenz": "kaufen",
+     "these": "Margen sinken, weil Rechenzentren zugemietet werden müssen (Cloud-Auftragsbestand 561 Mrd. $); Suche und YouTube tragen; Risiko Überkapazitäten. Platz 3, Chart stabilisiert sich.",
+     "kaufzone_oder_ziel": "263 bis 251 $ (234–245 €)",
+     "titel": "Warren Buffetts Erfolgsprinzip: Diese 4 Aktien sind jetzt spannend!"
+    },
     {
      "datum": "2026-12-14",
      "kanal": "Wir lieben Aktien",
@@ -156,14 +163,6 @@
      "these": "Verdient mit Gemini bereits Geld; große Hyperscaler profitieren von hohen Cashflows, während kleinere Anbieter schwerer an Finanzierung kommen.",
      "kaufzone_oder_ziel": null,
      "titel": "Wenige Volltreffer an der Börse machen DICH reich!"
-    },
-    {
-     "datum": "2026-12-13",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "kaufen",
-     "these": "Unter den Hyperscalern sieht der Sprecher bei Alphabet die besseren Kaufchancen und bezeichnet sie als seinen Favoriten; das Verhalten in Korrekturen sei gut einschätzbar.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Peter Thiel kauft DIESE Aktien – weiß er mehr als wir?!"
     }
    ]
   },
@@ -222,7 +221,7 @@
   {
    "ticker": "AMZN",
    "name": "Amazon",
-   "anzahl": 25,
+   "anzahl": 24,
    "kanaele": [
     "Beating Beta",
     "InvestIngenieur",
@@ -232,7 +231,7 @@
    ],
    "hauptthema": 8,
    "tendenzen": {
-    "kaufen": 11,
+    "kaufen": 10,
     "neutral": 7,
     "beobachten": 5,
     "halten": 2
@@ -275,7 +274,7 @@
   {
    "ticker": "NFLX",
    "name": "Netflix",
-   "anzahl": 10,
+   "anzahl": 11,
    "kanaele": [
     "ALWAYS AHEAD (François Bloch)",
     "InvestIngenieur",
@@ -285,7 +284,7 @@
    ],
    "hauptthema": 7,
    "tendenzen": {
-    "kaufen": 2,
+    "kaufen": 3,
     "beobachten": 5,
     "meiden": 2,
     "neutral": 1
@@ -298,6 +297,14 @@
      "these": "KGV 17 nach ca. 60 % Korrektur, wiederkehrende Abo-Erlöse, kaum KI-Disruption; Ackman investiert.",
      "kaufzone_oder_ziel": "Stabilisierungszone 50-60 $",
      "titel": "Börsen-Milliardär setzt massiv auf Netflix"
+    },
+    {
+     "datum": "2026-12-15",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "kaufen",
+     "these": "Bewertung deutlich unter 20, weiter gute Wachstumsraten; 'hat sich verlaufen'.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Top-Chancen bei den Flop-Aktien 2026"
     },
     {
      "datum": "2026-12-13",
@@ -314,14 +321,6 @@
      "these": "Deutlich korrigiert, 'super spannend', auf dem Schirm für einen Kauf noch dieses Jahr.",
      "kaufzone_oder_ziel": null,
      "titel": "Weihnachtsgeschenke: Hier lohnt es sich zuzugreifen!"
-    },
-    {
-     "datum": "2026-12-09",
-     "kanal": "ALWAYS AHEAD (François Bloch)",
-     "tendenz": "meiden",
-     "these": "Gefällt ihm gar nicht.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Top-Aktien mit François Bloch"
     }
    ]
   },
@@ -375,59 +374,6 @@
      "these": "Im Tiefflug; der Zukauf von ZScaler (im Transkript 'ZS') sei aus seiner Sicht zu teuer gewesen.",
      "kaufzone_oder_ziel": null,
      "titel": "Nvidia jetzt kaufen? (22 Top-Aktien mit François Bloch)"
-    }
-   ]
-  },
-  {
-   "ticker": "MUV2.DE",
-   "name": "Münchener Rück",
-   "anzahl": 8,
-   "kanaele": [
-    "ALWAYS AHEAD (François Bloch)",
-    "Beating Beta",
-    "Tim Schäfer",
-    "Wir lieben Aktien",
-    "aktienlust"
-   ],
-   "hauptthema": 1,
-   "tendenzen": {
-    "beobachten": 1,
-    "neutral": 2,
-    "halten": 4,
-    "kaufen": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-10",
-     "kanal": "aktienlust",
-     "tendenz": "beobachten",
-     "these": "Sprecher setzt weiter auf Dividendentitel, wartet aber auf günstigere Kurse, da Münchener Rück und Allianz gerade 'schweineteuer' seien.",
-     "kaufzone_oder_ziel": null,
-     "titel": "aktienlust Börsenshow mit Jürgen Schmitt, Mick Knauff, Lars Erichsen, Simon Betschinger uvm."
-    },
-    {
-     "datum": "2026-12-09",
-     "kanal": "ALWAYS AHEAD (François Bloch)",
-     "tendenz": "neutral",
-     "these": "Hat ein bisschen Schwierigkeiten.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Top-Aktien mit François Bloch"
-    },
-    {
-     "datum": "2026-12-07",
-     "kanal": "aktienlust",
-     "tendenz": "neutral",
-     "these": "DAX-Spitzenreiter des Tages, Versicherer insgesamt in Form.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Fed-Sitzung & Tesla-Hiobsbotschaft – Bitcoin und Nvidia weiter unter Druck!"
-    },
-    {
-     "datum": "2026-11-23",
-     "kanal": "Tim Schäfer",
-     "tendenz": "halten",
-     "these": "Substanzaktie, KGV 11, Dividendenrendite rund 4,5 %, nicht zu teuer, Richtung Allzeithoch 610 €.",
-     "kaufzone_oder_ziel": "Allzeithoch 610 €",
-     "titel": "Nvidia-Wahnsinn: Rückkehr des Gründers an die Spitze. Donald Trump holt ihn zurück. Aktie dreht auf"
     }
    ]
   },
@@ -692,18 +638,18 @@
   {
    "ticker": "BTC-USD",
    "name": "Bitcoin",
-   "anzahl": 9,
+   "anzahl": 8,
    "kanaele": [
     "Beating Beta",
     "Tim Schäfer",
     "Wir lieben Aktien",
     "aktienlust"
    ],
-   "hauptthema": 4,
+   "hauptthema": 3,
    "tendenzen": {
     "kaufen": 1,
     "halten": 4,
-    "beobachten": 2,
+    "beobachten": 1,
     "meiden": 2
    },
    "letzte": [
@@ -744,7 +690,7 @@
   {
    "ticker": "ALV.DE",
    "name": "Allianz",
-   "anzahl": 10,
+   "anzahl": 8,
    "kanaele": [
     "Beating Beta",
     "Tim Schäfer",
@@ -755,7 +701,7 @@
    "tendenzen": {
     "kaufen": 2,
     "beobachten": 2,
-    "halten": 6
+    "halten": 4
    },
    "letzte": [
     {
@@ -948,7 +894,7 @@
   {
    "ticker": "TSM",
    "name": "TSMC",
-   "anzahl": 11,
+   "anzahl": 10,
    "kanaele": [
     "Beating Beta",
     "Tim Schäfer",
@@ -958,7 +904,7 @@
    "hauptthema": 2,
    "tendenzen": {
     "neutral": 3,
-    "kaufen": 5,
+    "kaufen": 4,
     "halten": 1,
     "beobachten": 2
    },
@@ -998,9 +944,61 @@
    ]
   },
   {
+   "ticker": "MUV2.DE",
+   "name": "Münchener Rück",
+   "anzahl": 7,
+   "kanaele": [
+    "ALWAYS AHEAD (François Bloch)",
+    "Beating Beta",
+    "Tim Schäfer",
+    "aktienlust"
+   ],
+   "hauptthema": 1,
+   "tendenzen": {
+    "beobachten": 1,
+    "neutral": 2,
+    "halten": 3,
+    "kaufen": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-10",
+     "kanal": "aktienlust",
+     "tendenz": "beobachten",
+     "these": "Sprecher setzt weiter auf Dividendentitel, wartet aber auf günstigere Kurse, da Münchener Rück und Allianz gerade 'schweineteuer' seien.",
+     "kaufzone_oder_ziel": null,
+     "titel": "aktienlust Börsenshow mit Jürgen Schmitt, Mick Knauff, Lars Erichsen, Simon Betschinger uvm."
+    },
+    {
+     "datum": "2026-12-09",
+     "kanal": "ALWAYS AHEAD (François Bloch)",
+     "tendenz": "neutral",
+     "these": "Hat ein bisschen Schwierigkeiten.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Top-Aktien mit François Bloch"
+    },
+    {
+     "datum": "2026-12-07",
+     "kanal": "aktienlust",
+     "tendenz": "neutral",
+     "these": "DAX-Spitzenreiter des Tages, Versicherer insgesamt in Form.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Fed-Sitzung & Tesla-Hiobsbotschaft – Bitcoin und Nvidia weiter unter Druck!"
+    },
+    {
+     "datum": "2026-11-23",
+     "kanal": "Tim Schäfer",
+     "tendenz": "halten",
+     "these": "Substanzaktie, KGV 11, Dividendenrendite rund 4,5 %, nicht zu teuer, Richtung Allzeithoch 610 €.",
+     "kaufzone_oder_ziel": "Allzeithoch 610 €",
+     "titel": "Nvidia-Wahnsinn: Rückkehr des Gründers an die Spitze. Donald Trump holt ihn zurück. Aktie dreht auf"
+    }
+   ]
+  },
+  {
    "ticker": "SYK",
    "name": "Stryker",
-   "anzahl": 7,
+   "anzahl": 6,
    "kanaele": [
     "ALWAYS AHEAD (François Bloch)",
     "InvestIngenieur",
@@ -1010,7 +1008,7 @@
    "hauptthema": 1,
    "tendenzen": {
     "neutral": 2,
-    "kaufen": 3,
+    "kaufen": 2,
     "meiden": 1,
     "beobachten": 1
    },
@@ -1052,7 +1050,7 @@
   {
    "ticker": null,
    "name": "SpaceX",
-   "anzahl": 6,
+   "anzahl": 5,
    "kanaele": [
     "ALWAYS AHEAD (François Bloch / payOFF The Week)",
     "Beating Beta",
@@ -1062,7 +1060,7 @@
    "hauptthema": 0,
    "tendenzen": {
     "beobachten": 3,
-    "meiden": 3
+    "meiden": 2
    },
    "letzte": [
     {
@@ -1153,7 +1151,7 @@
   {
    "ticker": "META",
    "name": "Meta Platforms",
-   "anzahl": 14,
+   "anzahl": 13,
    "kanaele": [
     "Beating Beta",
     "Wir lieben Aktien",
@@ -1161,7 +1159,7 @@
    ],
    "hauptthema": 6,
    "tendenzen": {
-    "kaufen": 6,
+    "kaufen": 5,
     "neutral": 4,
     "beobachten": 4
    },
@@ -1353,6 +1351,56 @@
    ]
   },
   {
+   "ticker": "PEP",
+   "name": "PepsiCo",
+   "anzahl": 7,
+   "kanaele": [
+    "InvestIngenieur",
+    "Wir lieben Aktien",
+    "aktienlust"
+   ],
+   "hauptthema": 4,
+   "tendenzen": {
+    "kaufen": 5,
+    "neutral": 1,
+    "nachkaufen": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-15",
+     "kanal": "InvestIngenieur",
+     "tendenz": "kaufen",
+     "these": "Elliott treibt Umbau, laut WSJ prüft der Verwaltungsrat die Abgabe eigener Abfüllwerke nach Coca-Cola-Vorbild; KGV/KUV nahe 10-Jahres-Tief, Rendite über 4 %. Platz 2, Risiko Turnaround.",
+     "kaufzone_oder_ziel": "favorisierte Zone um 129–130 $ (ca. 120 €); 125 $ sollte halten",
+     "titel": "Warren Buffetts Erfolgsprinzip: Diese 4 Aktien sind jetzt spannend!"
+    },
+    {
+     "datum": "2026-12-09",
+     "kanal": "aktienlust",
+     "tendenz": "neutral",
+     "these": "Im Sommer von den Sprechern als langweilige Alternative zum KI-Hype genannt; heute keine neue Aussage.",
+     "kaufzone_oder_ziel": null,
+     "titel": "AUFGEPASST: Heute fällt die Entscheidung!"
+    },
+    {
+     "datum": "2026-12-06",
+     "kanal": "InvestIngenieur",
+     "tendenz": "kaufen",
+     "these": "Die Aktie hat sich im Chart stabilisiert, außerhalb der USA wächst der Konzern wieder gut, und der Sprecher erwartet eine Erholung des nordamerikanischen Marktes 2027; zudem ist der Investor Elliott eingestiegen.",
+     "kaufzone_oder_ziel": null,
+     "titel": "10 gefallene Aktien: Turnaround oder Falle?"
+    },
+    {
+     "datum": "2026-11-29",
+     "kanal": "InvestIngenieur",
+     "tendenz": "kaufen",
+     "these": "Kaufenswertere Alternative zu Coca-Cola: breiter aufgestellt (Pepsi, Mountain Dew, Gatorade, Lay's, Doritos, Quaker) mit engmaschigem Vertrieb, InvestingPro rund 13 % Kurspotenzial, Analysten sehen wegen des laufenden Turnarounds knapp 2 % Abwärtspotenzial; für ihn ein antizyklisches Turnaround-Play mit höherem Risiko, da kapitalintensiver.",
+     "kaufzone_oder_ziel": "Zone um 126 US-Dollar war besonders spannend; aktuell Widerstand bei 146 bis 147 US-Dollar, ein Test dieser Zone ist möglich",
+     "titel": "Nur 5 Aktien im Depot? Diese würde ich wählen!"
+    }
+   ]
+  },
+  {
    "ticker": "NKE",
    "name": "Nike",
    "anzahl": 7,
@@ -1456,7 +1504,7 @@
   {
    "ticker": "NOW",
    "name": "ServiceNow",
-   "anzahl": 10,
+   "anzahl": 9,
    "kanaele": [
     "InvestIngenieur",
     "Wir lieben Aktien",
@@ -1466,8 +1514,7 @@
    "tendenzen": {
     "kaufen": 3,
     "neutral": 2,
-    "beobachten": 4,
-    "nachkaufen": 1
+    "beobachten": 4
    },
    "letzte": [
     {
@@ -1500,108 +1547,6 @@
      "tendenz": "beobachten",
      "these": "Im Software-Sektor spannender als SAP: ähnliche Bewertung bei mehr Wachstum.",
      "kaufzone_oder_ziel": null,
-     "titel": "8 AKTIEN IM CHECK: Welche Aktien würde ich JETZT kaufen?"
-    }
-   ]
-  },
-  {
-   "ticker": "PEP",
-   "name": "PepsiCo",
-   "anzahl": 9,
-   "kanaele": [
-    "InvestIngenieur",
-    "Wir lieben Aktien",
-    "aktienlust"
-   ],
-   "hauptthema": 3,
-   "tendenzen": {
-    "neutral": 2,
-    "kaufen": 5,
-    "nachkaufen": 1,
-    "halten": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-09",
-     "kanal": "aktienlust",
-     "tendenz": "neutral",
-     "these": "Im Sommer von den Sprechern als langweilige Alternative zum KI-Hype genannt; heute keine neue Aussage.",
-     "kaufzone_oder_ziel": null,
-     "titel": "AUFGEPASST: Heute fällt die Entscheidung!"
-    },
-    {
-     "datum": "2026-12-06",
-     "kanal": "InvestIngenieur",
-     "tendenz": "kaufen",
-     "these": "Die Aktie hat sich im Chart stabilisiert, außerhalb der USA wächst der Konzern wieder gut, und der Sprecher erwartet eine Erholung des nordamerikanischen Marktes 2027; zudem ist der Investor Elliott eingestiegen.",
-     "kaufzone_oder_ziel": null,
-     "titel": "10 gefallene Aktien: Turnaround oder Falle?"
-    },
-    {
-     "datum": "2026-11-29",
-     "kanal": "InvestIngenieur",
-     "tendenz": "kaufen",
-     "these": "Kaufenswertere Alternative zu Coca-Cola: breiter aufgestellt (Pepsi, Mountain Dew, Gatorade, Lay's, Doritos, Quaker) mit engmaschigem Vertrieb, InvestingPro rund 13 % Kurspotenzial, Analysten sehen wegen des laufenden Turnarounds knapp 2 % Abwärtspotenzial; für ihn ein antizyklisches Turnaround-Play mit höherem Risiko, da kapitalintensiver.",
-     "kaufzone_oder_ziel": "Zone um 126 US-Dollar war besonders spannend; aktuell Widerstand bei 146 bis 147 US-Dollar, ein Test dieser Zone ist möglich",
-     "titel": "Nur 5 Aktien im Depot? Diese würde ich wählen!"
-    },
-    {
-     "datum": "2026-11-27",
-     "kanal": "InvestIngenieur",
-     "tendenz": "nachkaufen",
-     "these": "Getränke- und Snackgeschäft mit starken Marken, Nordamerika schwach (Konsumschwäche, verändertes Ernährungsverhalten), Gegensteuern durch neue Produkte und engere Verzahnung von Getränken und Snacks; Dividendenrendite über 4 %, 54 Jahre in Folge Dividendenerhöhung, KGV, KUV und KCV nahe historischer Tiefs, fairer Wert knapp 145 Euro (Kurs 131 Euro, rund 11 % Potenzial) bei Analystenziel von 129 Euro.",
-     "kaufzone_oder_ziel": "Supportzone um 126 US-Dollar (dort nachgekauft); Einstieg entweder bei Rücksetzer in diese Zone oder jetzt mit der Erholung",
-     "titel": "Black Friday an der Börse: 4 geile Dividenden-Schnäppchen!"
-    }
-   ]
-  },
-  {
-   "ticker": "AMD",
-   "name": "AMD",
-   "anzahl": 8,
-   "kanaele": [
-    "Beating Beta",
-    "Wir lieben Aktien",
-    "aktienlust"
-   ],
-   "hauptthema": 3,
-   "tendenzen": {
-    "kaufen": 2,
-    "neutral": 2,
-    "meiden": 1,
-    "beobachten": 3
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-09",
-     "kanal": "Beating Beta",
-     "tendenz": "kaufen",
-     "these": "Wird neben Broadcom als natürlicher Gewinner genannt, falls nur Nvidia beschädigt ist.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Anlegern ist noch nicht bewusst, welche Chancen es jetzt gibt / Diese Aktien kauft Baki Irmak"
-    },
-    {
-     "datum": "2026-12-02",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "AMD erzielt zusammen mit Taiwan rund 37 % des Umsatzes in China und fertigt ebenfalls bei TSMC.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Dieser Crash PULVERISIERT dein Depot!"
-    },
-    {
-     "datum": "2026-11-28",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "Aschenbrenner ist für AMD relativ bearish.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Ex-OpenAI-Insider warnt: NVIDIA, ASML & Apple werden VERLIEREN"
-    },
-    {
-     "datum": "2026-11-26",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "meiden",
-     "these": "KUV 15 nicht günstig, sehr ungleichmäßiger Trend, kurzfristig Topbildung; unter den Halbleitern eine der letzten Wahlen, Ausrüster wie Applied Materials oder Lam Research seien besser einschätzbar.",
-     "kaufzone_oder_ziel": "Korrektur Richtung 200-250 $ wäre antizyklisch attraktiv",
      "titel": "8 AKTIEN IM CHECK: Welche Aktien würde ich JETZT kaufen?"
     }
    ]
@@ -1657,9 +1602,60 @@
    ]
   },
   {
+   "ticker": "AMD",
+   "name": "AMD",
+   "anzahl": 7,
+   "kanaele": [
+    "Beating Beta",
+    "Wir lieben Aktien",
+    "aktienlust"
+   ],
+   "hauptthema": 3,
+   "tendenzen": {
+    "kaufen": 2,
+    "neutral": 2,
+    "meiden": 1,
+    "beobachten": 2
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-09",
+     "kanal": "Beating Beta",
+     "tendenz": "kaufen",
+     "these": "Wird neben Broadcom als natürlicher Gewinner genannt, falls nur Nvidia beschädigt ist.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Anlegern ist noch nicht bewusst, welche Chancen es jetzt gibt / Diese Aktien kauft Baki Irmak"
+    },
+    {
+     "datum": "2026-12-02",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "neutral",
+     "these": "AMD erzielt zusammen mit Taiwan rund 37 % des Umsatzes in China und fertigt ebenfalls bei TSMC.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Dieser Crash PULVERISIERT dein Depot!"
+    },
+    {
+     "datum": "2026-11-28",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "neutral",
+     "these": "Aschenbrenner ist für AMD relativ bearish.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Ex-OpenAI-Insider warnt: NVIDIA, ASML & Apple werden VERLIEREN"
+    },
+    {
+     "datum": "2026-11-26",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "meiden",
+     "these": "KUV 15 nicht günstig, sehr ungleichmäßiger Trend, kurzfristig Topbildung; unter den Halbleitern eine der letzten Wahlen, Ausrüster wie Applied Materials oder Lam Research seien besser einschätzbar.",
+     "kaufzone_oder_ziel": "Korrektur Richtung 200-250 $ wäre antizyklisch attraktiv",
+     "titel": "8 AKTIEN IM CHECK: Welche Aktien würde ich JETZT kaufen?"
+    }
+   ]
+  },
+  {
    "ticker": "NOVO-B.CO",
    "name": "Novo Nordisk",
-   "anzahl": 7,
+   "anzahl": 6,
    "kanaele": [
     "InvestIngenieur",
     "Wir lieben Aktien",
@@ -1668,7 +1664,7 @@
    "hauptthema": 3,
    "tendenzen": {
     "beobachten": 4,
-    "kaufen": 3
+    "kaufen": 2
    },
    "letzte": [
     {
@@ -1909,7 +1905,7 @@
   {
    "ticker": "LRCX",
    "name": "Lam Research",
-   "anzahl": 11,
+   "anzahl": 10,
    "kanaele": [
     "ALWAYS AHEAD (François Bloch / payOFF The Week)",
     "Wir lieben Aktien",
@@ -1918,7 +1914,7 @@
    "hauptthema": 1,
    "tendenzen": {
     "kaufen": 2,
-    "beobachten": 9
+    "beobachten": 8
    },
    "letzte": [
     {
@@ -1958,7 +1954,7 @@
   {
    "ticker": "ENR.DE",
    "name": "Siemens Energy",
-   "anzahl": 7,
+   "anzahl": 6,
    "kanaele": [
     "ALWAYS AHEAD (François Bloch / payOFF The Week)",
     "Wir lieben Aktien",
@@ -1969,8 +1965,7 @@
     "meiden": 2,
     "neutral": 2,
     "beobachten": 1,
-    "halten": 1,
-    "verkaufen": 1
+    "halten": 1
    },
    "letzte": [
     {
@@ -2090,55 +2085,6 @@
    ]
   },
   {
-   "ticker": "KLAC",
-   "name": "KLA",
-   "anzahl": 7,
-   "kanaele": [
-    "ALWAYS AHEAD (François Bloch / payOFF The Week)",
-    "Wir lieben Aktien",
-    "aktienlust"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "kaufen": 3,
-    "beobachten": 4
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-11",
-     "kanal": "aktienlust",
-     "tendenz": "kaufen",
-     "these": "Chip-Maschinenbauer wieder günstig zu haben.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Weihnachtsgeschenke: Hier lohnt es sich zuzugreifen!"
-    },
-    {
-     "datum": "2026-12-07",
-     "kanal": "aktienlust",
-     "tendenz": "kaufen",
-     "these": "KI-Zulieferer mit vollen Auftragsbüchern für zwei, drei Jahre; Kursdruck unbegründet, klare Käufe.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Fed-Sitzung & Tesla-Hiobsbotschaft – Bitcoin und Nvidia weiter unter Druck!"
-    },
-    {
-     "datum": "2026-12-01",
-     "kanal": "ALWAYS AHEAD (François Bloch / payOFF The Week)",
-     "tendenz": "beobachten",
-     "these": "Wie Lam Research: auf der Seite lassen, nichts machen.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Nvidia jetzt kaufen? (22 Top-Aktien mit François Bloch)"
-    },
-    {
-     "datum": "2026-11-27",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Hat eine gesunde Korrektur hinter sich, man kann sich nach Kaufchancen umsehen; die Aktie ist diese Woche in der Analyse.",
-     "kaufzone_oder_ziel": null,
-     "titel": "WICHTIG: Diese Aktien musst du JETZT KAUFEN!"
-    }
-   ]
-  },
-  {
    "ticker": "SNDK",
    "name": "Sandisk",
    "anzahl": 6,
@@ -2185,6 +2131,55 @@
      "these": "Nach Aktiensplit 8:1 und starkem Kursrückgang (umgerechnet von 300 auf rund 94 USD) immer noch kein Schnäppchen, aber technische Reaktion von 50 bis 60 % nicht schlecht.",
      "kaufzone_oder_ziel": null,
      "titel": "Nvidia-Comeback von Jensen Huang – ist das die Kehrtwende an der Börse?"
+    }
+   ]
+  },
+  {
+   "ticker": "KLAC",
+   "name": "KLA",
+   "anzahl": 6,
+   "kanaele": [
+    "ALWAYS AHEAD (François Bloch / payOFF The Week)",
+    "Wir lieben Aktien",
+    "aktienlust"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "kaufen": 3,
+    "beobachten": 3
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-11",
+     "kanal": "aktienlust",
+     "tendenz": "kaufen",
+     "these": "Chip-Maschinenbauer wieder günstig zu haben.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Weihnachtsgeschenke: Hier lohnt es sich zuzugreifen!"
+    },
+    {
+     "datum": "2026-12-07",
+     "kanal": "aktienlust",
+     "tendenz": "kaufen",
+     "these": "KI-Zulieferer mit vollen Auftragsbüchern für zwei, drei Jahre; Kursdruck unbegründet, klare Käufe.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Fed-Sitzung & Tesla-Hiobsbotschaft – Bitcoin und Nvidia weiter unter Druck!"
+    },
+    {
+     "datum": "2026-12-01",
+     "kanal": "ALWAYS AHEAD (François Bloch / payOFF The Week)",
+     "tendenz": "beobachten",
+     "these": "Wie Lam Research: auf der Seite lassen, nichts machen.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Nvidia jetzt kaufen? (22 Top-Aktien mit François Bloch)"
+    },
+    {
+     "datum": "2026-11-27",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Hat eine gesunde Korrektur hinter sich, man kann sich nach Kaufchancen umsehen; die Aktie ist diese Woche in der Analyse.",
+     "kaufzone_oder_ziel": null,
+     "titel": "WICHTIG: Diese Aktien musst du JETZT KAUFEN!"
     }
    ]
   },
@@ -2325,7 +2320,7 @@
   {
    "ticker": "CRWV",
    "name": "CoreWeave",
-   "anzahl": 16,
+   "anzahl": 15,
    "kanaele": [
     "Wir lieben Aktien",
     "aktienlust"
@@ -2333,7 +2328,7 @@
    "hauptthema": 6,
    "tendenzen": {
     "meiden": 7,
-    "neutral": 5,
+    "neutral": 4,
     "kaufen": 3,
     "beobachten": 1
    },
@@ -2375,7 +2370,7 @@
   {
    "ticker": "NBIS",
    "name": "Nebius",
-   "anzahl": 12,
+   "anzahl": 11,
    "kanaele": [
     "Wir lieben Aktien",
     "aktienlust"
@@ -2385,8 +2380,7 @@
     "meiden": 2,
     "neutral": 4,
     "kaufen": 1,
-    "beobachten": 4,
-    "nachkaufen": 1
+    "beobachten": 4
    },
    "letzte": [
     {
@@ -2476,7 +2470,7 @@
   {
    "ticker": "LOTB.BR",
    "name": "Lotus Bakeries",
-   "anzahl": 7,
+   "anzahl": 6,
    "kanaele": [
     "ALWAYS AHEAD (François Bloch / payOFF The Week)",
     "Wir lieben Aktien"
@@ -2485,8 +2479,7 @@
    "tendenzen": {
     "halten": 3,
     "meiden": 1,
-    "beobachten": 2,
-    "kaufen": 1
+    "beobachten": 2
    },
    "letzte": [
     {
@@ -2526,7 +2519,7 @@
   {
    "ticker": "TSLA",
    "name": "Tesla",
-   "anzahl": 5,
+   "anzahl": 4,
    "kanaele": [
     "Wir lieben Aktien",
     "aktienlust"
@@ -2534,7 +2527,7 @@
    "hauptthema": 3,
    "tendenzen": {
     "meiden": 3,
-    "verkaufen": 2
+    "verkaufen": 1
    },
    "letzte": [
     {
@@ -2797,7 +2790,7 @@
   {
    "ticker": "PG",
    "name": "Procter & Gamble",
-   "anzahl": 10,
+   "anzahl": 9,
    "kanaele": [
     "Wir lieben Aktien",
     "aktienlust"
@@ -2805,8 +2798,7 @@
    "hauptthema": 1,
    "tendenzen": {
     "neutral": 6,
-    "kaufen": 3,
-    "halten": 1
+    "kaufen": 3
    },
    "letzte": [
     {
@@ -2895,14 +2887,14 @@
   {
    "ticker": "MCD",
    "name": "McDonald's",
-   "anzahl": 5,
+   "anzahl": 4,
    "kanaele": [
     "Tim Schäfer",
     "aktienlust"
    ],
    "hauptthema": 1,
    "tendenzen": {
-    "kaufen": 4,
+    "kaufen": 3,
     "halten": 1
    },
    "letzte": [
@@ -2937,152 +2929,6 @@
      "these": "Konsumgüterwert, der ordentlich Geld verdient und weiter verdienen werde; zählt zu den vom Sprecher früher empfohlenen Verbraucheraktien.",
      "kaufzone_oder_ziel": null,
      "titel": "Jahresendrally in Gefahr? Nvidia, Inflation & Gold im Crash-Modus!"
-    }
-   ]
-  },
-  {
-   "ticker": "AAPL",
-   "name": "Apple",
-   "anzahl": 5,
-   "kanaele": [
-    "Tim Schäfer",
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 1,
-   "tendenzen": {
-    "halten": 2,
-    "meiden": 1,
-    "neutral": 1,
-    "verkaufen": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-06",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "halten",
-     "these": "Solider Langfristtrend, aber hohe Bewertung; unter 340 und dann 325 US-Dollar würde eine Topbildung und größere Korrektur möglich, kurzfristig könnte es ruppig werden.",
-     "kaufzone_oder_ziel": "Warnmarken: unter 340 und unter 325 US-Dollar",
-     "titel": "Droht bei Apple jetzt der Crash?"
-    },
-    {
-     "datum": "2026-12-04",
-     "kanal": "Tim Schäfer",
-     "tendenz": "halten",
-     "these": "Größte Berkshire-Position mit 25 %, laut Sprecher sehr teuer geworden; er selbst besitzt Apple.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Was war Warren Buffetts Erfolgsgeheimnis? Nvidia im Sturzflug. Anleger gehen jetzt in Value-Werte"
-    },
-    {
-     "datum": "2026-12-02",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "meiden",
-     "these": "Der Sprecher sieht die Aktie bewertungsmäßig verlaufen; auf dem Niveau kein Kauf.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Michael Burry hält DIESE 10 Aktien für zu teuer"
-    },
-    {
-     "datum": "2026-11-28",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "Aschenbrenner ist relativ negativ gestimmt, ohne dass im Video eine Begründung fällt.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Ex-OpenAI-Insider warnt: NVIDIA, ASML & Apple werden VERLIEREN"
-    }
-   ]
-  },
-  {
-   "ticker": "VOW3.DE",
-   "name": "Volkswagen Vz.",
-   "anzahl": 5,
-   "kanaele": [
-    "Wir lieben Aktien",
-    "aktienlust"
-   ],
-   "hauptthema": 1,
-   "tendenzen": {
-    "meiden": 4,
-    "verkaufen": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-14",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "meiden",
-     "these": "-75 % in fünf bis sechs Jahren, kein Boden und keine Unterstützung in Sicht.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Volkswagen -75 %: Droht die Insolvenz?"
-    },
-    {
-     "datum": "2026-11-23",
-     "kanal": "aktienlust",
-     "tendenz": "meiden",
-     "these": "Staat ist beteiligt, gemischter Konzern mit Marken in der mittleren und unteren Preisklasse, direkte Konkurrenz zu Asiaten über Preis-Leistung.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Nvidia-Comeback von Jensen Huang – ist das die Kehrtwende an der Börse?"
-    },
-    {
-     "datum": "2026-11-21",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "meiden",
-     "these": "Sehr zyklisch; der Sprecher fragt sich, warum man sich so etwas ins Portfolio holt, wenn es schönere Aktien wie Visa gibt.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Visa oder Volkswagen? Meine Crash-Watchlist"
-    },
-    {
-     "datum": "2026-11-18",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "meiden",
-     "these": "Vergleichsweise unattraktiv: Aktie ist in einer großen Range bzw. einem Abwärtstrend.",
-     "kaufzone_oder_ziel": null,
-     "titel": "ANTHROPIC-IPO MORGEN: Warum ich die Aktie NICHT kaufe!"
-    }
-   ]
-  },
-  {
-   "ticker": "LIN",
-   "name": "Linde",
-   "anzahl": 4,
-   "kanaele": [
-    "InvestIngenieur",
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 1,
-   "tendenzen": {
-    "kaufen": 3,
-    "beobachten": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-06",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "kaufen",
-     "these": "Schöner Dauerläufer aus dem Grundstoffbereich als Ergänzung.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Dieses Depot hat ein GROSSES Problem!"
-    },
-    {
-     "datum": "2026-12-05",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "kaufen",
-     "these": "Unterschätzt; Industriegase sind ein Markt, den sich vier Player teilen.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Depot-Check: Diese Top-Aktien sind drin"
-    },
-    {
-     "datum": "2026-11-29",
-     "kanal": "InvestIngenieur",
-     "tendenz": "beobachten",
-     "these": "Weltweit führender Industriegaskonzern mit sehr starkem Burggraben (langfristige Lieferverträge, Anlagen auf Kundengelände, breite Branchenbasis), aber InvestingPro zeigt rund 13 % Abwärtspotenzial, Analysten nur gut 4 %, und die Aktie liegt nahe am Allzeithoch, daher akut nicht kaufenswert.",
-     "kaufzone_oder_ziel": "Frühere Rücksetzer auf 400 bis 410 beziehungsweise 460 bis 480 US-Dollar hat er verpasst; wartet auf neuen Rücksetzer",
-     "titel": "Nur 5 Aktien im Depot? Diese würde ich wählen!"
-    },
-    {
-     "datum": "2026-11-15",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "kaufen",
-     "these": "Teil des Zieldepots.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Das perfekte Depot mit 110.000€?!"
     }
    ]
   },
@@ -3185,6 +3031,53 @@
    ]
   },
   {
+   "ticker": "VOW3.DE",
+   "name": "Volkswagen Vz.",
+   "anzahl": 4,
+   "kanaele": [
+    "Wir lieben Aktien",
+    "aktienlust"
+   ],
+   "hauptthema": 1,
+   "tendenzen": {
+    "meiden": 4
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-14",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "meiden",
+     "these": "-75 % in fünf bis sechs Jahren, kein Boden und keine Unterstützung in Sicht.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Volkswagen -75 %: Droht die Insolvenz?"
+    },
+    {
+     "datum": "2026-11-23",
+     "kanal": "aktienlust",
+     "tendenz": "meiden",
+     "these": "Staat ist beteiligt, gemischter Konzern mit Marken in der mittleren und unteren Preisklasse, direkte Konkurrenz zu Asiaten über Preis-Leistung.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Nvidia-Comeback von Jensen Huang – ist das die Kehrtwende an der Börse?"
+    },
+    {
+     "datum": "2026-11-21",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "meiden",
+     "these": "Sehr zyklisch; der Sprecher fragt sich, warum man sich so etwas ins Portfolio holt, wenn es schönere Aktien wie Visa gibt.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Visa oder Volkswagen? Meine Crash-Watchlist"
+    },
+    {
+     "datum": "2026-11-18",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "meiden",
+     "these": "Vergleichsweise unattraktiv: Aktie ist in einer großen Range bzw. einem Abwärtstrend.",
+     "kaufzone_oder_ziel": null,
+     "titel": "ANTHROPIC-IPO MORGEN: Warum ich die Aktie NICHT kaufe!"
+    }
+   ]
+  },
+  {
    "ticker": "005930.KS",
    "name": "Samsung Electronics",
    "anzahl": 4,
@@ -3283,43 +3176,51 @@
    ]
   },
   {
-   "ticker": "RMS.PA",
-   "name": "Hermès",
-   "anzahl": 3,
+   "ticker": "AAPL",
+   "name": "Apple",
+   "anzahl": 4,
    "kanaele": [
-    "InvestIngenieur",
+    "Tim Schäfer",
     "Wir lieben Aktien"
    ],
    "hauptthema": 1,
    "tendenzen": {
-    "neutral": 1,
-    "kaufen": 1,
-    "nachkaufen": 1
+    "halten": 2,
+    "meiden": 1,
+    "neutral": 1
    },
    "letzte": [
     {
      "datum": "2026-12-06",
-     "kanal": "InvestIngenieur",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "halten",
+     "these": "Solider Langfristtrend, aber hohe Bewertung; unter 340 und dann 325 US-Dollar würde eine Topbildung und größere Korrektur möglich, kurzfristig könnte es ruppig werden.",
+     "kaufzone_oder_ziel": "Warnmarken: unter 340 und unter 325 US-Dollar",
+     "titel": "Droht bei Apple jetzt der Crash?"
+    },
+    {
+     "datum": "2026-12-04",
+     "kanal": "Tim Schäfer",
+     "tendenz": "halten",
+     "these": "Größte Berkshire-Position mit 25 %, laut Sprecher sehr teuer geworden; er selbst besitzt Apple.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Was war Warren Buffetts Erfolgsgeheimnis? Nvidia im Sturzflug. Anleger gehen jetzt in Value-Werte"
+    },
+    {
+     "datum": "2026-12-02",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "meiden",
+     "these": "Der Sprecher sieht die Aktie bewertungsmäßig verlaufen; auf dem Niveau kein Kauf.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Michael Burry hält DIESE 10 Aktien für zu teuer"
+    },
+    {
+     "datum": "2026-11-28",
+     "kanal": "Wir lieben Aktien",
      "tendenz": "neutral",
-     "these": "Noch kein Boden, aber die letzten Quartalszahlen überzeugten teilweise, weil Amerika, Europa und Japan wieder anzogen.",
-     "kaufzone_oder_ziel": "Supportbereich um 1170 Euro (Kurs aktuell etwa 1300 Euro)",
-     "titel": "10 gefallene Aktien: Turnaround oder Falle?"
-    },
-    {
-     "datum": "2026-12-06",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "kaufen",
-     "these": "Kommt für zyklischen Konsum und europäische Diversifikation ins Portfolio.",
+     "these": "Aschenbrenner ist relativ negativ gestimmt, ohne dass im Video eine Begründung fällt.",
      "kaufzone_oder_ziel": null,
-     "titel": "Dieses Depot hat ein GROSSES Problem!"
-    },
-    {
-     "datum": "2026-11-15",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "nachkaufen",
-     "these": "Dauerläufer, bleibt drin und könnte aufgestockt werden.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Das perfekte Depot mit 110.000€?!"
+     "titel": "Ex-OpenAI-Insider warnt: NVIDIA, ASML & Apple werden VERLIEREN"
     }
    ]
   },
@@ -3525,6 +3426,46 @@
    ]
   },
   {
+   "ticker": "LIN",
+   "name": "Linde",
+   "anzahl": 3,
+   "kanaele": [
+    "InvestIngenieur",
+    "Wir lieben Aktien"
+   ],
+   "hauptthema": 1,
+   "tendenzen": {
+    "kaufen": 2,
+    "beobachten": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-06",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "kaufen",
+     "these": "Schöner Dauerläufer aus dem Grundstoffbereich als Ergänzung.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Dieses Depot hat ein GROSSES Problem!"
+    },
+    {
+     "datum": "2026-12-05",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "kaufen",
+     "these": "Unterschätzt; Industriegase sind ein Markt, den sich vier Player teilen.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Depot-Check: Diese Top-Aktien sind drin"
+    },
+    {
+     "datum": "2026-11-29",
+     "kanal": "InvestIngenieur",
+     "tendenz": "beobachten",
+     "these": "Weltweit führender Industriegaskonzern mit sehr starkem Burggraben (langfristige Lieferverträge, Anlagen auf Kundengelände, breite Branchenbasis), aber InvestingPro zeigt rund 13 % Abwärtspotenzial, Analysten nur gut 4 %, und die Aktie liegt nahe am Allzeithoch, daher akut nicht kaufenswert.",
+     "kaufzone_oder_ziel": "Frühere Rücksetzer auf 400 bis 410 beziehungsweise 460 bis 480 US-Dollar hat er verpasst; wartet auf neuen Rücksetzer",
+     "titel": "Nur 5 Aktien im Depot? Diese würde ich wählen!"
+    }
+   ]
+  },
+  {
    "ticker": "DIS",
    "name": "Walt Disney",
    "anzahl": 3,
@@ -3561,37 +3502,6 @@
      "these": "Nicht mehr spannend.",
      "kaufzone_oder_ziel": null,
      "titel": "Top-Aktien mit François Bloch"
-    }
-   ]
-  },
-  {
-   "ticker": "O",
-   "name": "Realty Income",
-   "anzahl": 2,
-   "kanaele": [
-    "InvestIngenieur",
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 1,
-   "tendenzen": {
-    "neutral": 2
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-09",
-     "kanal": "InvestIngenieur",
-     "tendenz": "neutral",
-     "these": "Platz 4: sehr großes Portfolio (über 15.000 Immobilien), 31 Jahre Dividendensteigerung, Rendite 5,5 %, sicherster Monatszahler der Liste, aber Total Return nur 2,2 % p. a. über fünf Jahre und 77 % Einzelhandelsmieter.",
-     "kaufzone_oder_ziel": null,
-     "titel": "10 Monatszahler im Ranking: Das sind die besten"
-    },
-    {
-     "datum": "2026-11-15",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "Sprecher findet Public Storage oder Ähnliches besser; ob Cashflow-Aktien zur Strategie passen, sei fraglich.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Depot Roast: DAS würde ich sofort ändern! 🔥"
     }
    ]
   },
@@ -3851,97 +3761,34 @@
    ]
   },
   {
-   "ticker": "MA",
-   "name": "Mastercard",
-   "anzahl": 4,
+   "ticker": "RMS.PA",
+   "name": "Hermès",
+   "anzahl": 2,
    "kanaele": [
-    "Wir lieben Aktien",
-    "aktienlust"
+    "InvestIngenieur",
+    "Wir lieben Aktien"
    ],
-   "hauptthema": 0,
+   "hauptthema": 1,
    "tendenzen": {
-    "kaufen": 4
+    "neutral": 1,
+    "kaufen": 1
    },
    "letzte": [
     {
-     "datum": "2026-12-07",
-     "kanal": "aktienlust",
-     "tendenz": "kaufen",
-     "these": "Zusammen mit Visa aufteilen.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Fed-Sitzung & Tesla-Hiobsbotschaft – Bitcoin und Nvidia weiter unter Druck!"
+     "datum": "2026-12-06",
+     "kanal": "InvestIngenieur",
+     "tendenz": "neutral",
+     "these": "Noch kein Boden, aber die letzten Quartalszahlen überzeugten teilweise, weil Amerika, Europa und Japan wieder anzogen.",
+     "kaufzone_oder_ziel": "Supportbereich um 1170 Euro (Kurs aktuell etwa 1300 Euro)",
+     "titel": "10 gefallene Aktien: Turnaround oder Falle?"
     },
     {
      "datum": "2026-12-06",
      "kanal": "Wir lieben Aktien",
      "tendenz": "kaufen",
-     "these": "Schöner Dauerläufer, der im Finanzsektor des Depots gefehlt hat.",
+     "these": "Kommt für zyklischen Konsum und europäische Diversifikation ins Portfolio.",
      "kaufzone_oder_ziel": null,
      "titel": "Dieses Depot hat ein GROSSES Problem!"
-    },
-    {
-     "datum": "2026-12-02",
-     "kanal": "aktienlust",
-     "tendenz": "kaufen",
-     "these": "Wie Visa ein globales Zahlungsnetzwerk, das immer mitverdient.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Danke, Warren Buffett! Diese 7 Börsenregeln haben mich geprägt"
-    },
-    {
-     "datum": "2026-11-15",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "kaufen",
-     "these": "Ergänzt den Finanzsektor um Zahlungsanbieter.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Das perfekte Depot mit 110.000€?!"
-    }
-   ]
-  },
-  {
-   "ticker": "EQIX",
-   "name": "Equinix",
-   "anzahl": 4,
-   "kanaele": [
-    "Wir lieben Aktien",
-    "aktienlust"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "kaufen": 3,
-    "beobachten": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-10",
-     "kanal": "aktienlust",
-     "tendenz": "kaufen",
-     "these": "Experte: Rechenzentren für KI an der Schnittstelle von Gebäude, Strom und Vernetzung; Wachstumsprognosen angehoben, Dividende soll weiter steigen.",
-     "kaufzone_oder_ziel": null,
-     "titel": "aktienlust Börsenshow mit Jürgen Schmitt, Mick Knauff, Lars Erichsen, Simon Betschinger uvm."
-    },
-    {
-     "datum": "2026-12-06",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "kaufen",
-     "these": "Ergänzung für ein breiter gestreutes Portfolio.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Dieses Depot hat ein GROSSES Problem!"
-    },
-    {
-     "datum": "2026-11-25",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Konservativerer Pick bei den Gebäuden, besser einschätzbar; der Rücksetzer ist nicht schlecht, im Optimalfall noch etwas tiefer.",
-     "kaufzone_oder_ziel": null,
-     "titel": "62 KI-Aktien im Überblick: Diese würde ich kaufen!"
-    },
-    {
-     "datum": "2026-11-15",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "kaufen",
-     "these": "Dynamischer Immobilienwert (Rechenzentren).",
-     "kaufzone_oder_ziel": null,
-     "titel": "Das perfekte Depot mit 110.000€?!"
     }
    ]
   },
@@ -4040,127 +3887,6 @@
      "these": "Kein Freund wegen stark beschleunigtem Trend (Sonderkonjunktur Infrastruktur); große Makrokorrektur oder Seitwärtsphase wahrscheinlich.",
      "kaufzone_oder_ziel": null,
      "titel": "CRASH am AKTIENMARKT"
-    }
-   ]
-  },
-  {
-   "ticker": "MBG.DE",
-   "name": "Mercedes-Benz",
-   "anzahl": 3,
-   "kanaele": [
-    "Wir lieben Aktien",
-    "aktienlust"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "beobachten": 1,
-    "kaufen": 1,
-    "verkaufen": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-11",
-     "kanal": "aktienlust",
-     "tendenz": "beobachten",
-     "these": "Wie BMW: historisch niedrige Bewertung, Comeback 2027 denkbar.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Weihnachtsgeschenke: Hier lohnt es sich zuzugreifen!"
-    },
-    {
-     "datum": "2026-11-23",
-     "kanal": "aktienlust",
-     "tendenz": "kaufen",
-     "these": "Bleibt temporär bullisch: Bei Rückkehr des Optimismus kaufen sich Menschen wieder Autos, auch in China als Statussymbol; Dividendenrendite 6 bis 7 %, die nicht gekürzt werden darf. Bei neuen Höchstständen würde er wieder aussteigen. Marken wie Porsche AG, Mercedes und BMW bevorzugt er gegenüber Volkswagen (Staatseinfluss, Mischkonzern, Preiskonkurrenz mit Asiaten).",
-     "kaufzone_oder_ziel": "Ausstieg erst bei neuen Höchstständen",
-     "titel": "Nvidia-Comeback von Jensen Huang – ist das die Kehrtwende an der Börse?"
-    },
-    {
-     "datum": "2026-11-15",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "verkaufen",
-     "these": "Sehr zyklisch, mit VW stark korreliert.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Das perfekte Depot mit 110.000€?!"
-    }
-   ]
-  },
-  {
-   "ticker": "SONY",
-   "name": "Sony",
-   "anzahl": 3,
-   "kanaele": [
-    "Wir lieben Aktien",
-    "aktienlust"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "neutral": 1,
-    "kaufen": 2
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-01",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "Gute Aktie.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Depot Roast: 5x der GLEICHE ETF im Depot?!"
-    },
-    {
-     "datum": "2026-11-30",
-     "kanal": "aktienlust",
-     "tendenz": "kaufen",
-     "these": "Von den Tiefständen deutlich erholt; profitiert von Unterhaltungselektronik, PlayStation dank GTA 6 und den optischen Sensoren als Augen der KI (Medizin, Überwachung).",
-     "kaufzone_oder_ziel": null,
-     "titel": "Letzte Chance für die Weihnachtsrally: Nvidia und Fed im Fokus!"
-    },
-    {
-     "datum": "2026-11-15",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "kaufen",
-     "these": "Ergänzt Hermès im zyklischen Konsum.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Das perfekte Depot mit 110.000€?!"
-    }
-   ]
-  },
-  {
-   "ticker": "HD",
-   "name": "Home Depot",
-   "anzahl": 3,
-   "kanaele": [
-    "Tim Schäfer",
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "neutral": 1,
-    "kaufen": 2
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-04",
-     "kanal": "Tim Schäfer",
-     "tendenz": "neutral",
-     "these": "Der größte Baumarkt der Welt sei eine tolle, super konservative Aktie mit stetig steigenden Dividenden und profitiere von der Rotation in Value.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Was war Warren Buffetts Erfolgsgeheimnis? Nvidia im Sturzflug. Anleger gehen jetzt in Value-Werte"
-    },
-    {
-     "datum": "2026-11-23",
-     "kanal": "Tim Schäfer",
-     "tendenz": "kaufen",
-     "these": "Nach Rückgang von 400 auf rund 300 schöne Kaufchance, Weltmarktführer, KGV 23, Dividende 2,7 %; kaufen und liegen lassen.",
-     "kaufzone_oder_ziel": "Rund 317 € aktuell",
-     "titel": "Nvidia-Wahnsinn: Rückkehr des Gründers an die Spitze. Donald Trump holt ihn zurück. Aktie dreht auf"
-    },
-    {
-     "datum": "2026-11-15",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "kaufen",
-     "these": "Teil des Zieldepots.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Das perfekte Depot mit 110.000€?!"
     }
    ]
   },
@@ -4322,6 +4048,46 @@
      "these": "Nur als Depotwert erwähnt (\"City Bank habe ich hier auch im Depot\").",
      "kaufzone_oder_ziel": null,
      "titel": "München Baader Tradingdays + Rundgang durch New York! Irre Preise beim Bäcker + Supermarkt in NYC"
+    }
+   ]
+  },
+  {
+   "ticker": "BKNG",
+   "name": "Booking Holdings",
+   "anzahl": 3,
+   "kanaele": [
+    "Wir lieben Aktien",
+    "aktienlust"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "beobachten": 1,
+    "kaufen": 2
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-15",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Auf dem aktuellen Bewertungsniveau durchaus interessant.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Top-Chancen bei den Flop-Aktien 2026"
+    },
+    {
+     "datum": "2026-12-11",
+     "kanal": "aktienlust",
+     "tendenz": "kaufen",
+     "these": "Reisefreude, wieder unter den Gewinnern.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Weihnachtsgeschenke: Hier lohnt es sich zuzugreifen!"
+    },
+    {
+     "datum": "2026-11-17",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "kaufen",
+     "these": "Sehr bullisch, Aktie im Verhältnis zur Qualität zu günstig; bei Kaufsignal soll zugegriffen werden.",
+     "kaufzone_oder_ziel": "Stabilisierung um 130 (Zahl wie im Transkript); Ausbruch über 175 würde Boden bestätigen",
+     "titel": "NVIDIA Earnings Live Reaktion - Erste Earnings ohne Jensen Huang!"
     }
    ]
   },
@@ -4488,66 +4254,81 @@
    ]
   },
   {
-   "ticker": "ASML",
-   "name": "ASML",
-   "anzahl": 2,
+   "ticker": "EQIX",
+   "name": "Equinix",
+   "anzahl": 3,
    "kanaele": [
-    "Tim Schäfer",
+    "Wir lieben Aktien",
     "aktienlust"
    ],
    "hauptthema": 0,
    "tendenzen": {
-    "kaufen": 1,
+    "kaufen": 2,
     "beobachten": 1
    },
    "letzte": [
     {
-     "datum": "2026-12-07",
-     "kanal": "Tim Schäfer",
+     "datum": "2026-12-10",
+     "kanal": "aktienlust",
      "tendenz": "kaufen",
-     "these": "Monopolartig, auf Jahre ausgebucht, Nettocash; nach Rückgang von 2.000 auf 1.300 $ könnte man eine Position aufbauen (KGV 32/20).",
+     "these": "Experte: Rechenzentren für KI an der Schnittstelle von Gebäude, Strom und Vernetzung; Wachstumsprognosen angehoben, Dividende soll weiter steigen.",
      "kaufzone_oder_ziel": null,
-     "titel": "Nvidia + Micron sind nach Crash fast Value-Werte! Tesla sagt Fusion mit SpaceX!"
+     "titel": "aktienlust Börsenshow mit Jürgen Schmitt, Mick Knauff, Lars Erichsen, Simon Betschinger uvm."
     },
     {
-     "datum": "2026-11-15",
-     "kanal": "aktienlust",
-     "tendenz": "beobachten",
-     "these": "Wie Lam und KLA als Ausrüster spannend.",
+     "datum": "2026-12-06",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "kaufen",
+     "these": "Ergänzung für ein breiter gestreutes Portfolio.",
      "kaufzone_oder_ziel": null,
-     "titel": "Nach dem NVIDIA-Beben: DIESE Aktien profitieren!"
+     "titel": "Dieses Depot hat ein GROSSES Problem!"
+    },
+    {
+     "datum": "2026-11-25",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Konservativerer Pick bei den Gebäuden, besser einschätzbar; der Rücksetzer ist nicht schlecht, im Optimalfall noch etwas tiefer.",
+     "kaufzone_oder_ziel": null,
+     "titel": "62 KI-Aktien im Überblick: Diese würde ich kaufen!"
     }
    ]
   },
   {
-   "ticker": "TTE.PA",
-   "name": "TotalEnergies",
-   "anzahl": 2,
+   "ticker": "MA",
+   "name": "Mastercard",
+   "anzahl": 3,
    "kanaele": [
-    "ALWAYS AHEAD (François Bloch)",
-    "Wir lieben Aktien"
+    "Wir lieben Aktien",
+    "aktienlust"
    ],
    "hauptthema": 0,
    "tendenzen": {
-    "kaufen": 1,
-    "neutral": 1
+    "kaufen": 3
    },
    "letzte": [
     {
-     "datum": "2026-12-09",
-     "kanal": "ALWAYS AHEAD (François Bloch)",
+     "datum": "2026-12-07",
+     "kanal": "aktienlust",
      "tendenz": "kaufen",
-     "these": "Unter Versorgern/Energie wegen Dividende lieber als Iberdrola.",
+     "these": "Zusammen mit Visa aufteilen.",
      "kaufzone_oder_ziel": null,
-     "titel": "Top-Aktien mit François Bloch"
+     "titel": "Fed-Sitzung & Tesla-Hiobsbotschaft – Bitcoin und Nvidia weiter unter Druck!"
     },
     {
-     "datum": "2026-11-15",
+     "datum": "2026-12-06",
      "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "Passt für den Sprecher nicht zur risikoreichen Strategie des Depotbesitzers.",
+     "tendenz": "kaufen",
+     "these": "Schöner Dauerläufer, der im Finanzsektor des Depots gefehlt hat.",
      "kaufzone_oder_ziel": null,
-     "titel": "Depot Roast #2: Dieses Depot muss ich zerlegen! 🔥"
+     "titel": "Dieses Depot hat ein GROSSES Problem!"
+    },
+    {
+     "datum": "2026-12-02",
+     "kanal": "aktienlust",
+     "tendenz": "kaufen",
+     "these": "Wie Visa ein globales Zahlungsnetzwerk, das immer mitverdient.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Danke, Warren Buffett! Diese 7 Börsenregeln haben mich geprägt"
     }
    ]
   },
@@ -4647,37 +4428,6 @@
    ]
   },
   {
-   "ticker": "BKNG",
-   "name": "Booking Holdings",
-   "anzahl": 2,
-   "kanaele": [
-    "Wir lieben Aktien",
-    "aktienlust"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "kaufen": 2
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-11",
-     "kanal": "aktienlust",
-     "tendenz": "kaufen",
-     "these": "Reisefreude, wieder unter den Gewinnern.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Weihnachtsgeschenke: Hier lohnt es sich zuzugreifen!"
-    },
-    {
-     "datum": "2026-11-17",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "kaufen",
-     "these": "Sehr bullisch, Aktie im Verhältnis zur Qualität zu günstig; bei Kaufsignal soll zugegriffen werden.",
-     "kaufzone_oder_ziel": "Stabilisierung um 130 (Zahl wie im Transkript); Ausbruch über 175 würde Boden bestätigen",
-     "titel": "NVIDIA Earnings Live Reaktion - Erste Earnings ohne Jensen Huang!"
-    }
-   ]
-  },
-  {
    "ticker": "HUM",
    "name": "Humana",
    "anzahl": 2,
@@ -4738,6 +4488,38 @@
      "these": "Amgen notiert nahe dem Allzeithoch und steht beispielhaft für den gut laufenden Gesundheitssektor, der in ein diversifiziertes Depot gehöre.",
      "kaufzone_oder_ziel": null,
      "titel": "KI-Aktien wieder im Sinkflug: „All in“ rückt wieder näher!"
+    }
+   ]
+  },
+  {
+   "ticker": "SONY",
+   "name": "Sony",
+   "anzahl": 2,
+   "kanaele": [
+    "Wir lieben Aktien",
+    "aktienlust"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "neutral": 1,
+    "kaufen": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-01",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "neutral",
+     "these": "Gute Aktie.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Depot Roast: 5x der GLEICHE ETF im Depot?!"
+    },
+    {
+     "datum": "2026-11-30",
+     "kanal": "aktienlust",
+     "tendenz": "kaufen",
+     "these": "Von den Tiefständen deutlich erholt; profitiert von Unterhaltungselektronik, PlayStation dank GTA 6 und den optischen Sensoren als Augen der KI (Medizin, Überwachung).",
+     "kaufzone_oder_ziel": null,
+     "titel": "Letzte Chance für die Weihnachtsrally: Nvidia und Fed im Fokus!"
     }
    ]
   },
@@ -4865,6 +4647,37 @@
      "these": "Als Alternative genannt.",
      "kaufzone_oder_ziel": null,
      "titel": "Nvidia jetzt kaufen? (22 Top-Aktien mit François Bloch)"
+    }
+   ]
+  },
+  {
+   "ticker": "DAL",
+   "name": "Delta Air Lines",
+   "anzahl": 2,
+   "kanaele": [
+    "Tim Schäfer",
+    "Wir lieben Aktien"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "neutral": 2
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-15",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "neutral",
+     "these": "Unterstützung getestet, nächster Impuls erwartet; Airlines für ihn persönlich zu zyklisch.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Iran-Krieg vor dem Ende: Das sind die GEWINNER und VERLIERER"
+    },
+    {
+     "datum": "2026-12-04",
+     "kanal": "Tim Schäfer",
+     "tendenz": "neutral",
+     "these": "Buffett baut die Position wieder auf, obwohl die Airlines unter Krieg und hohem Ölpreis leiden; der Sprecher selbst hält United und Southwest.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Was war Warren Buffetts Erfolgsgeheimnis? Nvidia im Sturzflug. Anleger gehen jetzt in Value-Werte"
     }
    ]
   },
@@ -5045,53 +4858,6 @@
    ]
   },
   {
-   "ticker": "TTWO",
-   "name": "Take-Two Interactive",
-   "anzahl": 7,
-   "kanaele": [
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 4,
-   "tendenzen": {
-    "neutral": 2,
-    "beobachten": 5
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-01",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "Gute Aktie (GTA).",
-     "kaufzone_oder_ziel": null,
-     "titel": "Depot Roast: 5x der GLEICHE ETF im Depot?!"
-    },
-    {
-     "datum": "2026-11-26",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Sprecher (Chartsicht): Abwärtstrend gebrochen, relative Stärke zum Markt; bei Ausbruch über 237-238 $ neuer kurzfristiger Aufwärtstrend. Sein Wunschszenario wäre eine Ausweitung der Korrektur unter 200 $ mit Test der Unterstützungszone, gilt aber als eher unwahrscheinlich.",
-     "kaufzone_oder_ziel": "Ausbruch über 237-238 $ oder Rücksetzer unter 200 $ in die Unterstützungszone",
-     "titel": "GTA VI kommt: Hebt die Take-Two-Aktie jetzt ab?"
-    },
-    {
-     "datum": "2026-11-19",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Nach Trendbruch und Rückkehrbewegung kommt es auf einen Ausbruch auf neue Hochs an; scheitert er, geht es zunächst zu den Verlaufstiefs und eventuell tiefer.",
-     "kaufzone_oder_ziel": "Bei Ausbruch Rallye in Richtung 300 US-Dollar und darüber; bei Scheitern wäre das tiefere Ziel 160 US-Dollar als langfristiger Einstieg.",
-     "titel": "Take-Two vor GTA VI: Startet jetzt die Rallye? 🎮🚀"
-    },
-    {
-     "datum": "2026-11-18",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Korrektur ist nicht tragisch; stabilisiert der Kurs und bricht nach oben aus, gilt das Bull-Szenario, fällt er unter die Range, wäre das ein Bear-Szenario mit saftigen langfristigen Kaufchancen.",
-     "kaufzone_oder_ziel": "Bestätigung des Bull-Szenarios über 238 $; bei Ausverkauf nächste Stabilisierungszone um 160 $",
-     "titel": "Absturz kurz vor GTA VI – Panik oder Kaufchance?"
-    }
-   ]
-  },
-  {
    "ticker": "AOF.DE",
    "name": "ATOSS Software",
    "anzahl": 4,
@@ -5187,6 +4953,53 @@
    ]
   },
   {
+   "ticker": "TTWO",
+   "name": "Take-Two Interactive",
+   "anzahl": 6,
+   "kanaele": [
+    "Wir lieben Aktien"
+   ],
+   "hauptthema": 3,
+   "tendenzen": {
+    "neutral": 2,
+    "beobachten": 4
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-01",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "neutral",
+     "these": "Gute Aktie (GTA).",
+     "kaufzone_oder_ziel": null,
+     "titel": "Depot Roast: 5x der GLEICHE ETF im Depot?!"
+    },
+    {
+     "datum": "2026-11-26",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Sprecher (Chartsicht): Abwärtstrend gebrochen, relative Stärke zum Markt; bei Ausbruch über 237-238 $ neuer kurzfristiger Aufwärtstrend. Sein Wunschszenario wäre eine Ausweitung der Korrektur unter 200 $ mit Test der Unterstützungszone, gilt aber als eher unwahrscheinlich.",
+     "kaufzone_oder_ziel": "Ausbruch über 237-238 $ oder Rücksetzer unter 200 $ in die Unterstützungszone",
+     "titel": "GTA VI kommt: Hebt die Take-Two-Aktie jetzt ab?"
+    },
+    {
+     "datum": "2026-11-19",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Nach Trendbruch und Rückkehrbewegung kommt es auf einen Ausbruch auf neue Hochs an; scheitert er, geht es zunächst zu den Verlaufstiefs und eventuell tiefer.",
+     "kaufzone_oder_ziel": "Bei Ausbruch Rallye in Richtung 300 US-Dollar und darüber; bei Scheitern wäre das tiefere Ziel 160 US-Dollar als langfristiger Einstieg.",
+     "titel": "Take-Two vor GTA VI: Startet jetzt die Rallye? 🎮🚀"
+    },
+    {
+     "datum": "2026-11-18",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Korrektur ist nicht tragisch; stabilisiert der Kurs und bricht nach oben aus, gilt das Bull-Szenario, fällt er unter die Range, wäre das ein Bear-Szenario mit saftigen langfristigen Kaufchancen.",
+     "kaufzone_oder_ziel": "Bestätigung des Bull-Szenarios über 238 $; bei Ausverkauf nächste Stabilisierungszone um 160 $",
+     "titel": "Absturz kurz vor GTA VI – Panik oder Kaufchance?"
+    }
+   ]
+  },
+  {
    "ticker": "QBTS",
    "name": "D-Wave Quantum",
    "anzahl": 4,
@@ -5235,6 +5048,44 @@
    ]
   },
   {
+   "ticker": "AXP",
+   "name": "American Express",
+   "anzahl": 3,
+   "kanaele": [
+    "InvestIngenieur"
+   ],
+   "hauptthema": 3,
+   "tendenzen": {
+    "kaufen": 3
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-15",
+     "kanal": "InvestIngenieur",
+     "tendenz": "kaufen",
+     "these": "Konjunktursorgen zeigen sich nicht in den Zahlen (Q3-Umsatz +9 % auf Rekord, Prognose angehoben, Ausfälle 1,8 %); Platz 1 im Ranking, Berkshire hält fast ein Viertel.",
+     "kaufzone_oder_ziel": "Einstieg ab ca. 300 $ bis 293 $ (272–279 €)",
+     "titel": "Warren Buffetts Erfolgsprinzip: Diese 4 Aktien sind jetzt spannend!"
+    },
+    {
+     "datum": "2026-12-01",
+     "kanal": "InvestIngenieur",
+     "tendenz": "kaufen",
+     "these": "Bezahlnetz plus eigenes Kreditgeschäft, profitiert von bargeldlosem Zahlen und Konsum, trägt aber Kreditrisiko; Berkshire hält 22,6 %.",
+     "kaufzone_oder_ziel": "Unterstützung um 292 $, Einstieg solange unter 300 $",
+     "titel": "Diese 4 Aktien will ich im November kaufen! 📈 Meine Kaufchancen"
+    },
+    {
+     "datum": "2026-11-29",
+     "kanal": "InvestIngenieur",
+     "tendenz": "kaufen",
+     "these": "Kaufenswertere Alternative zu Visa: Premiummarke mit kaufkräftiger Kundschaft und hoher Kundenbindung, deutlich attraktivere Bewertung (InvestingPro gut 9 %, 24 Analysten rund 15 % Potenzial); Nachteil sind das eigene Kreditausfallrisiko und die stärkere Konjunkturabhängigkeit.",
+     "kaufzone_oder_ziel": "Einstieg bei Test der Supportzone um 292 US-Dollar",
+     "titel": "Nur 5 Aktien im Depot? Diese würde ich wählen!"
+    }
+   ]
+  },
+  {
    "ticker": "P911.DE",
    "name": "Porsche AG",
    "anzahl": 3,
@@ -5275,7 +5126,7 @@
   {
    "ticker": "COST",
    "name": "Costco",
-   "anzahl": 6,
+   "anzahl": 5,
    "kanaele": [
     "Wir lieben Aktien"
    ],
@@ -5283,8 +5134,7 @@
    "tendenzen": {
     "neutral": 2,
     "beobachten": 2,
-    "meiden": 1,
-    "kaufen": 1
+    "meiden": 1
    },
    "letzte": [
     {
@@ -5577,36 +5427,6 @@
      "these": "BDC mit Venture Debt für Tech- und Life-Science-Unternehmen und rund 12 % Dividendenrendite; mit dem 1,25-fachen Net Asset Value nahe dem historischen Multiple fair bewertet, Kreditausfälle sind ein Risiko.",
      "kaufzone_oder_ziel": "Supportzone um 14,8 $; Analystenkursziel im Mittel 17,9.",
      "titel": "Diese Tech-Aktien sind jetzt kaufenswert!"
-    }
-   ]
-  },
-  {
-   "ticker": "AXP",
-   "name": "American Express",
-   "anzahl": 2,
-   "kanaele": [
-    "InvestIngenieur"
-   ],
-   "hauptthema": 2,
-   "tendenzen": {
-    "kaufen": 2
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-01",
-     "kanal": "InvestIngenieur",
-     "tendenz": "kaufen",
-     "these": "Bezahlnetz plus eigenes Kreditgeschäft, profitiert von bargeldlosem Zahlen und Konsum, trägt aber Kreditrisiko; Berkshire hält 22,6 %.",
-     "kaufzone_oder_ziel": "Unterstützung um 292 $, Einstieg solange unter 300 $",
-     "titel": "Diese 4 Aktien will ich im November kaufen! 📈 Meine Kaufchancen"
-    },
-    {
-     "datum": "2026-11-29",
-     "kanal": "InvestIngenieur",
-     "tendenz": "kaufen",
-     "these": "Kaufenswertere Alternative zu Visa: Premiummarke mit kaufkräftiger Kundschaft und hoher Kundenbindung, deutlich attraktivere Bewertung (InvestingPro gut 9 %, 24 Analysten rund 15 % Potenzial); Nachteil sind das eigene Kreditausfallrisiko und die stärkere Konjunkturabhängigkeit.",
-     "kaufzone_oder_ziel": "Einstieg bei Test der Supportzone um 292 US-Dollar",
-     "titel": "Nur 5 Aktien im Depot? Diese würde ich wählen!"
     }
    ]
   },
@@ -6436,6 +6256,28 @@
    ]
   },
   {
+   "ticker": "O",
+   "name": "Realty Income",
+   "anzahl": 1,
+   "kanaele": [
+    "InvestIngenieur"
+   ],
+   "hauptthema": 1,
+   "tendenzen": {
+    "neutral": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-09",
+     "kanal": "InvestIngenieur",
+     "tendenz": "neutral",
+     "these": "Platz 4: sehr großes Portfolio (über 15.000 Immobilien), 31 Jahre Dividendensteigerung, Rendite 5,5 %, sicherster Monatszahler der Liste, aber Total Return nur 2,2 % p. a. über fünf Jahre und 77 % Einzelhandelsmieter.",
+     "kaufzone_oder_ziel": null,
+     "titel": "10 Monatszahler im Ranking: Das sind die besten"
+    }
+   ]
+  },
+  {
    "ticker": "PECO",
    "name": "Phillips Edison",
    "anzahl": 1,
@@ -6747,81 +6589,41 @@
    ]
   },
   {
-   "ticker": "PSA",
-   "name": "Public Storage",
+   "ticker": "MELI",
+   "name": "MercadoLibre",
    "anzahl": 3,
    "kanaele": [
     "Wir lieben Aktien"
    ],
    "hauptthema": 0,
    "tendenzen": {
-    "neutral": 1,
     "kaufen": 1,
-    "beobachten": 1
+    "beobachten": 2
    },
    "letzte": [
     {
-     "datum": "2026-12-10",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "Als Alternative genannt: seit Jahrzehnten übergeordneter Aufwärtstrend, solide einschätzbar; keine eigene Kaufaussage.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Vonovia-Aktie: Die Chance des Jahres?"
-    },
-    {
-     "datum": "2026-11-15",
+     "datum": "2026-12-15",
      "kanal": "Wir lieben Aktien",
      "tendenz": "kaufen",
-     "these": "Wird gegenüber Realty Income als besser eingestuft.",
+     "these": "Top-Player für Lateinamerika, Kombination aus Amazon und PayPal.",
      "kaufzone_oder_ziel": null,
-     "titel": "Depot Roast: DAS würde ich sofort ändern! 🔥"
+     "titel": "Top-Chancen bei den Flop-Aktien 2026"
     },
     {
-     "datum": "2026-11-15",
+     "datum": "2026-11-19",
      "kanal": "Wir lieben Aktien",
      "tendenz": "beobachten",
-     "these": "Immobilien-Alternative mit höherer Dividende.",
+     "these": "Tolle Aktie, ähnliches Bild; er würde am liebsten das genannte Ziel im Chart sehen, wo Volumen und Unterstützung liegen.",
      "kaufzone_oder_ziel": null,
-     "titel": "Das perfekte Depot mit 110.000€?!"
-    }
-   ]
-  },
-  {
-   "ticker": "D05.SI",
-   "name": "DBS",
-   "anzahl": 3,
-   "kanaele": [
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "kaufen": 2,
-    "beobachten": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-06",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "kaufen",
-     "these": "Ergänzung für asiatische Diversifikation.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Dieses Depot hat ein GROSSES Problem!"
+     "titel": "CRASH am AKTIENMARKT"
     },
     {
      "datum": "2026-11-17",
      "kanal": "Wir lieben Aktien",
      "tendenz": "beobachten",
-     "these": "Gehört zu den wenigen interessanten Titeln im Straits Times Index, aber erst nach einer Korrektur.",
+     "these": "Als Amazon Lateinamerikas hochinteressant, aber Stabilisierung abwarten; steht auf der Watchlist.",
      "kaufzone_oder_ziel": null,
      "titel": "NVIDIA Earnings Live Reaktion - Erste Earnings ohne Jensen Huang!"
-    },
-    {
-     "datum": "2026-11-15",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "kaufen",
-     "these": "Bank aus Asien zur regionalen Streuung.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Das perfekte Depot mit 110.000€?!"
     }
    ]
   },
@@ -6900,36 +6702,6 @@
      "these": "Der Sprecher findet die Überbewertung hier noch extremer als bei Costco.",
      "kaufzone_oder_ziel": null,
      "titel": "Michael Burry hält DIESE 10 Aktien für zu teuer"
-    }
-   ]
-  },
-  {
-   "ticker": "WCN",
-   "name": "Waste Connections",
-   "anzahl": 2,
-   "kanaele": [
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "kaufen": 2
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-06",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "kaufen",
-     "these": "Ergänzung aus dem Industriesektor für ein breiter gestreutes Portfolio.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Dieses Depot hat ein GROSSES Problem!"
-    },
-    {
-     "datum": "2026-11-15",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "kaufen",
-     "these": "Solides Geschäft mit niedrigem Risiko als Beimischung im Industriesektor.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Das perfekte Depot mit 110.000€?!"
     }
    ]
   },
@@ -7056,30 +6828,31 @@
    ]
   },
   {
-   "ticker": "MELI",
-   "name": "MercadoLibre",
+   "ticker": "D05.SI",
+   "name": "DBS",
    "anzahl": 2,
    "kanaele": [
     "Wir lieben Aktien"
    ],
    "hauptthema": 0,
    "tendenzen": {
-    "beobachten": 2
+    "kaufen": 1,
+    "beobachten": 1
    },
    "letzte": [
     {
-     "datum": "2026-11-19",
+     "datum": "2026-12-06",
      "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Tolle Aktie, ähnliches Bild; er würde am liebsten das genannte Ziel im Chart sehen, wo Volumen und Unterstützung liegen.",
+     "tendenz": "kaufen",
+     "these": "Ergänzung für asiatische Diversifikation.",
      "kaufzone_oder_ziel": null,
-     "titel": "CRASH am AKTIENMARKT"
+     "titel": "Dieses Depot hat ein GROSSES Problem!"
     },
     {
      "datum": "2026-11-17",
      "kanal": "Wir lieben Aktien",
      "tendenz": "beobachten",
-     "these": "Als Amazon Lateinamerikas hochinteressant, aber Stabilisierung abwarten; steht auf der Watchlist.",
+     "these": "Gehört zu den wenigen interessanten Titeln im Straits Times Index, aber erst nach einer Korrektur.",
      "kaufzone_oder_ziel": null,
      "titel": "NVIDIA Earnings Live Reaktion - Erste Earnings ohne Jensen Huang!"
     }
@@ -7112,6 +6885,37 @@
      "these": "Nur als Beispiel für einen gesunden, gut einschätzbaren langfristigen Aufwärtstrend genannt.",
      "kaufzone_oder_ziel": null,
      "titel": "Siemens Energy nach der Rally: Einstieg oder Falle? ⚡️"
+    }
+   ]
+  },
+  {
+   "ticker": "ISRG",
+   "name": "Intuitive Surgical",
+   "anzahl": 2,
+   "kanaele": [
+    "Wir lieben Aktien"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "kaufen": 1,
+    "beobachten": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-15",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "kaufen",
+     "these": "Absoluter Top-Player in der Medizintechnik (Da-Vinci-Roboter).",
+     "kaufzone_oder_ziel": null,
+     "titel": "Top-Chancen bei den Flop-Aktien 2026"
+    },
+    {
+     "datum": "2026-11-19",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Nach starker Rally und Abverkauf gesunder Rücksetzer; Traumszenario ist ein erneuter Test der Tiefs mit großem Boden.",
+     "kaufzone_oder_ziel": null,
+     "titel": "CRASH am AKTIENMARKT"
     }
    ]
   },
@@ -7178,6 +6982,67 @@
    ]
   },
   {
+   "ticker": "AXON",
+   "name": "Axon Enterprise",
+   "anzahl": 2,
+   "kanaele": [
+    "Wir lieben Aktien"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "beobachten": 2
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-15",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Langfristiger Dauerläufer, aber High-Risk-Aktie; Taser und Software für Polizeibehörden.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Top-Chancen bei den Flop-Aktien 2026"
+    },
+    {
+     "datum": "2026-11-19",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Schöne Aktie, aber Volatilität (regelmäßig ca. 60 % Korrekturen) ist viel Risiko; Stabilisierung abwarten, dann gute Kaufchance; kurzfristig Ausbruch über 92 wünschenswert.",
+     "kaufzone_oder_ziel": "Ausbruch über 92",
+     "titel": "CRASH am AKTIENMARKT"
+    }
+   ]
+  },
+  {
+   "ticker": "MBG.DE",
+   "name": "Mercedes-Benz",
+   "anzahl": 2,
+   "kanaele": [
+    "aktienlust"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "beobachten": 1,
+    "kaufen": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-11",
+     "kanal": "aktienlust",
+     "tendenz": "beobachten",
+     "these": "Wie BMW: historisch niedrige Bewertung, Comeback 2027 denkbar.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Weihnachtsgeschenke: Hier lohnt es sich zuzugreifen!"
+    },
+    {
+     "datum": "2026-11-23",
+     "kanal": "aktienlust",
+     "tendenz": "kaufen",
+     "these": "Bleibt temporär bullisch: Bei Rückkehr des Optimismus kaufen sich Menschen wieder Autos, auch in China als Statussymbol; Dividendenrendite 6 bis 7 %, die nicht gekürzt werden darf. Bei neuen Höchstständen würde er wieder aussteigen. Marken wie Porsche AG, Mercedes und BMW bevorzugt er gegenüber Volkswagen (Staatseinfluss, Mischkonzern, Preiskonkurrenz mit Asiaten).",
+     "kaufzone_oder_ziel": "Ausstieg erst bei neuen Höchstständen",
+     "titel": "Nvidia-Comeback von Jensen Huang – ist das die Kehrtwende an der Börse?"
+    }
+   ]
+  },
+  {
    "ticker": "NEM.DE",
    "name": "Nemetschek",
    "anzahl": 2,
@@ -7234,6 +7099,37 @@
      "these": "Einer der Favoriten für die nächsten Monate: Energie ist ein Riesenthema, einziger US-Weltmarktführer bei Photovoltaik, deckt die Wertschöpfungskette samt Solarparks ab, große Tech-Konzerne investieren in erneuerbare Energien.",
      "kaufzone_oder_ziel": null,
      "titel": "Nvidia-Comeback von Jensen Huang – ist das die Kehrtwende an der Börse?"
+    }
+   ]
+  },
+  {
+   "ticker": "HD",
+   "name": "Home Depot",
+   "anzahl": 2,
+   "kanaele": [
+    "Tim Schäfer"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "neutral": 1,
+    "kaufen": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-04",
+     "kanal": "Tim Schäfer",
+     "tendenz": "neutral",
+     "these": "Der größte Baumarkt der Welt sei eine tolle, super konservative Aktie mit stetig steigenden Dividenden und profitiere von der Rotation in Value.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Was war Warren Buffetts Erfolgsgeheimnis? Nvidia im Sturzflug. Anleger gehen jetzt in Value-Werte"
+    },
+    {
+     "datum": "2026-11-23",
+     "kanal": "Tim Schäfer",
+     "tendenz": "kaufen",
+     "these": "Nach Rückgang von 400 auf rund 300 schöne Kaufchance, Weltmarktführer, KGV 23, Dividende 2,7 %; kaufen und liegen lassen.",
+     "kaufzone_oder_ziel": "Rund 317 € aktuell",
+     "titel": "Nvidia-Wahnsinn: Rückkehr des Gründers an die Spitze. Donald Trump holt ihn zurück. Aktie dreht auf"
     }
    ]
   },
@@ -7362,68 +7258,33 @@
    ]
   },
   {
-   "ticker": "BAYN.DE",
-   "name": "Bayer",
-   "anzahl": 1,
+   "ticker": "XOM",
+   "name": "ExxonMobil",
+   "anzahl": 2,
    "kanaele": [
     "Wir lieben Aktien"
    ],
    "hauptthema": 0,
    "tendenzen": {
-    "verkaufen": 1
+    "neutral": 1,
+    "meiden": 1
    },
    "letzte": [
     {
-     "datum": "2026-11-15",
+     "datum": "2026-12-15",
      "kanal": "Wir lieben Aktien",
-     "tendenz": "verkaufen",
-     "these": "Trotz laufendem Turnaround gebe es attraktivere Werte.",
+     "tendenz": "neutral",
+     "these": "Verliert bei sinkendem Ölpreis; fiel nach dem Beschluss vom 11.12.",
      "kaufzone_oder_ziel": null,
-     "titel": "Das perfekte Depot mit 110.000€?!"
-    }
-   ]
-  },
-  {
-   "ticker": "HAG.DE",
-   "name": "Hensoldt",
-   "anzahl": 1,
-   "kanaele": [
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "verkaufen": 1
-   },
-   "letzte": [
+     "titel": "Iran-Krieg vor dem Ende: Das sind die GEWINNER und VERLIERER"
+    },
     {
-     "datum": "2026-11-15",
+     "datum": "2026-12-11",
      "kanal": "Wir lieben Aktien",
-     "tendenz": "verkaufen",
-     "these": "Doppelung mit Rheinmetall, schlechter einschätzbar.",
+     "tendenz": "meiden",
+     "these": "Inzwischen stark zyklisch (über 70 % Korrektur vom Hoch zum Tief), schlecht einschätzbar, ungünstiges Chance-Risiko für seine Strategie.",
      "kaufzone_oder_ziel": null,
-     "titel": "Das perfekte Depot mit 110.000€?!"
-    }
-   ]
-  },
-  {
-   "ticker": "R3NK.DE",
-   "name": "Renk",
-   "anzahl": 1,
-   "kanaele": [
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "verkaufen": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-11-15",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "verkaufen",
-     "these": "Doppelung mit Rheinmetall.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Das perfekte Depot mit 110.000€?!"
+     "titel": "Deshalb verlieren so viele Privatanleger an der Börse"
     }
    ]
   },
@@ -8066,28 +7927,6 @@
    ]
   },
   {
-   "ticker": "ISRG",
-   "name": "Intuitive Surgical",
-   "anzahl": 1,
-   "kanaele": [
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "beobachten": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-11-19",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Nach starker Rally und Abverkauf gesunder Rücksetzer; Traumszenario ist ein erneuter Test der Tiefs mit großem Boden.",
-     "kaufzone_oder_ziel": null,
-     "titel": "CRASH am AKTIENMARKT"
-    }
-   ]
-  },
-  {
    "ticker": "VEEV",
    "name": "Veeva Systems",
    "anzahl": 1,
@@ -8369,28 +8208,6 @@
      "tendenz": "neutral",
      "these": "Bei Rücksetzer schönes Unterstützungsniveau, aber es gibt cleanere Trends.",
      "kaufzone_oder_ziel": null,
-     "titel": "CRASH am AKTIENMARKT"
-    }
-   ]
-  },
-  {
-   "ticker": "AXON",
-   "name": "Axon Enterprise",
-   "anzahl": 1,
-   "kanaele": [
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "beobachten": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-11-19",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Schöne Aktie, aber Volatilität (regelmäßig ca. 60 % Korrekturen) ist viel Risiko; Stabilisierung abwarten, dann gute Kaufchance; kurzfristig Ausbruch über 92 wünschenswert.",
-     "kaufzone_oder_ziel": "Ausbruch über 92",
      "titel": "CRASH am AKTIENMARKT"
     }
    ]
@@ -9694,28 +9511,6 @@
    ]
   },
   {
-   "ticker": "DAL",
-   "name": "Delta Air Lines",
-   "anzahl": 1,
-   "kanaele": [
-    "Tim Schäfer"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "neutral": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-04",
-     "kanal": "Tim Schäfer",
-     "tendenz": "neutral",
-     "these": "Buffett baut die Position wieder auf, obwohl die Airlines unter Krieg und hohem Ölpreis leiden; der Sprecher selbst hält United und Southwest.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Was war Warren Buffetts Erfolgsgeheimnis? Nvidia im Sturzflug. Anleger gehen jetzt in Value-Werte"
-    }
-   ]
-  },
-  {
    "ticker": "LEN",
    "name": "Lennar",
    "anzahl": 1,
@@ -9936,6 +9731,28 @@
    ]
   },
   {
+   "ticker": "WCN",
+   "name": "Waste Connections",
+   "anzahl": 1,
+   "kanaele": [
+    "Wir lieben Aktien"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "kaufen": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-06",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "kaufen",
+     "these": "Ergänzung aus dem Industriesektor für ein breiter gestreutes Portfolio.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Dieses Depot hat ein GROSSES Problem!"
+    }
+   ]
+  },
+  {
    "ticker": "NDA.DE",
    "name": "Aurubis",
    "anzahl": 1,
@@ -10062,6 +9879,28 @@
      "kanal": "Tim Schäfer",
      "tendenz": "beobachten",
      "these": "Größter Gewürzhersteller, Kurs halbiert, 4,2 % Dividende, Übernahme der Unilever-Lebensmittelsparte; super interessant, nicht im Depot.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Nvidia + Micron sind nach Crash fast Value-Werte! Tesla sagt Fusion mit SpaceX!"
+    }
+   ]
+  },
+  {
+   "ticker": "ASML",
+   "name": "ASML",
+   "anzahl": 1,
+   "kanaele": [
+    "Tim Schäfer"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "kaufen": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-07",
+     "kanal": "Tim Schäfer",
+     "tendenz": "kaufen",
+     "these": "Monopolartig, auf Jahre ausgebucht, Nettocash; nach Rückgang von 2.000 auf 1.300 $ könnte man eine Position aufbauen (KGV 32/20).",
      "kaufzone_oder_ziel": null,
      "titel": "Nvidia + Micron sind nach Crash fast Value-Werte! Tesla sagt Fusion mit SpaceX!"
     }
@@ -10304,6 +10143,28 @@
      "kanal": "ALWAYS AHEAD (François Bloch)",
      "tendenz": "halten",
      "these": "Fast 6 % Dividende, aber träge und Frankreich-Anleiherisiko.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Top-Aktien mit François Bloch"
+    }
+   ]
+  },
+  {
+   "ticker": "TTE.PA",
+   "name": "TotalEnergies",
+   "anzahl": 1,
+   "kanaele": [
+    "ALWAYS AHEAD (François Bloch)"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "kaufen": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-09",
+     "kanal": "ALWAYS AHEAD (François Bloch)",
+     "tendenz": "kaufen",
+     "these": "Unter Versorgern/Energie wegen Dividende lieber als Iberdrola.",
      "kaufzone_oder_ziel": null,
      "titel": "Top-Aktien mit François Bloch"
     }
@@ -10904,6 +10765,28 @@
    ]
   },
   {
+   "ticker": "PSA",
+   "name": "Public Storage",
+   "anzahl": 1,
+   "kanaele": [
+    "Wir lieben Aktien"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "neutral": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-10",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "neutral",
+     "these": "Als Alternative genannt: seit Jahrzehnten übergeordneter Aufwärtstrend, solide einschätzbar; keine eigene Kaufaussage.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Vonovia-Aktie: Die Chance des Jahres?"
+    }
+   ]
+  },
+  {
    "ticker": null,
    "name": "Silber",
    "anzahl": 1,
@@ -11014,28 +10897,6 @@
    ]
   },
   {
-   "ticker": "XOM",
-   "name": "Exxon Mobil",
-   "anzahl": 1,
-   "kanaele": [
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "meiden": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-11",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "meiden",
-     "these": "Inzwischen stark zyklisch (über 70 % Korrektur vom Hoch zum Tief), schlecht einschätzbar, ungünstiges Chance-Risiko für seine Strategie.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Deshalb verlieren so viele Privatanleger an der Börse"
-    }
-   ]
-  },
-  {
    "ticker": "2020.HK",
    "name": "Anta Sports",
    "anzahl": 1,
@@ -11142,6 +11003,72 @@
      "these": "Typischer Versorger und Dauerläufer, aber konservativer Play ohne Boom; Thiel hat die Position verkauft, der Sprecher hält das für nachvollziehbar.",
      "kaufzone_oder_ziel": null,
      "titel": "Peter Thiel kauft DIESE Aktien – weiß er mehr als wir?!"
+    }
+   ]
+  },
+  {
+   "ticker": "UAL",
+   "name": "United Airlines",
+   "anzahl": 1,
+   "kanaele": [
+    "Wir lieben Aktien"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "neutral": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-15",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "neutral",
+     "these": "Profitiert von sinkendem Kerosinpreis, gesunde Korrektur, nächster Impuls denkbar; Airlines sind dem Sprecher persönlich zu zyklisch.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Iran-Krieg vor dem Ende: Das sind die GEWINNER und VERLIERER"
+    }
+   ]
+  },
+  {
+   "ticker": "LUV",
+   "name": "Southwest Airlines",
+   "anzahl": 1,
+   "kanaele": [
+    "Wir lieben Aktien"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "neutral": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-15",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "neutral",
+     "these": "Boden ausgebildet, seitwärts; mit Momentum Luft nach oben.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Iran-Krieg vor dem Ende: Das sind die GEWINNER und VERLIERER"
+    }
+   ]
+  },
+  {
+   "ticker": "CVX",
+   "name": "Chevron",
+   "anzahl": 1,
+   "kanaele": [
+    "Wir lieben Aktien"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "neutral": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-15",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "neutral",
+     "these": "Verliert bei sinkendem Ölpreis; fiel nach dem Beschluss vom 11.12.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Iran-Krieg vor dem Ende: Das sind die GEWINNER und VERLIERER"
     }
    ]
   }
