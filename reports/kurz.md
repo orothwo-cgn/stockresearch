@@ -1,45 +1,44 @@
-# Kurzfassung 17.12.2026 15:41
+# Kurzfassung 17.12.2026 16:11
 
-**Markt:** Nasdaq 100 +2,3 % (200T -4,8 %), S&P 500 +1,6 % (200T -3,9 %), DAX +1,0 % (200T -0,0 %)
-**Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 28 (Angst, Vorwoche 24), VIX 22,0
-**Zinsen:** US 10 Jahre 4,95 % (90T 4,97 %, 200T 4,68 %, Hoch 12 M 5,31 %), 30 Jahre 5,35 %, Kurve 10J−3M +0,67
-**Depot:** 328.996 € (+4.377 € heute), seit Kauf +56,2 %
-**Schwächste:** RAYONIER INC. -1,5 %, ABBOTT LABS -1,3 %, JD.com Inc. -1,1 %, SENTINELONE INC.A -,00 -1,0 %
-**Stärkste:** IonQ Inc. +7,9 %, Applied Optoelectronic +7,7 %, Generate Biomedicines +6,9 %, Vertiv Holdings Co. +6,3 %
+**Markt:** Nasdaq 100 +3,1 % (200T -4,1 %), S&P 500 +2,2 % (200T -3,3 %), DAX +1,2 % (200T +0,2 %)
+**Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 31 (Angst, Vorwoche 24), VIX 21,4
+**Zinsen:** US 10 Jahre 4,97 % (90T 4,97 %, 200T 4,68 %, Hoch 12 M 5,31 %), 30 Jahre 5,36 %, Kurve 10J−3M +0,69
+**Depot:** 331.354 € (+6.564 € heute), seit Kauf +57,3 %
+**Schwächste:** Sony Group Corp. -3,2 %, CAL-MAINE FOODS DL-,01 -2,5 %, RAYONIER INC. -1,7 %, Sony Financial Group I -1,4 %
+**Stärkste:** Generate Biomedicines +11,0 %, IonQ Inc. +8,1 %, Onto Innovation Inc. +8,1 %, Applied Optoelectronic +8,0 %
 
 **Wichtig heute:**
-- DAX notiert unter der 200-Tage-Linie (-0,0 %).
+- DAX nähert sich der 200-Tage-Linie: nur noch 0,2 % darüber.
 
 **Nahe an deinen Kaufzonen (bis 8 %):**
-- Microsoft: 406,55 €, Zone 447,00 € (-9,0 %)
-- Alphabet: 255,00 €, Zone 240,00 € (+6,2 %)
-- Twilio: 170,16 €, Zone 165,00 € (+3,1 %)
-- Twilio: Kursziel −40 % vom Hoch = 180,76, Kurs 182,14 (+0,8 %)
-- ServiceNow: Kursziel −40 % vom Hoch = 95,38, Kurs 77,54 (-18,7 %)
-- Salesforce: 147,70 €, Zone 141,00 € (+4,7 %)
-- Salesforce: Kursziel −40 % vom Hoch = 158,65, Kurs 158,10 (-0,3 %)
-- Vertiv: 179,92 €, Zone 185,00 € (-2,7 %)
-- Vertiv: Kursziel −50 % vom Hoch = 187,93, Kurs 192,59 (+2,5 %)
-- KLA: 138,02 €, Zone 152,00 € (-9,2 %)
-- KLA: Kursziel −50 % vom Hoch = 150,46, Kurs 147,74 (-1,8 %)
-- Onto Innovation: 173,72 €, Zone 217,00 € (-19,9 %)
-- Onto Innovation: Kursziel −50 % vom Hoch = 189,23, Kurs 185,96 (-1,7 %)
-- Qnity Electronics: 105,22 €, Zone 107,00 € (-1,7 %)
-- Qnity Electronics: Kursziel −40 % vom Hoch = 105,24, Kurs 112,64 (+7,0 %)
-- Teradyne: 232,49 €, Zone 287,00 € (-19,0 %)
-- Teradyne: Kursziel −40 % vom Hoch = 290,01, Kurs 248,86 (-14,2 %)
-- Astera Labs: 209,49 €, Zone 218,00 € (-3,9 %)
-- Astera Labs: Kursziel −50 % vom Hoch = 241,51, Kurs 224,24 (-7,2 %)
-- Marvell Technology: 155,88 €, Zone 198,00 € (-21,3 %)
-- Marvell Technology: Kursziel −40 % vom Hoch = 189,77, Kurs 166,86 (-12,1 %)
-- Hermès: 1.165,50 €, Zone 1.250,00 € (-6,8 %)
-- Hermès: Kursziel −40 % vom Hoch = 1.330,59, Kurs 1.165,50 (-12,4 %)
-- First Solar: 134,68 €, Zone 141,00 € (-4,5 %)
-- First Solar: Kursziel −40 % vom Hoch = 190,95, Kurs 144,17 (-24,5 %)
-- Enphase Energy: 19,46 €, Zone 20,50 € (-5,1 %)
-- Enphase Energy: Kursziel −40 % vom Hoch = 43,40, Kurs 20,83 (-52,0 %)
-- Schneider Electric: 228,00 €, Zone 228,00 € (+0,0 %)
-- HSBC: 13,86 €, Zone 15,10 € (-8,2 %)
-- Münchener Rück: 570,00 €, Zone 538,00 € (+5,9 %)
+- Microsoft: 407,61 €, Zone 447,00 € (-8,8 %)
+- Alphabet: 258,05 €, Zone 240,00 € (+7,5 %)
+- Twilio: 170,65 €, Zone 165,00 € (+3,4 %)
+- Twilio: Kursziel −40 % vom Hoch = 180,76, Kurs 182,57 (+1,0 %)
+- ServiceNow: Kursziel −40 % vom Hoch = 95,38, Kurs 77,56 (-18,7 %)
+- Salesforce: 147,58 €, Zone 141,00 € (+4,7 %)
+- Salesforce: Kursziel −40 % vom Hoch = 158,65, Kurs 157,90 (-0,5 %)
+- Vertiv: 180,63 €, Zone 185,00 € (-2,4 %)
+- Vertiv: Kursziel −50 % vom Hoch = 187,93, Kurs 193,25 (+2,8 %)
+- KLA: 139,31 €, Zone 152,00 € (-8,3 %)
+- KLA: Kursziel −50 % vom Hoch = 150,46, Kurs 149,04 (-0,9 %)
+- Onto Innovation: 177,46 €, Zone 217,00 € (-18,2 %)
+- Onto Innovation: Kursziel −50 % vom Hoch = 189,23, Kurs 189,85 (+0,3 %)
+- Qnity Electronics: 106,89 €, Zone 107,00 € (-0,1 %)
+- Teradyne: 235,15 €, Zone 287,00 € (-18,1 %)
+- Teradyne: Kursziel −40 % vom Hoch = 290,01, Kurs 251,58 (-13,3 %)
+- Astera Labs: 214,34 €, Zone 218,00 € (-1,7 %)
+- Astera Labs: Kursziel −50 % vom Hoch = 241,51, Kurs 229,31 (-5,1 %)
+- Marvell Technology: 159,04 €, Zone 198,00 € (-19,7 %)
+- Marvell Technology: Kursziel −40 % vom Hoch = 189,77, Kurs 170,15 (-10,3 %)
+- Hermès: 1.169,50 €, Zone 1.250,00 € (-6,4 %)
+- Hermès: Kursziel −40 % vom Hoch = 1.330,59, Kurs 1.169,50 (-12,1 %)
+- First Solar: 135,23 €, Zone 141,00 € (-4,1 %)
+- First Solar: Kursziel −40 % vom Hoch = 190,95, Kurs 144,68 (-24,2 %)
+- Enphase Energy: 19,71 €, Zone 20,50 € (-3,9 %)
+- Enphase Energy: Kursziel −40 % vom Hoch = 43,40, Kurs 21,08 (-51,4 %)
+- Schneider Electric: 229,50 €, Zone 228,00 € (+0,7 %)
+- HSBC: 13,90 €, Zone 15,10 € (-7,9 %)
+- Münchener Rück: 569,40 €, Zone 538,00 € (+5,8 %)
 
-Weitere Hinweise: 5 neu, 383 aktiv. Vollständig: reports/2026-12-17_1541.md
+Weitere Hinweise: 12 neu, 377 aktiv. Vollständig: reports/2026-12-17_1611.md
