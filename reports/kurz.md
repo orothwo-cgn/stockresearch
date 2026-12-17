@@ -1,9 +1,9 @@
-# Kurzfassung 17.12.2026 23:11
+# Kurzfassung 17.12.2026 23:41
 
 **Markt:** Nasdaq 100 +4,4 % (200T -2,9 %), S&P 500 +3,2 % (200T -2,4 %), DAX +1,4 % (200T +0,4 %)
 **Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 32 (Angst, Vorwoche 24), VIX 20,4
 **Zinsen:** US 10 Jahre 4,97 % (90T 4,97 %, 200T 4,68 %, Hoch 12 M 5,31 %), 30 Jahre 5,36 %, Kurve 10J−3M +0,69
-**Depot:** 332.584 € (+8.336 € heute), seit Kauf +57,9 %
+**Depot:** 332.578 € (+8.336 € heute), seit Kauf +57,9 %
 **Schwächste:** CAL-MAINE FOODS DL-,01 -3,1 %, Dropbox Inc. -2,4 %, RAYONIER INC. -2,4 %, TWILIO INC. -1,1 %
 **Stärkste:** Generate Biomedicines +17,3 %, Applied Optoelectronic +12,0 %, MONOLITHIC POWER DL-,0 +11,4 %, Marvell Technology Inc +11,0 %
 
@@ -40,4 +40,4 @@
 - HSBC: 14,02 €, Zone 15,10 € (-7,1 %)
 - Münchener Rück: 568,60 €, Zone 538,00 € (+5,7 %)
 
-Weitere Hinweise: 1 neu, 371 aktiv. Vollständig: reports/2026-12-17_2311.md
+Weitere Hinweise: 0 neu, 371 aktiv. Vollständig: reports/2026-12-17_2341.md
