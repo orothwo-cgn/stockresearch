@@ -1,9 +1,9 @@
-# Kurzfassung 18.12.2026 00:41
+# Kurzfassung 18.12.2026 02:00
 
 **Markt:** Nasdaq 100 +4,4 % (200T -2,9 %), S&P 500 +3,2 % (200T -2,4 %), DAX +1,4 % (200T +0,4 %)
 **Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 32 (Angst, Vorwoche 24), VIX 20,4
 **Zinsen:** US 10 Jahre 4,97 % (90T 4,97 %, 200T 4,68 %, Hoch 12 M 5,31 %), 30 Jahre 5,36 %, Kurve 10J−3M +0,69
-**Depot:** 332.513 € (+8.309 € heute), seit Kauf +57,9 %
+**Depot:** 332.560 € (+8.319 € heute), seit Kauf +57,9 %
 **Schwächste:** CAL-MAINE FOODS DL-,01 -3,1 %, Dropbox Inc. -2,4 %, RAYONIER INC. -2,4 %, ADIDAS AG NA O.N. -1,1 %
 **Stärkste:** Generate Biomedicines +17,3 %, Applied Optoelectronic +12,0 %, MONOLITHIC POWER DL-,0 +11,4 %, Marvell Technology Inc +11,0 %
 
@@ -37,7 +37,7 @@
 - Enphase Energy: 20,08 €, Zone 20,50 € (-2,1 %)
 - Enphase Energy: Kursziel −40 % vom Hoch = 43,40, Kurs 21,55 (-50,3 %)
 - Schneider Electric: 230,10 €, Zone 228,00 € (+0,9 %)
-- HSBC: 14,02 €, Zone 15,10 € (-7,2 %)
+- HSBC: 14,02 €, Zone 15,10 € (-7,1 %)
 - Münchener Rück: 569,00 €, Zone 538,00 € (+5,8 %)
 
-Weitere Hinweise: 0 neu, 370 aktiv. Vollständig: reports/2026-12-18_0041.md
+Weitere Hinweise: 0 neu, 370 aktiv. Vollständig: reports/2026-12-18_0200.md
