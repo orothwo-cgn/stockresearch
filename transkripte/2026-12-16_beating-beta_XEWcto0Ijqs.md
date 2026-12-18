@@ -1,0 +1,11 @@
+# Anleihen als Beimischung im Aktiendepot?🤔 #investieren
+
+- Kanal: Beating Beta
+- Quelle: Beating Beta
+- Datum: 16.12.2026
+- Link: https://www.youtube.com/watch?v=XEWcto0Ijqs
+- Ausgewertet: ja
+
+## Transkript
+
+Für viele stellt sich aber noch die Frage, ja, wie mische ich Anleihen bei? Wie viel brauche ich wirklich? Wie mache ich das als Privatanleger? Also, was wird nächstes Jahr für Anleihen wichtig, gerade wo wir jetzt auf diesem hohen Niveau sind von den Zinsen? Damals war es so, dass wenn jemand im Private Banking 15 % Aktienquote hatte, dann gehörte er schon zu den Risikoreichen. [schnauben] Also 30 % Aktienquote war hoch spekulativ. Viele hatten gar keine Aktien. Aber jetzt kam halt 8 Jahre Nullzinsphase, wo man freiwillig Anleihen nicht kaufen wollte. Da kam halt jetzt eine starke Euphorie für den Aktienmarkt und viele Privatanleger sind inzwischen sehr selbstbestimmt. Viel größeres Interesse, auch gerade in Corona entstanden und jetzt nach Corona dieser wahnsinnige Abflug der amerikanischen Aktien, der S&P 500 ein Rekord nach dem anderen, kaum Volatilität. Warum nicht 100% Aktien? Ja, das klingt jetzt so naheliegend, aber ich würde einfach wieder zurückgehen zu dem, was immer so der Goldstandard war. Und der Goldstandard war 60% Aktien international, 40% Anleihen in der Heimatwährung. Das ist in der Literatur zum Portfoliomanagement der Goldstandard. Das heißt nicht, dass man es machen muss. Man kann bewusst sagen, nein, ich mache 80% Aktien, 20% Anleihen oder ich mache 30% Aktien, 70 Wahl, weil, weil, aber ich muss es begründen. Sozusagen so ein Goldstandard hat den großen Vorteil, dass man den Anker, von dem aus man starten kann und da weiß man, der hat immer gut funktioniert. Das ist ein Portfolio, das ist auf Dauer gar nicht so einfach zu schlagen. Ich würde mich auch jetzt als Privatanleger gerade jetzt wieder an diesem Ankerpunkt orientieren, weil eben die Zinsen wieder auf einem sehr sehr schönen Niveau sind und man kann wirklich sagen, diese Nullzinsphase, die haben wir definitiv zurückgelassen. Auf der anderen Seite sind die Aktien ja auch attraktiv, aber hoch bewertet, also es gibt keinen Grund, nicht wieder sich stärker an so einem Mischportfolio zu orientieren.
