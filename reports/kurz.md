@@ -1,15 +1,14 @@
-# Kurzfassung 18.12.2026 23:41
+# Kurzfassung 19.12.2026 00:11
 
-**Markt:** Nasdaq 100 +1,5 % (200T -1,5 %), S&P 500 +1,5 % (200T -1,1 %), DAX +1,1 % (200T +1,6 %)
+**Markt:** Nasdaq 100 +1,5 % (200T -1,5 %), S&P 500 +1,5 % (200T -1,1 %), DAX +1,2 % (200T +1,6 %)
 **Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 40 (Angst, Vorwoche 28), VIX 17,4
 **Zinsen:** US 10 Jahre 4,98 % (90T 4,97 %, 200T 4,69 %, Hoch 12 M 5,31 %), 30 Jahre 5,37 %, Kurve 10J−3M +0,69
-**Depot:** 339.645 € (+5.643 € heute), seit Kauf +61,2 %
+**Depot:** 339.581 € (+5.575 € heute), seit Kauf +61,2 %
 **Schwächste:** Generate Biomedicines -8,3 %, NIKE Inc. -6,6 %, Applied Optoelectronic -4,9 %, TWILIO INC. -4,7 %
 **Stärkste:** IonQ Inc. +11,1 %, LUMEN TECHNOLOGIES DL +9,7 %, SailPoint Inc. +6,7 %, SENTINELONE INC.A -,00 +6,1 %
 
 **Wichtig heute:**
-- Brookfield Corporation (BN) notiert unter der 200-Tage-Linie (-0,6 %).
-- PepsiCo (PEP) notiert unter der 200-Tage-Linie (-0,3 %).
+- nichts
 
 **Nahe an deinen Kaufzonen (bis 8 %):**
 - Microsoft: 423,71 €, Zone 447,00 € (-5,2 %)
@@ -31,14 +30,14 @@
 - Astera Labs: Kursziel −50 % vom Hoch = 241,51, Kurs 240,62 (-0,4 %)
 - Marvell Technology: 164,18 €, Zone 198,00 € (-17,1 %)
 - Marvell Technology: Kursziel −40 % vom Hoch = 189,77, Kurs 175,20 (-7,7 %)
-- Hermès: 1.172,00 €, Zone 1.250,00 € (-6,2 %)
-- Hermès: Kursziel −40 % vom Hoch = 1.330,59, Kurs 1.172,00 (-11,9 %)
+- Hermès: 1.175,00 €, Zone 1.250,00 € (-6,0 %)
+- Hermès: Kursziel −40 % vom Hoch = 1.330,59, Kurs 1.175,00 (-11,7 %)
 - First Solar: 140,11 €, Zone 141,00 € (-0,6 %)
 - First Solar: Kursziel −40 % vom Hoch = 190,95, Kurs 149,51 (-21,7 %)
 - Enphase Energy: 20,57 €, Zone 20,50 € (+0,3 %)
 - Enphase Energy: Kursziel −40 % vom Hoch = 43,40, Kurs 21,95 (-49,4 %)
-- Schneider Electric: 230,80 €, Zone 228,00 € (+1,2 %)
+- Schneider Electric: 230,10 €, Zone 228,00 € (+0,9 %)
 - HSBC: 14,27 €, Zone 15,10 € (-5,5 %)
-- Münchener Rück: 578,20 €, Zone 538,00 € (+7,5 %)
+- Münchener Rück: 577,20 €, Zone 538,00 € (+7,3 %)
 
-Weitere Hinweise: 0 neu, 350 aktiv. Vollständig: reports/2026-12-18_2341.md
+Weitere Hinweise: 3 neu, 350 aktiv. Vollständig: reports/2026-12-19_0011.md
