@@ -1,0 +1,11 @@
+# Tech-Aktien EXPLODIEREN – bald neue Allzeithochs?!
+
+- Kanal: Wir lieben Aktien
+- Quelle: Wir lieben Aktien
+- Datum: 19.12.2026
+- Link: https://www.youtube.com/watch?v=xORJkZIceL0
+- Ausgewertet: ja
+
+## Transkript
+
+Was war das bitte gestern für ein Tag am Aktienmarkt? Im Nasdaq sind wir 4,4 % gestiegen und dieses Signal ist das Signal, was wir gebraucht haben, dass die Wahrscheinlichkeiten jetzt deutlich dann verschiebt, dass wir in naher Zukunft hier die alten Allzeithochs wieder raus werden. Schauen wir uns den Nasdaq nämlich mal an, bin ich in der letzten Zeit nicht müde geworden äh geworden zu betonen, dass das hier eine gute langfristige Kaufchance mit hoher Wahrscheinlichkeit ist. Wenn wir mal rauszoomen, dann sehen wir auch, wir haben immer wieder solche Korrekturen, die gehören am Aktienmarkt einfach dazu und das sind die Korrekturen, wo man sich auf die Lauer legen sollte. Ganz wichtig ist: Natürlich gibt es in jeder Korrektur immer Zweifel und Gründe, und jeder denkt dann: „Ah, okay“, also hört dann: „Ja, es geht alles unter“, und dann gibt's noch mal plausible Gründe für, warum das so sein könnte. Aber man muss dann auch rational bleiben und die Chancen dann eben nutzen, wenn sie da sind, denn auf die hat man immer gewartet, während man hier oben war. Wir haben hier eine schöne Unterstützungszone. Wir haben die Zone getestet, wir haben uns aus der Zone rausgearbeitet. Überbieten wir jetzt die 27 800, gehe ich in eine Rallye in diese äh von der Rallye in diese äh Widerstandszone aus. Ein Rücksetzer von hier ist wahrscheinlich und dann sollten wir im nächsten Step dann im Laufe des nächsten Jahres neue Allzeithochs sehen. Gehe ich stark von aus, 80 90 % Wahrscheinlichkeit: Das ganze Szenario verschiebt sich erst wieder oder wird negiert, wenn wir die Kurslücke von gestern nachhaltig schließen und auch unterbieten. Wenn wir diese Kraft also aufgeben, wenn hier so eine schwarze, äh, Kerze reinkommt und speziell der kurzfristige Aufwärtstrend wieder gebrochen wird, den wir jetzt drauf und dran sind zu etablieren, dann verschiebt sich das Ganze– aber jetzt sieht das Ganze erstmal sehr bullisch aus. Ich halte euch dazu auf dem Laufenden, also folgt mir, um die Updates nicht zu verpassen.

@@ -1,0 +1,11 @@
+# Micron -6% nach Zahlen – DESHALB kaufe ich NICHT!
+
+- Kanal: Wir lieben Aktien
+- Quelle: Wir lieben Aktien
+- Datum: 19.12.2026
+- Link: https://www.youtube.com/watch?v=zb54JOgoNc4
+- Ausgewertet: ja
+
+## Transkript
+
+Micron hat gestern Quartalszahlen gemeldet, ist nachbörslich 6 % im Minus und bevor du jetzt Panik bekommst, ordne ich das Ganze mal ein. Zuallererst, was sind 6 % bei Micron? Die Bewegung ist die Bewegung von hier bis hier. Das heißt, wir geben nicht mal die Tagesgewinne von gestern ab. Das sollte man jetzt erstmal grundsätzlich verstehen, dass so eine 6 % Bewegung gerade auch in Anbetracht dieser Rallye wirklich lächerlich wenig ist. Ich muss sagen, Micron ist eine Aktie, die ich nicht so super interessant finde. Es gibt im Halbleiterbereich einfach andere Sektoren außerhalb des Speicherchip-Sektors, die weniger zyklisch sind und die ich besser einschätzen kann. Die Gefahr bei Micron für eine größere Korrektur ist einfach größer als bei anderen Aktien. Das heißt nicht, dass ich Micron negativ sehe, da komme ich gleich zu, aber ich kann andere Aktien besser einschätzen. Nichtsdestotrotz, schauen wir uns Micron kurzfristig an, haben wir hier eine solide Bodenbildung und Stabilisierungsphase hinter uns. Und ich gehe davon aus, dass wir uns von hier aus auf verhalten positiv entwickeln. Ich glaube aber nicht, dass wir diese Trenddynamik, die wir hier hatten, ewig zur Oberseite fortsetzen. Das heißt, das wird hier irgendwann versanden und dann gehe ich auch davon aus, dass Micron in eine größere zyklische Korrektur mal übergehen kann. Ist also unterm Strich eine Aktie, die schwer einzuschätzen ist. Und jetzt werden viele sagen, jetzt sagst du, die steigt oder fällt oder was auch immer. Man muss einfach an der Börse klar wissen, welche Aktien haben gute Renditeerwartung, welche Aktien haben welches Risiko und dann welche Aktien kann ich wie gut einschätzen. Und wenn ich vergleichbare Aktien wie Micron habe, die ich aber besser einschätzen kann, äh wo ich mir sicherer für die Cases bin, dann ziehe ich die natürlich vor. Und genau das ist bei mir der Fall für Micron. Ich sehe sie verhalten positiv und gleichzeitig würde ich andere Aktien aber vorziehen, die ich besser einschätzen kann. Ganz einfach.
