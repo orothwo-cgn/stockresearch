@@ -1,14 +1,14 @@
-# Kurzfassung 24.12.2026 23:41
+# Kurzfassung 25.12.2026 00:11
 
 **Markt:** Nasdaq 100 +0,5 % (200T -1,0 %), S&P 500 +0,7 % (200T +0,5 %), DAX +1,4 % (200T +4,8 %)
 **Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 54 (neutral, Vorwoche 37), VIX 14,8
 **Zinsen:** US 10 Jahre 5,03 % (90T 4,99 %, 200T 4,70 %, Hoch 12 M 5,31 %), 30 Jahre 5,43 %, Kurve 10J−3M +0,70
-**Depot:** 346.901 € (+2.597 € heute), seit Kauf +64,7 %
+**Depot:** 346.900 € (+2.597 € heute), seit Kauf +64,7 %
 **Schwächste:** Generate Biomedicines -4,8 %, LUMEN TECHNOLOGIES DL -2,5 %, Marvell Technology Inc -2,4 %, IES HLDGS INC. DL-,01 -1,9 %
 **Stärkste:** Coinbase Global Inc. +3,6 %, ServiceNow Inc. +2,8 %, Atlassian Corp. +2,7 %, CIRCLE INT.GRP A DL-,0 +2,3 %
 
 **Wichtig heute:**
-- S&P 500 nähert sich der 200-Tage-Linie: nur noch 0,5 % darüber.
+- nichts
 
 **Nahe an deinen Kaufzonen (bis 8 %):**
 - Microsoft: 436,11 €, Zone 447,00 € (-2,4 %)
@@ -40,4 +40,4 @@
 - Schneider Electric: 235,85 €, Zone 228,00 € (+3,4 %)
 - HSBC: 14,70 €, Zone 15,10 € (-2,6 %)
 
-Weitere Hinweise: 0 neu, 323 aktiv. Vollständig: reports/2026-12-24_2341.md
+Weitere Hinweise: 0 neu, 323 aktiv. Vollständig: reports/2026-12-25_0011.md
