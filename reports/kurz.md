@@ -1,4 +1,4 @@
-# Kurzfassung 25.12.2026 17:41
+# Kurzfassung 25.12.2026 18:11
 
 **Markt:** Nasdaq 100 +0,5 % (200T -1,0 %), S&P 500 +0,7 % (200T +0,5 %), DAX +1,4 % (200T +4,8 %)
 **Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 54 (neutral, Vorwoche 37), VIX 14,8
@@ -40,4 +40,4 @@
 - Schneider Electric: 235,85 €, Zone 228,00 € (+3,4 %)
 - HSBC: 14,72 €, Zone 15,10 € (-2,5 %)
 
-Weitere Hinweise: 0 neu, 319 aktiv. Vollständig: reports/2026-12-25_1741.md
+Weitere Hinweise: 0 neu, 319 aktiv. Vollständig: reports/2026-12-25_1811.md
