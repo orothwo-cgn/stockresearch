@@ -598,6 +598,8 @@ def main(schnell=False):
         aktiv["_letzte_erholung"] = alt["_letzte_erholung"]
     if alt.get("_wochenuebersicht"):
         aktiv["_wochenuebersicht"] = alt["_wochenuebersicht"]  # wochenuebersicht.py: zuletzt gesendete KW
+    if alt.get("_lebenszeichen"):
+        aktiv["_lebenszeichen"] = alt["_lebenszeichen"]  # lebenszeichen.py: zuletzt gesendeter Tag
     if schnell:
         # Nur Marktschlüssel wurden geprüft; alles andere aus dem letzten vollen Lauf behalten
         markt = tuple(f"{sym}:" for sym in cfg["indizes"]) + ("VIX:", "crash:", "fg:", "zins:")
@@ -804,3 +806,9 @@ if __name__ == "__main__":
                 print("Wochenübersicht per Telegram gesendet")
         except Exception as fehler:  # darf den Lauf nicht scheitern lassen
             print(f"Wochenübersicht: {fehler}")
+        import lebenszeichen
+        try:
+            if lebenszeichen.pruefe_und_sende(REPORTS / "kurz.md", STATE):
+                print("Lebenszeichen per Telegram gesendet")
+        except Exception as fehler:
+            print(f"Lebenszeichen: {fehler}")
