@@ -1,9 +1,9 @@
-# Kurzfassung 29.12.2026 22:41
+# Kurzfassung 29.12.2026 22:46
 
 **Markt:** Nasdaq 100 -0,6 % (200T -2,0 %), S&P 500 -0,3 % (200T -0,1 %), DAX +0,1 % (200T +5,4 %)
 **Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 49 (neutral, Vorwoche 49), VIX 15,6
 **Zinsen:** US 10 Jahre 5,06 % (90T 5,00 %, 200T 4,71 %, Hoch 12 M 5,31 %), 30 Jahre 5,46 %, Kurve 10J−3M +0,74
-**Depot:** 350.122 € (+910 € heute), seit Kauf +66,2 %
+**Depot:** 350.116 € (+909 € heute), seit Kauf +66,2 %
 **Schwächste:** Onto Innovation Inc. -4,5 %, UBER TECH. DL-,00001 -3,3 %, Applied Optoelectronic -3,2 %, The Trade Desk Inc. -3,0 %
 **Stärkste:** IonQ Inc. +8,4 %, SENTINELONE INC.A -,00 +5,0 %, Okta Inc. +5,0 %, FRONTLINE PLC DL 1 +4,1 %
 
@@ -40,4 +40,4 @@
 - Schneider Electric: 238,50 €, Zone 228,00 € (+4,6 %)
 - HSBC: 14,56 €, Zone 15,10 € (-3,6 %)
 
-Weitere Hinweise: 0 neu, 320 aktiv. Vollständig: reports/2026-12-29_2241.md
+Weitere Hinweise: 0 neu, 320 aktiv. Vollständig: reports/2026-12-29_2246.md
