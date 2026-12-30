@@ -1,8 +1,8 @@
 {
- "stand": "30.12.2026 03:14",
+ "stand": "30.12.2026 09:31",
  "depot": {
-  "wert": 350074.8,
-  "einstand": 210653.44
+  "wert": 351058.87,
+  "einstand": 210654.34
  },
  "markt": [
   {
@@ -32,26 +32,26 @@
   {
    "t": "^GDAXI",
    "name": "DAX",
-   "kurs": 26514.0,
-   "tag": 0.223,
-   "a90": 3.28,
-   "a200": 5.47,
-   "dd": -0.965,
-   "p1m": 5.15,
-   "ytd": 8.26,
-   "p1w": 4.12
+   "kurs": 26589.0,
+   "tag": 0.359,
+   "a90": 3.55,
+   "a200": 5.7,
+   "dd": -0.684,
+   "p1m": 4.51,
+   "ytd": 8.57,
+   "p1w": 3.11
   },
   {
    "t": "^VIX",
    "name": "VIX",
-   "kurs": 15.55,
-   "tag": 0.778,
-   "a90": -17.3,
-   "a200": -16.3,
-   "dd": -56.7,
-   "p1m": -34.7,
-   "ytd": 4.01,
-   "p1w": -8.53
+   "kurs": 15.8,
+   "tag": 1.61,
+   "a90": -16.0,
+   "a200": -14.7,
+   "dd": -56.0,
+   "p1m": -28.1,
+   "ytd": 5.69,
+   "p1w": -8.93
   }
  ],
  "panik": {
@@ -85,15 +85,19 @@
   ]
  },
  "fear_greed": {
-  "score": 49.2,
+  "score": 49.1,
   "rating": "neutral",
-  "vorwoche": 48.9,
-  "vormonat": 29.5,
-  "stand": "2026-12-30T03:14",
+  "vorwoche": 51.7,
+  "vormonat": 30.0,
+  "stand": "2026-12-30T09:31",
   "aus_cache": false
  },
  "neu_wichtig": [],
- "neu_weitere": [],
+ "neu_weitere": [
+  "AKER SOLUTIONS ASA NK1,08 (AKSO.OL) nähert sich der 90-Tage-Linie: 0,0 % darüber.",
+  "BASF SE NA O.N. (BAS.DE) nähert sich der 200-Tage-Linie: 0,1 % darüber.",
+  "Hochtief (HOT.DE) liegt 35,1 % unter dem 52-Wochen-Hoch (Stufe 35 %)."
+ ],
  "aktiv": [
   {
    "text": "Nasdaq 100 notiert unter der 200-Tage-Linie (-2,0 %).",
@@ -112,7 +116,7 @@
    "wichtig": false
   },
   {
-   "text": "Crash-Muster Stufe Korrektur (Score 45/100): Nasdaq 100 -0,4 % in 5 Tagen, 11,1 % unter Hoch, VIX 15,6 (-1 % in 5 Tagen).",
+   "text": "Crash-Muster Stufe Korrektur (Score 45/100): Nasdaq 100 -0,4 % in 5 Tagen, 11,1 % unter Hoch, VIX 15,8 (+1 % in 5 Tagen).",
    "wichtig": true
   },
   {
@@ -144,7 +148,7 @@
    "wichtig": false
   },
   {
-   "text": "Oracle (ORCL): Dividendenrendite 1,70 % liegt deutlich über dem 5-Jahres-Schnitt von 1,21 %.",
+   "text": "Oracle (ORCL): Dividendenrendite 1,74 % liegt deutlich über dem 5-Jahres-Schnitt von 1,21 %.",
    "wichtig": false
   },
   {
@@ -184,7 +188,7 @@
    "wichtig": false
   },
   {
-   "text": "Twilio (TWLO) nähert sich Kaufzone 1: 165,06 €, Zone 165,00 €.",
+   "text": "Twilio (TWLO) nähert sich Kaufzone 1: 165,36 €, Zone 165,00 €.",
    "wichtig": false
   },
   {
@@ -300,11 +304,11 @@
    "wichtig": false
   },
   {
-   "text": "Hermès (RMS.PA) liegt 45,5 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
+   "text": "Hermès (RMS.PA) liegt 45,7 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
    "wichtig": false
   },
   {
-   "text": "Hermès (RMS.PA) notiert unter der 200-Tage-Linie (-19,2 %).",
+   "text": "Hermès (RMS.PA) notiert unter der 200-Tage-Linie (-19,4 %).",
    "wichtig": true
   },
   {
@@ -364,7 +368,7 @@
    "wichtig": false
   },
   {
-   "text": "Enphase Energy (ENPH) nähert sich Kaufzone 1: 20,81 €, Zone 20,50 €.",
+   "text": "Enphase Energy (ENPH) nähert sich Kaufzone 1: 20,85 €, Zone 20,50 €.",
    "wichtig": false
   },
   {
@@ -388,11 +392,11 @@
    "wichtig": false
   },
   {
-   "text": "Schneider Electric (SU.PA) notiert unter der 200-Tage-Linie (-9,9 %).",
+   "text": "Schneider Electric (SU.PA) notiert unter der 200-Tage-Linie (-10,0 %).",
    "wichtig": true
   },
   {
-   "text": "Schneider Electric (SU.PA) notiert unter der 90-Tage-Linie (-6,9 %).",
+   "text": "Schneider Electric (SU.PA) notiert unter der 90-Tage-Linie (-6,8 %).",
    "wichtig": false
   },
   {
@@ -400,23 +404,19 @@
    "wichtig": false
   },
   {
-   "text": "Abbott Laboratories (ABT): Dividendenrendite 2,49 % liegt deutlich über dem 5-Jahres-Schnitt von 1,89 %.",
+   "text": "Abbott Laboratories (ABT): Dividendenrendite 2,51 % liegt deutlich über dem 5-Jahres-Schnitt von 1,89 %.",
    "wichtig": false
   },
   {
-   "text": "HSBC (HSBA.L) liegt 23,9 % unter dem 52-Wochen-Hoch (Stufe 15 %).",
+   "text": "HSBC (HSBA.L) liegt 23,1 % unter dem 52-Wochen-Hoch (Stufe 15 %).",
    "wichtig": false
   },
   {
-   "text": "HSBC (HSBA.L) notiert unter der 200-Tage-Linie (-12,2 %).",
+   "text": "HSBC (HSBA.L) notiert unter der 200-Tage-Linie (-11,3 %).",
    "wichtig": true
   },
   {
-   "text": "HSBC (HSBA.L) notiert unter der 90-Tage-Linie (-11,7 %).",
-   "wichtig": false
-  },
-  {
-   "text": "British American Tobacco (BATS.L) nähert sich der 200-Tage-Linie: 2,6 % darüber.",
+   "text": "HSBC (HSBA.L) notiert unter der 90-Tage-Linie (-10,6 %).",
    "wichtig": false
   },
   {
@@ -424,7 +424,7 @@
    "wichtig": false
   },
   {
-   "text": "PepsiCo (PEP): Dividendenrendite 4,19 % liegt deutlich über dem 5-Jahres-Schnitt von 3,09 %.",
+   "text": "PepsiCo (PEP): Dividendenrendite 4,17 % liegt deutlich über dem 5-Jahres-Schnitt von 3,09 %.",
    "wichtig": false
   },
   {
@@ -440,27 +440,27 @@
    "wichtig": false
   },
   {
-   "text": "AKER SOLUTIONS ASA NK1,08 (AKSO.OL) liegt 16,7 % unter dem 52-Wochen-Hoch (Stufe 15 %).",
+   "text": "AKER SOLUTIONS ASA NK1,08 (AKSO.OL) liegt 16,0 % unter dem 52-Wochen-Hoch (Stufe 15 %).",
    "wichtig": false
   },
   {
-   "text": "AKER SOLUTIONS ASA NK1,08 (AKSO.OL) notiert unter der 200-Tage-Linie (-4,9 %).",
+   "text": "AKER SOLUTIONS ASA NK1,08 (AKSO.OL) notiert unter der 200-Tage-Linie (-4,3 %).",
    "wichtig": false
   },
   {
-   "text": "AKER SOLUTIONS ASA NK1,08 (AKSO.OL) notiert unter der 90-Tage-Linie (-0,8 %).",
+   "text": "AKER SOLUTIONS ASA NK1,08 (AKSO.OL) nähert sich der 90-Tage-Linie: 0,0 % darüber.",
    "wichtig": false
   },
   {
-   "text": "Alibaba Group Holding Ltd. (9988.HK) liegt 53,3 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
+   "text": "Alibaba Group Holding Ltd. (9988.HK) liegt 52,9 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
    "wichtig": false
   },
   {
-   "text": "Alibaba Group Holding Ltd. (9988.HK) notiert unter der 200-Tage-Linie (-26,9 %).",
+   "text": "Alibaba Group Holding Ltd. (9988.HK) notiert unter der 200-Tage-Linie (-26,2 %).",
    "wichtig": false
   },
   {
-   "text": "Alibaba Group Holding Ltd. (9988.HK) notiert unter der 90-Tage-Linie (-17,6 %).",
+   "text": "Alibaba Group Holding Ltd. (9988.HK) notiert unter der 90-Tage-Linie (-16,9 %).",
    "wichtig": false
   },
   {
@@ -496,15 +496,15 @@
    "wichtig": false
   },
   {
-   "text": "ASML HOLDING EO -,09 (ASML.AS) liegt 24,3 % unter dem 52-Wochen-Hoch (Stufe 15 %).",
+   "text": "ASML HOLDING EO -,09 (ASML.AS) liegt 24,0 % unter dem 52-Wochen-Hoch (Stufe 15 %).",
    "wichtig": false
   },
   {
-   "text": "ASML HOLDING EO -,09 (ASML.AS) notiert unter der 200-Tage-Linie (-7,3 %).",
+   "text": "ASML HOLDING EO -,09 (ASML.AS) notiert unter der 200-Tage-Linie (-6,9 %).",
    "wichtig": false
   },
   {
-   "text": "ASML HOLDING EO -,09 (ASML.AS) notiert unter der 90-Tage-Linie (-6,6 %).",
+   "text": "ASML HOLDING EO -,09 (ASML.AS) notiert unter der 90-Tage-Linie (-6,1 %).",
    "wichtig": false
   },
   {
@@ -520,11 +520,11 @@
    "wichtig": false
   },
   {
-   "text": "BASF SE NA O.N. (BAS.DE) notiert unter der 200-Tage-Linie (-0,3 %).",
+   "text": "BASF SE NA O.N. (BAS.DE) nähert sich der 200-Tage-Linie: 0,1 % darüber.",
    "wichtig": false
   },
   {
-   "text": "BASF SE NA O.N. (BAS.DE) notiert unter der 90-Tage-Linie (-2,1 %).",
+   "text": "BASF SE NA O.N. (BAS.DE) notiert unter der 90-Tage-Linie (-1,7 %).",
    "wichtig": false
   },
   {
@@ -580,11 +580,7 @@
    "wichtig": false
   },
   {
-   "text": "BRIT.AMER.TOBACCO ADR/ (BTI) nähert sich der 200-Tage-Linie: 0,2 % darüber.",
-   "wichtig": false
-  },
-  {
-   "text": "BRIT.AMER.TOBACCO ADR/ (BTI) nähert sich der 90-Tage-Linie: 1,0 % darüber.",
+   "text": "BRIT.AMER.TOBACCO ADR/ (BTI) nähert sich der 200-Tage-Linie: 1,6 % darüber.",
    "wichtig": false
   },
   {
@@ -624,7 +620,7 @@
    "wichtig": false
   },
   {
-   "text": "DNB BANK ASA NK 100 (DNB.OL) nähert sich der 90-Tage-Linie: 0,9 % darüber.",
+   "text": "DNB BANK ASA NK 100 (DNB.OL) nähert sich der 90-Tage-Linie: 1,3 % darüber.",
    "wichtig": false
   },
   {
@@ -632,15 +628,15 @@
    "wichtig": false
   },
   {
-   "text": "ESSILORLUXO. INH. EO -,18 (EL.PA) liegt 43,1 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
+   "text": "ESSILORLUXO. INH. EO -,18 (EL.PA) liegt 42,9 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
    "wichtig": false
   },
   {
-   "text": "ESSILORLUXO. INH. EO -,18 (EL.PA) notiert unter der 200-Tage-Linie (-7,7 %).",
+   "text": "ESSILORLUXO. INH. EO -,18 (EL.PA) notiert unter der 200-Tage-Linie (-7,3 %).",
    "wichtig": false
   },
   {
-   "text": "ESSILORLUXO. INH. EO -,18 (EL.PA) notiert unter der 90-Tage-Linie (-3,5 %).",
+   "text": "ESSILORLUXO. INH. EO -,18 (EL.PA) notiert unter der 90-Tage-Linie (-3,2 %).",
    "wichtig": false
   },
   {
@@ -664,15 +660,11 @@
    "wichtig": false
   },
   {
-   "text": "Generate Biomedicines Inc. (GENB) notiert unter der 90-Tage-Linie (-10,8 %).",
+   "text": "Generate Biomedicines Inc. (GENB) notiert unter der 90-Tage-Linie (-10,7 %).",
    "wichtig": false
   },
   {
-   "text": "GSK PLC LS-,3125 (GSK.L) liegt 15,0 % unter dem 52-Wochen-Hoch (Stufe 15 %).",
-   "wichtig": false
-  },
-  {
-   "text": "GSK PLC LS-,3125 (GSK.L) nähert sich der 200-Tage-Linie: 0,2 % darüber.",
+   "text": "GSK PLC LS-,3125 (GSK.L) nähert sich der 200-Tage-Linie: 0,5 % darüber.",
    "wichtig": false
   },
   {
@@ -716,7 +708,7 @@
    "wichtig": false
   },
   {
-   "text": "ING GROEP NV EO -,01 (INGA.AS) notiert unter der 90-Tage-Linie (-5,8 %).",
+   "text": "ING GROEP NV EO -,01 (INGA.AS) notiert unter der 90-Tage-Linie (-5,5 %).",
    "wichtig": false
   },
   {
@@ -736,15 +728,15 @@
    "wichtig": false
   },
   {
-   "text": "JD.com Inc. (9618.HK) liegt 19,2 % unter dem 52-Wochen-Hoch (Stufe 15 %).",
+   "text": "JD.com Inc. (9618.HK) liegt 18,6 % unter dem 52-Wochen-Hoch (Stufe 15 %).",
    "wichtig": false
   },
   {
-   "text": "JD.com Inc. (9618.HK) notiert unter der 200-Tage-Linie (-5,0 %).",
+   "text": "JD.com Inc. (9618.HK) notiert unter der 200-Tage-Linie (-4,4 %).",
    "wichtig": false
   },
   {
-   "text": "JD.com Inc. (9618.HK) nähert sich der 90-Tage-Linie: 0,2 % darüber.",
+   "text": "JD.com Inc. (9618.HK) nähert sich der 90-Tage-Linie: 0,9 % darüber.",
    "wichtig": false
   },
   {
@@ -760,15 +752,15 @@
    "wichtig": false
   },
   {
-   "text": "Kingsoft Cloud Holdings Ltd. (3896.HK) liegt 64,4 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
+   "text": "Kingsoft Cloud Holdings Ltd. (3896.HK) liegt 64,0 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
    "wichtig": false
   },
   {
-   "text": "Kingsoft Cloud Holdings Ltd. (3896.HK) notiert unter der 200-Tage-Linie (-40,6 %).",
+   "text": "Kingsoft Cloud Holdings Ltd. (3896.HK) notiert unter der 200-Tage-Linie (-39,8 %).",
    "wichtig": false
   },
   {
-   "text": "Kingsoft Cloud Holdings Ltd. (3896.HK) notiert unter der 90-Tage-Linie (-23,8 %).",
+   "text": "Kingsoft Cloud Holdings Ltd. (3896.HK) notiert unter der 90-Tage-Linie (-22,8 %).",
    "wichtig": false
   },
   {
@@ -800,15 +792,15 @@
    "wichtig": false
   },
   {
-   "text": "LVMH EO 0,3 (MC.PA) liegt 41,0 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
+   "text": "LVMH EO 0,3 (MC.PA) liegt 41,2 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
    "wichtig": false
   },
   {
-   "text": "LVMH EO 0,3 (MC.PA) notiert unter der 200-Tage-Linie (-14,1 %).",
+   "text": "LVMH EO 0,3 (MC.PA) notiert unter der 200-Tage-Linie (-14,3 %).",
    "wichtig": false
   },
   {
-   "text": "LVMH EO 0,3 (MC.PA) notiert unter der 90-Tage-Linie (-5,3 %).",
+   "text": "LVMH EO 0,3 (MC.PA) notiert unter der 90-Tage-Linie (-5,4 %).",
    "wichtig": false
   },
   {
@@ -828,15 +820,15 @@
    "wichtig": false
   },
   {
-   "text": "Nemetschek SE (NEM.DE) liegt 40,4 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
+   "text": "Nemetschek SE (NEM.DE) liegt 39,3 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
    "wichtig": false
   },
   {
-   "text": "Nemetschek SE (NEM.DE) notiert unter der 200-Tage-Linie (-11,0 %).",
+   "text": "Nemetschek SE (NEM.DE) notiert unter der 200-Tage-Linie (-9,4 %).",
    "wichtig": false
   },
   {
-   "text": "Nemetschek SE (NEM.DE) notiert unter der 90-Tage-Linie (-12,7 %).",
+   "text": "Nemetschek SE (NEM.DE) notiert unter der 90-Tage-Linie (-11,1 %).",
    "wichtig": false
   },
   {
@@ -864,11 +856,11 @@
    "wichtig": false
   },
   {
-   "text": "Novo-Nordisk AS (NOVO-B.CO) liegt 26,4 % unter dem 52-Wochen-Hoch (Stufe 25 %).",
+   "text": "Novo-Nordisk AS (NOVO-B.CO) liegt 25,8 % unter dem 52-Wochen-Hoch (Stufe 25 %).",
    "wichtig": false
   },
   {
-   "text": "Novo-Nordisk AS (NOVO-B.CO) nähert sich der 200-Tage-Linie: 1,5 % darüber.",
+   "text": "Novo-Nordisk AS (NOVO-B.CO) nähert sich der 200-Tage-Linie: 2,2 % darüber.",
    "wichtig": false
   },
   {
@@ -932,15 +924,15 @@
    "wichtig": false
   },
   {
-   "text": "Prysmian S.p.A. (PRY.MI) liegt 32,3 % unter dem 52-Wochen-Hoch (Stufe 25 %).",
+   "text": "Prysmian S.p.A. (PRY.MI) liegt 32,5 % unter dem 52-Wochen-Hoch (Stufe 25 %).",
    "wichtig": false
   },
   {
-   "text": "Prysmian S.p.A. (PRY.MI) notiert unter der 200-Tage-Linie (-13,5 %).",
+   "text": "Prysmian S.p.A. (PRY.MI) notiert unter der 200-Tage-Linie (-13,8 %).",
    "wichtig": false
   },
   {
-   "text": "Prysmian S.p.A. (PRY.MI) notiert unter der 90-Tage-Linie (-5,8 %).",
+   "text": "Prysmian S.p.A. (PRY.MI) notiert unter der 90-Tage-Linie (-6,0 %).",
    "wichtig": false
   },
   {
@@ -968,7 +960,7 @@
    "wichtig": false
   },
   {
-   "text": "SAP SE (SAP.DE) nähert sich der 90-Tage-Linie: 0,0 % darüber.",
+   "text": "SAP SE (SAP.DE) nähert sich der 90-Tage-Linie: 1,1 % darüber.",
    "wichtig": false
   },
   {
@@ -980,11 +972,11 @@
    "wichtig": false
   },
   {
-   "text": "Tomra Systems ASA (TOM.OL) liegt 36,2 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
+   "text": "Tomra Systems ASA (TOM.OL) liegt 36,4 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
    "wichtig": false
   },
   {
-   "text": "Tomra Systems ASA (TOM.OL) notiert unter der 200-Tage-Linie (-11,7 %).",
+   "text": "Tomra Systems ASA (TOM.OL) notiert unter der 200-Tage-Linie (-11,9 %).",
    "wichtig": false
   },
   {
@@ -1032,15 +1024,15 @@
    "wichtig": false
   },
   {
-   "text": "VAR ENERGI ASA (VAR.OL) liegt 20,2 % unter dem 52-Wochen-Hoch (Stufe 15 %).",
+   "text": "VAR ENERGI ASA (VAR.OL) liegt 20,4 % unter dem 52-Wochen-Hoch (Stufe 15 %).",
    "wichtig": false
   },
   {
-   "text": "VAR ENERGI ASA (VAR.OL) nähert sich der 200-Tage-Linie: 0,4 % darüber.",
+   "text": "VAR ENERGI ASA (VAR.OL) nähert sich der 200-Tage-Linie: 0,0 % darüber.",
    "wichtig": false
   },
   {
-   "text": "VAR ENERGI ASA (VAR.OL) notiert unter der 90-Tage-Linie (-6,6 %).",
+   "text": "VAR ENERGI ASA (VAR.OL) notiert unter der 90-Tage-Linie (-6,8 %).",
    "wichtig": false
   },
   {
@@ -1048,11 +1040,11 @@
    "wichtig": false
   },
   {
-   "text": "Aurubis (NDA.DE) liegt 45,1 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
+   "text": "Aurubis (NDA.DE) liegt 44,7 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
    "wichtig": false
   },
   {
-   "text": "BMW (BMW.DE) liegt 29,5 % unter dem 52-Wochen-Hoch (Stufe 25 %).",
+   "text": "BMW (BMW.DE) liegt 28,4 % unter dem 52-Wochen-Hoch (Stufe 25 %).",
    "wichtig": false
   },
   {
@@ -1060,51 +1052,51 @@
    "wichtig": false
   },
   {
-   "text": "Hochtief (HOT.DE) liegt 34,8 % unter dem 52-Wochen-Hoch (Stufe 25 %).",
+   "text": "Hochtief (HOT.DE) liegt 35,1 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
    "wichtig": false
   },
   {
-   "text": "Infineon (IFX.DE) liegt 44,0 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
+   "text": "Infineon (IFX.DE) liegt 44,3 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
    "wichtig": false
   },
   {
-   "text": "Jungheinrich Vz. (JUN3.DE) liegt 44,7 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
+   "text": "Jungheinrich Vz. (JUN3.DE) liegt 44,6 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
    "wichtig": false
   },
   {
-   "text": "Kering (KER.PA) liegt 52,0 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
+   "text": "Kering (KER.PA) liegt 53,2 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
    "wichtig": false
   },
   {
-   "text": "K+S (SDF.DE) liegt 29,0 % unter dem 52-Wochen-Hoch (Stufe 25 %).",
+   "text": "K+S (SDF.DE) liegt 28,3 % unter dem 52-Wochen-Hoch (Stufe 25 %).",
    "wichtig": false
   },
   {
-   "text": "Lanxess (LXS.DE) liegt 47,8 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
+   "text": "Lanxess (LXS.DE) liegt 47,5 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
    "wichtig": false
   },
   {
-   "text": "Mercedes (MBG.DE) liegt 30,8 % unter dem 52-Wochen-Hoch (Stufe 25 %).",
+   "text": "Mercedes (MBG.DE) liegt 30,3 % unter dem 52-Wochen-Hoch (Stufe 25 %).",
    "wichtig": false
   },
   {
-   "text": "Puma (PUM.DE) liegt 37,5 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
+   "text": "Puma (PUM.DE) liegt 37,6 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
    "wichtig": false
   },
   {
-   "text": "Siemens Energy (ENR.DE) liegt 25,0 % unter dem 52-Wochen-Hoch (Stufe 25 %).",
+   "text": "Siemens Energy (ENR.DE) liegt 25,5 % unter dem 52-Wochen-Hoch (Stufe 25 %).",
    "wichtig": false
   },
   {
-   "text": "Teamviewer (TMV.DE) liegt 43,7 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
+   "text": "Teamviewer (TMV.DE) liegt 42,5 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
    "wichtig": false
   },
   {
-   "text": "Vonovia (VNA.DE) liegt 33,5 % unter dem 52-Wochen-Hoch (Stufe 25 %).",
+   "text": "Vonovia (VNA.DE) liegt 33,7 % unter dem 52-Wochen-Hoch (Stufe 25 %).",
    "wichtig": false
   },
   {
-   "text": "Wacker Chemie (WCH.DE) liegt 27,6 % unter dem 52-Wochen-Hoch (Stufe 25 %).",
+   "text": "Wacker Chemie (WCH.DE) liegt 27,1 % unter dem 52-Wochen-Hoch (Stufe 25 %).",
    "wichtig": false
   },
   {
@@ -1164,7 +1156,7 @@
    "wichtig": false
   },
   {
-   "text": "Baidu (9888.HK) liegt 63,8 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
+   "text": "Baidu (9888.HK) liegt 63,7 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
    "wichtig": false
   },
   {
@@ -1188,11 +1180,11 @@
    "wichtig": false
   },
   {
-   "text": "Tencent (0700.HK) liegt 44,0 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
+   "text": "Tencent (0700.HK) liegt 43,6 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
    "wichtig": false
   },
   {
-   "text": "Xiaomi (1810.HK) liegt 40,7 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
+   "text": "Xiaomi (1810.HK) liegt 40,1 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
    "wichtig": false
   },
   {
@@ -1212,7 +1204,7 @@
    "wichtig": false
   },
   {
-   "text": "Pareto Bank ASA (PARB.OL) liegt 39,2 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
+   "text": "Pareto Bank ASA (PARB.OL) liegt 39,0 % unter dem 52-Wochen-Hoch (Stufe 35 %).",
    "wichtig": false
   },
   {
@@ -1328,7 +1320,7 @@
    "wichtig": false
   },
   {
-   "text": "VAT Group (VACN.SW) liegt 32,9 % unter dem 52-Wochen-Hoch (Stufe 25 %).",
+   "text": "VAT Group (VACN.SW) liegt 33,4 % unter dem 52-Wochen-Hoch (Stufe 25 %).",
    "wichtig": false
   },
   {
@@ -1348,31 +1340,27 @@
    "wichtig": false
   },
   {
-   "text": "Mercedes (MBG.DE) nähert sich Abstauber-Kauflimit (Schnäppchenliste 11/2026): 39,71 €, Limit 38,00 € (+4,5 %).",
+   "text": "Siemens Healthineers (SHL.DE) nähert sich Abstauber-Kauflimit 1 (Liste Stand 2025): 46,35 €, Limit 45,00 € (+3,0 %).",
    "wichtig": false
   },
   {
-   "text": "Siemens Healthineers (SHL.DE) nähert sich Abstauber-Kauflimit 1 (Liste Stand 2025): 46,15 €, Limit 45,00 € (+2,6 %).",
+   "text": "Booking Holdings (BKNG) nähert sich Abstauber-Kauflimit (Schnäppchenliste 11/2026): 140,60 €, Limit 134,00 € (+4,9 %).",
    "wichtig": false
   },
   {
-   "text": "Booking Holdings (BKNG) nähert sich Abstauber-Kauflimit (Schnäppchenliste 11/2026): 140,34 €, Limit 134,00 € (+4,7 %).",
+   "text": "Home Depot (HD) nähert sich Abstauber-Kauflimit 1 (Liste Stand 2025): 311,33 €, Limit 300,00 € (+3,8 %).",
    "wichtig": false
   },
   {
-   "text": "Home Depot (HD) nähert sich Abstauber-Kauflimit 1 (Liste Stand 2025): 310,77 €, Limit 300,00 € (+3,6 %).",
+   "text": "McDonald´s (MCD) nähert sich Abstauber-Kauflimit 1 (Liste Stand 2025): 273,43 €, Limit 261,00 € (+4,8 %).",
    "wichtig": false
   },
   {
-   "text": "McDonald´s (MCD) nähert sich Abstauber-Kauflimit 1 (Liste Stand 2025): 272,93 €, Limit 261,00 € (+4,6 %).",
+   "text": "Nike (NKE) nähert sich Abstauber-Kauflimit (Schnäppchenliste 11/2026): 31,50 €, Limit 31,00 € (+1,6 %).",
    "wichtig": false
   },
   {
-   "text": "Nike (NKE) nähert sich Abstauber-Kauflimit (Schnäppchenliste 11/2026): 31,44 €, Limit 31,00 € (+1,4 %).",
-   "wichtig": false
-  },
-  {
-   "text": "PepsiCo (PEP) nähert sich Abstauber-Kauflimit 1 (Liste Stand 2025): 133,44 €, Limit 131,00 € (+1,9 %).",
+   "text": "PepsiCo (PEP) nähert sich Abstauber-Kauflimit 1 (Liste Stand 2025): 133,68 €, Limit 131,00 € (+2,0 %).",
    "wichtig": false
   }
  ],
@@ -1396,8 +1384,8 @@
    ],
    "gruppe": "big_player",
    "aus": false,
-   "keur": 257.74,
-   "fx": 0.9407,
+   "keur": 258.21,
+   "fx": 0.9424,
    "hoch52": 284.02,
    "tief52": 198.79,
    "ma200": 251.54,
@@ -1410,14 +1398,14 @@
     "branche": "Internet Retail",
     "land": "United States",
     "div": 0.0,
-    "kgv": 22.15,
+    "kgv": 22.13,
     "kgv_fwd": 25.06,
     "zahlen": "2027-02-04"
    },
    "depot": {
-    "wert": 10051.95,
+    "wert": 10070.12,
     "gew": 2.87,
-    "erg": 61.37,
+    "erg": 61.67,
     "stueck": 39.0,
     "einstand": 6228.98
    },
@@ -1427,8 +1415,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 400.0,
-    "keur": 257.74,
-    "abst": 21.6,
+    "keur": 258.21,
+    "abst": 21.8,
     "split": false
    }
   },
@@ -1450,8 +1438,8 @@
    ],
    "gruppe": "big_player",
    "aus": false,
-   "keur": 323.04,
-   "fx": 0.9407,
+   "keur": 323.62,
+   "fx": 0.9424,
    "hoch52": 358.54,
    "tief52": 245.84,
    "ma200": 312.85,
@@ -1471,12 +1459,12 @@
     "exdiv": "2026-11-12"
    },
    "depot": {
-    "wert": 1292.146,
+    "wert": 1294.481,
     "gew": 0.369,
-    "erg": 65.81,
+    "erg": 66.11,
     "stueck": 4.0,
     "einstand": 779.3,
-    "div_eur": 4.0057
+    "div_eur": 4.0129
    },
    "p1w": 0.406,
    "ab": {
@@ -1484,8 +1472,8 @@
     "l2": 176.0,
     "liste": "2025",
     "ziel": 260.0,
-    "keur": 323.04,
-    "abst": 63.1,
+    "keur": 323.62,
+    "abst": 63.4,
     "split": false
    }
   },
@@ -1507,8 +1495,8 @@
    ],
    "gruppe": "big_player",
    "aus": false,
-   "keur": 679.25,
-   "fx": 0.9407,
+   "keur": 680.48,
+   "fx": 0.9424,
    "hoch52": 777.0,
    "tief52": 524.42,
    "ma200": 629.72,
@@ -1527,12 +1515,12 @@
     "exdiv": "2026-12-14"
    },
    "depot": {
-    "wert": 7588.595,
+    "wert": 7602.309,
     "gew": 2.17,
-    "erg": 38.18,
+    "erg": 38.43,
     "stueck": 11.172,
     "einstand": 5491.86,
-    "div_eur": 22.007
+    "div_eur": 22.047
    },
    "p1w": -0.0581,
    "ab": {
@@ -1540,8 +1528,8 @@
     "l2": 461.0,
     "liste": "2025",
     "ziel": 800.0,
-    "keur": 679.25,
-    "abst": 29.4,
+    "keur": 680.48,
+    "abst": 29.6,
     "split": false
    }
   },
@@ -1563,8 +1551,8 @@
    ],
    "gruppe": "big_player",
    "aus": false,
-   "keur": 434.45,
-   "fx": 0.9407,
+   "keur": 435.24,
+   "fx": 0.9424,
    "hoch52": 554.73,
    "tief52": 351.49,
    "ma200": 449.74,
@@ -1579,17 +1567,17 @@
     "div": 0.85,
     "div5j": 0.78,
     "kgv": 24.1,
-    "kgv_fwd": 19.06,
+    "kgv_fwd": 19.02,
     "zahlen": "2027-01-27",
     "exdiv": "2027-02-18"
    },
    "depot": {
-    "wert": 4999.684,
+    "wert": 5008.719,
     "gew": 1.43,
-    "erg": 24.52,
+    "erg": 24.74,
     "stueck": 11.508,
     "einstand": 4015.28,
-    "div_eur": 42.497
+    "div_eur": 42.574
    },
    "p1w": 0.671,
    "ab": {
@@ -1597,8 +1585,8 @@
     "l2": 292.0,
     "liste": "2025",
     "ziel": 450.0,
-    "keur": 434.45,
-    "abst": 35.8,
+    "keur": 435.24,
+    "abst": 36.0,
     "split": false
    }
   },
@@ -1621,8 +1609,8 @@
    ],
    "gruppe": "big_player",
    "aus": false,
-   "keur": 108.43,
-   "fx": 0.9407,
+   "keur": 108.62,
+   "fx": 0.9424,
    "hoch52": 246.38,
    "tief52": 94.8,
    "ma200": 146.92,
@@ -1630,7 +1618,7 @@
     "sektor": "Technologie",
     "branche": "Software - Infrastructure",
     "land": "United States",
-    "div": 1.7,
+    "div": 1.74,
     "div5j": 1.21,
     "kgv": 19.67,
     "kgv_fwd": 10.61,
@@ -1638,12 +1626,12 @@
     "exdiv": "2027-01-08"
    },
    "depot": {
-    "wert": 2710.627,
+    "wert": 2715.526,
     "gew": 0.774,
-    "erg": -23.31,
+    "erg": -23.17,
     "stueck": 25.0,
     "einstand": 3534.34,
-    "div_eur": 46.081
+    "div_eur": 47.25
    },
    "p1w": -4.73,
    "ab": {
@@ -1651,8 +1639,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 200.0,
-    "keur": 108.43,
-    "abst": 17.9,
+    "keur": 108.62,
+    "abst": 18.1,
     "split": false
    }
   },
@@ -1675,8 +1663,8 @@
    ],
    "gruppe": "big_player",
    "aus": false,
-   "keur": 268.62,
-   "fx": 0.9407,
+   "keur": 269.1,
+   "fx": 0.9424,
    "hoch52": 401.81,
    "tief52": 262.57,
    "ma200": 333.31,
@@ -1688,19 +1676,19 @@
     "sektor": "Kommunikation",
     "branche": "Internet Content & Information",
     "land": "United States",
-    "div": 0.3,
-    "kgv": 14.91,
+    "div": 0.31,
+    "kgv": 14.93,
     "kgv_fwd": 18.46,
     "zahlen": "2027-02-03",
     "exdiv": "2026-12-07"
    },
    "depot": {
-    "wert": 13699.46,
+    "wert": 13724.22,
     "gew": 3.91,
-    "erg": 77.01,
+    "erg": 77.33,
     "stueck": 51.0,
     "einstand": 7739.29,
-    "div_eur": 41.098
+    "div_eur": 42.545
    },
    "p1w": -1.59,
    "ab": {
@@ -1708,8 +1696,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 450.0,
-    "keur": 268.62,
-    "abst": 11.0,
+    "keur": 269.1,
+    "abst": 11.2,
     "split": false
    }
   },
@@ -1731,8 +1719,8 @@
    ],
    "gruppe": "wachstum",
    "aus": false,
-   "keur": 196.16,
-   "fx": 0.9407,
+   "keur": 196.52,
+   "fx": 0.9424,
    "hoch52": 209.05,
    "tief52": 107.27,
    "ma200": 159.47,
@@ -1745,14 +1733,14 @@
     "branche": "Software - Infrastructure",
     "land": "United States",
     "div": 0.0,
-    "kgv": 146.9,
-    "kgv_fwd": 81.22,
+    "kgv": 137.2,
+    "kgv_fwd": 81.26,
     "zahlen": "2027-02-01"
    },
    "depot": {
-    "wert": 9808.209,
+    "wert": 9825.934,
     "gew": 2.8,
-    "erg": 541.7,
+    "erg": 542.9,
     "stueck": 50.0,
     "einstand": 1528.42
    },
@@ -1762,7 +1750,7 @@
     "l2": 51.0,
     "liste": "2025",
     "ziel": 120.0,
-    "keur": 196.16,
+    "keur": 196.52,
     "abst": 222.0,
     "split": false
    }
@@ -1785,8 +1773,8 @@
    ],
    "gruppe": "wachstum",
    "aus": false,
-   "keur": 247.53,
-   "fx": 0.9407,
+   "keur": 247.97,
+   "fx": 0.9424,
    "hoch52": 278.86,
    "tief52": 87.562,
    "ma200": 193.72,
@@ -1804,9 +1792,9 @@
     "zahlen": "2027-03-02"
    },
    "depot": {
-    "wert": 6216.873,
-    "gew": 1.78,
-    "erg": 207.7,
+    "wert": 6228.108,
+    "gew": 1.77,
+    "erg": 208.2,
     "stueck": 25.116,
     "einstand": 2020.51
    },
@@ -1816,7 +1804,7 @@
     "l2": 53.75,
     "liste": "2025",
     "ziel": 100.0,
-    "keur": 247.53,
+    "keur": 247.97,
     "abst": 274.0,
     "split": true
    }
@@ -1838,8 +1826,8 @@
    ],
    "gruppe": "wachstum",
    "aus": false,
-   "keur": 373.97,
-   "fx": 0.9407,
+   "keur": 374.64,
+   "fx": 0.9424,
    "hoch52": 398.0,
    "tief52": 160.19,
    "ma200": 276.65,
@@ -1852,13 +1840,13 @@
     "branche": "Software - Infrastructure",
     "land": "United States",
     "div": 0.0,
-    "kgv_fwd": 212.7,
+    "kgv_fwd": 204.8,
     "zahlen": "2027-02-09"
    },
    "depot": {
-    "wert": 5609.489,
+    "wert": 5619.626,
     "gew": 1.6,
-    "erg": 175.3,
+    "erg": 175.8,
     "stueck": 15.0,
     "einstand": 2037.91
    },
@@ -1881,8 +1869,8 @@
    ],
    "gruppe": "wachstum",
    "aus": false,
-   "keur": 183.47,
-   "fx": 0.9407,
+   "keur": 183.81,
+   "fx": 0.9424,
    "hoch52": 293.26,
    "tief52": 102.61,
    "ma200": 210.62,
@@ -1895,14 +1883,14 @@
     "branche": "Software - Application",
     "land": "United States",
     "div": 0.0,
-    "kgv": 270.9,
+    "kgv": 267.2,
     "kgv_fwd": 60.99,
     "zahlen": "2027-02-11"
    },
    "depot": {
-    "wert": 917.3707,
+    "wert": 919.0285,
     "gew": 0.262,
-    "erg": 82.51,
+    "erg": 82.84,
     "stueck": 5.0,
     "einstand": 502.63
    },
@@ -1927,8 +1915,8 @@
    ],
    "gruppe": "wachstum",
    "aus": false,
-   "keur": 195.68,
-   "fx": 0.9407,
+   "keur": 196.03,
+   "fx": 0.9424,
    "hoch52": 208.01,
    "tief52": 75.23,
    "ma200": 143.01,
@@ -1942,13 +1930,13 @@
     "land": "United States",
     "div": 0.0,
     "kgv": 67.98,
-    "kgv_fwd": 53.32,
+    "kgv_fwd": 53.29,
     "zahlen": "2027-02-04"
    },
    "depot": {
-    "wert": 7435.65,
+    "wert": 7449.088,
     "gew": 2.12,
-    "erg": 141.3,
+    "erg": 141.8,
     "stueck": 38.0,
     "einstand": 3081.27
    },
@@ -1958,7 +1946,7 @@
     "l2": null,
     "liste": "2027",
     "ziel": 160.0,
-    "keur": 195.68,
+    "keur": 196.03,
     "abst": 113.0,
     "split": false
    }
@@ -1980,8 +1968,8 @@
    ],
    "gruppe": "wachstum",
    "aus": false,
-   "keur": 165.06,
-   "fx": 0.9407,
+   "keur": 165.36,
+   "fx": 0.9424,
    "hoch52": 301.27,
    "tief52": 108.49,
    "ma200": 202.47,
@@ -1994,14 +1982,14 @@
     "branche": "Software - Infrastructure",
     "land": "United States",
     "div": 0.0,
-    "kgv": 22.04,
-    "kgv_fwd": 25.55,
+    "kgv": 21.29,
+    "kgv_fwd": 25.61,
     "zahlen": "2027-02-11"
    },
    "depot": {
-    "wert": 1650.646,
-    "gew": 0.472,
-    "erg": 58.34,
+    "wert": 1653.629,
+    "gew": 0.471,
+    "erg": 58.63,
     "stueck": 10.0,
     "einstand": 1042.46
    },
@@ -2026,8 +2014,8 @@
    ],
    "gruppe": "wachstum",
    "aus": false,
-   "keur": 75.491,
-   "fx": 0.9407,
+   "keur": 75.628,
+   "fx": 0.9424,
    "hoch52": 158.96,
    "tief52": 75.55,
    "ma200": 110.01,
@@ -2045,9 +2033,9 @@
     "zahlen": "2027-01-27"
    },
    "depot": {
-    "wert": 1736.297,
-    "gew": 0.496,
-    "erg": -19.11,
+    "wert": 1739.435,
+    "gew": 0.495,
+    "erg": -18.96,
     "stueck": 23.0,
     "einstand": 2146.47
    },
@@ -2057,8 +2045,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 160.0,
-    "keur": 75.491,
-    "abst": -7.94,
+    "keur": 75.628,
+    "abst": -7.77,
     "split": false
    }
   },
@@ -2082,8 +2070,8 @@
    ],
    "gruppe": "wachstum",
    "aus": false,
-   "keur": 147.02,
-   "fx": 0.9407,
+   "keur": 147.29,
+   "fx": 0.9424,
    "hoch52": 263.67,
    "tief52": 149.44,
    "ma200": 194.46,
@@ -2102,12 +2090,12 @@
     "exdiv": "2026-12-17"
    },
    "depot": {
-    "wert": 1911.286,
-    "gew": 0.546,
-    "erg": -16.48,
+    "wert": 1914.74,
+    "gew": 0.545,
+    "erg": -16.33,
     "stueck": 13.0,
     "einstand": 2288.38,
-    "div_eur": 21.598
+    "div_eur": 21.637
    },
    "p1w": 0.605,
    "ab": {
@@ -2115,8 +2103,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 300.0,
-    "keur": 147.02,
-    "abst": -16.5,
+    "keur": 147.29,
+    "abst": -16.3,
     "split": false
    }
   },
@@ -2137,8 +2125,8 @@
    ],
    "gruppe": "wachstum",
    "aus": false,
-   "keur": 172.57,
-   "fx": 0.9407,
+   "keur": 172.88,
+   "fx": 0.9424,
    "hoch52": 375.86,
    "tief52": 160.58,
    "ma200": 263.72,
@@ -2150,20 +2138,20 @@
     "sektor": "Industrie",
     "branche": "Electrical Equipment & Parts",
     "land": "United States",
-    "div": 0.15,
+    "div": 0.16,
     "div5j": 0.07,
-    "kgv": 34.29,
-    "kgv_fwd": 18.58,
+    "kgv": 36.84,
+    "kgv_fwd": 18.48,
     "zahlen": "2027-02-10",
     "exdiv": "2026-11-24"
    },
    "depot": {
-    "wert": 7075.428,
+    "wert": 7088.215,
     "gew": 2.02,
-    "erg": 58.05,
+    "erg": 58.33,
     "stueck": 41.0,
     "einstand": 4476.84,
-    "div_eur": 10.613
+    "div_eur": 11.341
    },
    "p1w": -5.96
   },
@@ -2186,8 +2174,8 @@
    ],
    "gruppe": "wartebank",
    "aus": false,
-   "keur": 131.16,
-   "fx": 0.9407,
+   "keur": 131.4,
+   "fx": 0.9424,
    "hoch52": 300.91,
    "tief52": 120.88,
    "ma200": 180.95,
@@ -2201,10 +2189,10 @@
     "sektor": "Technologie",
     "branche": "Semiconductor Equipment & Materials",
     "land": "United States",
-    "div": 0.65,
+    "div": 0.66,
     "div5j": 0.77,
-    "kgv": 35.03,
-    "kgv_fwd": 19.61,
+    "kgv": 34.6,
+    "kgv_fwd": 19.78,
     "zahlen": "2027-01-28",
     "exdiv": "2026-11-16"
    },
@@ -2214,8 +2202,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 250.0,
-    "keur": 131.16,
-    "abst": 19.2,
+    "keur": 131.4,
+    "abst": 19.5,
     "split": false
    }
   },
@@ -2238,8 +2226,8 @@
    ],
    "gruppe": "wartebank",
    "aus": false,
-   "keur": 157.28,
-   "fx": 0.9407,
+   "keur": 157.56,
+   "fx": 0.9424,
    "hoch52": 378.45,
    "tief52": 155.99,
    "ma200": 256.18,
@@ -2255,13 +2243,13 @@
     "land": "United States",
     "div": 0.0,
     "kgv": 55.0,
-    "kgv_fwd": 12.96,
+    "kgv_fwd": 13.0,
     "zahlen": "2027-02-18"
    },
    "depot": {
-    "wert": 157.2756,
+    "wert": 157.5599,
     "gew": 0.0449,
-    "erg": -20.97,
+    "erg": -20.82,
     "stueck": 1.0,
     "einstand": 199.0
    },
@@ -2285,8 +2273,8 @@
    ],
    "gruppe": "wartebank",
    "aus": false,
-   "keur": 102.09,
-   "fx": 0.9407,
+   "keur": 102.28,
+   "fx": 0.9424,
    "hoch52": 175.4,
    "tief52": 81.444,
    "ma200": 130.29,
@@ -2300,17 +2288,17 @@
     "land": "United States",
     "div": 0.29,
     "kgv": 40.8,
-    "kgv_fwd": 17.91,
+    "kgv_fwd": 17.95,
     "zahlen": "2027-02-25",
     "exdiv": "2027-02-26"
    },
    "depot": {
-    "wert": 733.3425,
+    "wert": 734.6677,
     "gew": 0.209,
-    "erg": -15.98,
+    "erg": -15.83,
     "stueck": 7.183,
     "einstand": 872.84,
-    "div_eur": 2.1267
+    "div_eur": 2.1305
    },
    "p1w": -5.21
   },
@@ -2329,8 +2317,8 @@
    "listen": [],
    "gruppe": "wartebank",
    "aus": false,
-   "keur": 207.25,
-   "fx": 0.9407,
+   "keur": 207.62,
+   "fx": 0.9424,
    "hoch52": 483.35,
    "tief52": 193.21,
    "ma200": 338.98,
@@ -2342,7 +2330,7 @@
     "sektor": "Technologie",
     "branche": "Semiconductor Equipment & Materials",
     "land": "United States",
-    "div": 0.23,
+    "div": 0.24,
     "div5j": 0.31,
     "kgv": 25.32,
     "kgv_fwd": 18.12,
@@ -2370,8 +2358,8 @@
    ],
    "gruppe": "wartebank",
    "aus": false,
-   "keur": 186.02,
-   "fx": 0.9407,
+   "keur": 186.36,
+   "fx": 0.9424,
    "hoch52": 483.02,
    "tief52": 100.27,
    "ma200": 268.11,
@@ -2386,7 +2374,7 @@
     "land": "United States",
     "div": 0.0,
     "kgv": 78.16,
-    "kgv_fwd": 27.23,
+    "kgv_fwd": 27.34,
     "zahlen": "2027-02-09"
    },
    "p1w": -11.9
@@ -2410,8 +2398,8 @@
    ],
    "gruppe": "wartebank",
    "aus": false,
-   "keur": 150.15,
-   "fx": 0.9407,
+   "keur": 150.43,
+   "fx": 0.9424,
    "hoch52": 316.28,
    "tief52": 73.659,
    "ma200": 197.51,
@@ -2426,17 +2414,17 @@
     "div": 0.15,
     "div5j": 0.28,
     "kgv": 99.76,
-    "kgv_fwd": 18.45,
+    "kgv_fwd": 18.42,
     "zahlen": "2027-03-04",
     "exdiv": "2027-01-08"
    },
    "depot": {
-    "wert": 3153.245,
-    "gew": 0.901,
-    "erg": 138.3,
+    "wert": 3158.944,
+    "gew": 0.9,
+    "erg": 138.7,
     "stueck": 21.0,
     "einstand": 1323.35,
-    "div_eur": 4.7299
+    "div_eur": 4.7384
    },
    "p1w": -8.74,
    "ab": {
@@ -2444,8 +2432,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 250.0,
-    "keur": 150.15,
-    "abst": 29.4,
+    "keur": 150.43,
+    "abst": 29.7,
     "split": false
    }
   },
@@ -2453,25 +2441,25 @@
    "t": "RMS.PA",
    "name": "Hermès",
    "wa": "EUR",
-   "kurs": 1208.0,
-   "tag": -0.0414,
-   "dd": -45.5,
-   "a90": -8.78,
-   "a200": -19.2,
-   "rsi": 42.1,
-   "p3m": -9.61,
-   "ytd": -42.5,
+   "kurs": 1203.5,
+   "tag": -0.373,
+   "dd": -45.7,
+   "a90": -8.85,
+   "a200": -19.4,
+   "rsi": 40.9,
+   "p3m": -7.53,
+   "ytd": -42.7,
    "listen": [
     "abstauber_europa",
     "schnaeppchen_2027"
    ],
    "gruppe": "beobachtung",
    "aus": false,
-   "keur": 1208.0,
+   "keur": 1203.5,
    "fx": 1.0,
    "hoch52": 2217.7,
    "tief52": 1164.0,
-   "ma200": 1494.9,
+   "ma200": 1492.3,
    "zonen": [
     1250
    ],
@@ -2481,27 +2469,27 @@
     "land": "France",
     "div": 1.49,
     "div5j": 0.67,
-    "kgv": 28.02,
-    "kgv_fwd": 25.14,
+    "kgv": 28.24,
+    "kgv_fwd": 25.39,
     "zahlen": "2027-02-12",
     "exdiv": "2026-04-21"
    },
    "depot": {
-    "wert": 699.432,
-    "gew": 0.2,
-    "erg": -27.28,
+    "wert": 696.8265,
+    "gew": 0.198,
+    "erg": -27.55,
     "stueck": 0.579,
     "einstand": 961.83,
-    "div_eur": 10.422
+    "div_eur": 10.383
    },
-   "p1w": 1.9,
+   "p1w": 1.73,
    "ab": {
     "l1": 1210.0,
     "l2": null,
     "liste": "2027",
     "ziel": 2500.0,
-    "keur": 1208.0,
-    "abst": -0.165,
+    "keur": 1203.5,
+    "abst": -0.537,
     "split": false
    }
   },
@@ -2520,8 +2508,8 @@
    "listen": [],
    "gruppe": "beobachtung",
    "aus": false,
-   "keur": 224.68,
-   "fx": 0.9407,
+   "keur": 225.08,
+   "fx": 0.9424,
    "hoch52": 261.62,
    "tief52": 160.25,
    "ma200": 230.22,
@@ -2535,7 +2523,7 @@
     "land": "Ireland",
     "div": 0.0,
     "kgv": 70.66,
-    "kgv_fwd": 8.933,
+    "kgv_fwd": 8.928,
     "zahlen": "2027-02-23"
    },
    "p1w": -0.201
@@ -2555,8 +2543,8 @@
    "listen": [],
    "gruppe": "beobachtung",
    "aus": false,
-   "keur": 8.7579,
-   "fx": 0.9407,
+   "keur": 8.7737,
+   "fx": 0.9424,
    "hoch52": 21.71,
    "tief52": 7.97,
    "ma200": 12.669,
@@ -2565,13 +2553,13 @@
     "branche": "Auto Manufacturers",
     "land": "China",
     "div": 0.0,
-    "kgv_fwd": -47.67,
+    "kgv_fwd": -47.38,
     "zahlen": "2027-03-18"
    },
    "depot": {
-    "wert": 210.19,
+    "wert": 210.5699,
     "gew": 0.06,
-    "erg": -37.77,
+    "erg": -37.66,
     "stueck": 24.0,
     "einstand": 337.75
    },
@@ -2592,8 +2580,8 @@
    "listen": [],
    "gruppe": "beobachtung",
    "aus": false,
-   "keur": 429.87,
-   "fx": 0.9407,
+   "keur": 430.65,
+   "fx": 0.9424,
    "hoch52": 479.83,
    "tief52": 255.26,
    "ma200": 381.17,
@@ -2606,7 +2594,7 @@
     "branche": "Software - Infrastructure",
     "land": "United States",
     "div": 0.0,
-    "kgv": 35.42,
+    "kgv": 35.53,
     "kgv_fwd": 23.65,
     "zahlen": "2027-01-26"
    },
@@ -2627,8 +2615,8 @@
    "listen": [],
    "gruppe": "beobachtung",
    "aus": false,
-   "keur": 133.43,
-   "fx": 0.9407,
+   "keur": 133.67,
+   "fx": 0.9424,
    "hoch52": 164.13,
    "tief52": 113.26,
    "ma200": 143.78,
@@ -2640,9 +2628,9 @@
     "sektor": "Finanzen",
     "branche": "Banks - Diversified",
     "land": "United States",
-    "div": 1.63,
-    "div5j": 2.31,
-    "kgv": 15.71,
+    "div": 1.64,
+    "div5j": 2.3,
+    "kgv": 15.64,
     "kgv_fwd": 13.66,
     "zahlen": "2027-01-15",
     "exdiv": "2026-10-26"
@@ -2664,8 +2652,8 @@
    "listen": [],
    "gruppe": "beobachtung",
    "aus": false,
-   "keur": 40.187,
-   "fx": 0.9407,
+   "keur": 40.259,
+   "fx": 0.9424,
    "hoch52": 48.831,
    "tief52": 35.888,
    "ma200": 41.675,
@@ -2679,8 +2667,8 @@
     "land": "Canada",
     "div": 0.67,
     "div5j": 0.74,
-    "kgv": 42.72,
-    "kgv_fwd": 12.83,
+    "kgv": 42.3,
+    "kgv_fwd": 11.83,
     "zahlen": "2027-02-11",
     "exdiv": "2026-12-16"
    },
@@ -2704,8 +2692,8 @@
    ],
    "gruppe": "beobachtung",
    "aus": false,
-   "keur": 140.73,
-   "fx": 0.9407,
+   "keur": 140.98,
+   "fx": 0.9424,
    "hoch52": 318.25,
    "tief52": 137.59,
    "ma200": 202.92,
@@ -2728,8 +2716,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 280.0,
-    "keur": 140.73,
-    "abst": -7.42,
+    "keur": 140.98,
+    "abst": -7.25,
     "split": false
    }
   },
@@ -2752,8 +2740,8 @@
    ],
    "gruppe": "beobachtung",
    "aus": false,
-   "keur": 20.808,
-   "fx": 0.9407,
+   "keur": 20.846,
+   "fx": 0.9424,
    "hoch52": 72.33,
    "tief52": 19.63,
    "ma200": 36.994,
@@ -2771,9 +2759,9 @@
     "zahlen": "2027-02-02"
    },
    "depot": {
-    "wert": 520.2071,
-    "gew": 0.149,
-    "erg": -33.13,
+    "wert": 521.1472,
+    "gew": 0.148,
+    "erg": -33.0,
     "stueck": 25.0,
     "einstand": 777.88
    },
@@ -2783,8 +2771,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 50.0,
-    "keur": 20.808,
-    "abst": -13.3,
+    "keur": 20.846,
+    "abst": -13.1,
     "split": false
    }
   },
@@ -2803,8 +2791,8 @@
    "listen": [],
    "gruppe": "zurueckgestellt",
    "aus": false,
-   "keur": 278.14,
-   "fx": 0.9407,
+   "keur": 278.64,
+   "fx": 0.9424,
    "hoch52": 384.17,
    "tief52": 268.9,
    "ma200": 311.74,
@@ -2812,10 +2800,10 @@
     "sektor": "Gesundheit",
     "branche": "Medical Devices",
     "land": "United States",
-    "div": 1.23,
+    "div": 1.24,
     "div5j": 1.0,
-    "kgv": 32.31,
-    "kgv_fwd": 18.16,
+    "kgv": 31.49,
+    "kgv_fwd": 18.17,
     "zahlen": "2027-01-28",
     "exdiv": "2026-12-31"
    },
@@ -2840,8 +2828,8 @@
    ],
    "gruppe": "dividendenwachstum",
    "aus": false,
-   "keur": 374.38,
-   "fx": 0.9407,
+   "keur": 375.06,
+   "fx": 0.9424,
    "hoch52": 479.05,
    "tief52": 290.99,
    "ma200": 368.76,
@@ -2853,7 +2841,7 @@
     "sektor": "Technologie",
     "branche": "Semiconductors",
     "land": "United States",
-    "div": 0.71,
+    "div": 0.72,
     "div5j": 1.2,
     "kgv": 42.75,
     "kgv_fwd": 12.92,
@@ -2861,12 +2849,12 @@
     "exdiv": "2026-12-21"
    },
    "depot": {
-    "wert": 374.3798,
+    "wert": 375.0564,
     "gew": 0.107,
-    "erg": 8.249,
+    "erg": 8.445,
     "stueck": 1.0,
     "einstand": 345.85,
-    "div_eur": 2.6581
+    "div_eur": 2.7004
    },
    "p1w": -0.453,
    "ab": {
@@ -2874,8 +2862,8 @@
     "l2": 125.0,
     "liste": "2025",
     "ziel": 225.0,
-    "keur": 374.38,
-    "abst": 146.0,
+    "keur": 375.06,
+    "abst": 147.0,
     "split": false
    }
   },
@@ -2883,22 +2871,22 @@
    "t": "SU.PA",
    "name": "Schneider Electric",
    "wa": "EUR",
-   "kurs": 237.7,
-   "tag": 0.317,
+   "kurs": 237.55,
+   "tag": -0.0631,
    "dd": -23.6,
-   "a90": -6.94,
-   "a200": -9.92,
-   "rsi": 56.8,
-   "p3m": -18.6,
-   "ytd": 2.78,
+   "a90": -6.76,
+   "a200": -9.97,
+   "rsi": 56.6,
+   "p3m": -18.8,
+   "ytd": 2.71,
    "listen": [],
    "gruppe": "dividendenwachstum",
    "aus": false,
-   "keur": 237.7,
+   "keur": 237.55,
    "fx": 1.0,
    "hoch52": 311.0,
    "tief52": 216.65,
-   "ma200": 263.87,
+   "ma200": 263.86,
    "zonen": [
     228,
     210
@@ -2909,20 +2897,20 @@
     "land": "France",
     "div": 1.77,
     "div5j": 1.72,
-    "kgv": 28.67,
-    "kgv_fwd": 18.92,
+    "kgv": 28.72,
+    "kgv_fwd": 18.84,
     "zahlen": "2027-02-18",
     "exdiv": "2026-05-11"
    },
    "depot": {
-    "wert": 475.4,
-    "gew": 0.136,
-    "erg": -8.63,
+    "wert": 475.1,
+    "gew": 0.135,
+    "erg": -8.687,
     "stueck": 2.0,
     "einstand": 520.3,
-    "div_eur": 8.4146
+    "div_eur": 8.4093
    },
-   "p1w": 2.68
+   "p1w": 2.55
   },
   {
    "t": "V",
@@ -2942,8 +2930,8 @@
    ],
    "gruppe": "dividendenwachstum",
    "aus": false,
-   "keur": 420.39,
-   "fx": 0.9407,
+   "keur": 421.15,
+   "fx": 0.9424,
    "hoch52": 447.41,
    "tief52": 293.82,
    "ma200": 362.29,
@@ -2957,18 +2945,18 @@
     "land": "United States",
     "div": 0.7,
     "div5j": 0.71,
-    "kgv": 35.89,
-    "kgv_fwd": 26.06,
+    "kgv": 36.27,
+    "kgv_fwd": 26.08,
     "zahlen": "2027-01-26",
     "exdiv": "2026-11-10"
    },
    "depot": {
-    "wert": 3103.735,
-    "gew": 0.887,
-    "erg": 45.66,
+    "wert": 3109.344,
+    "gew": 0.886,
+    "erg": 45.92,
     "stueck": 7.383,
     "einstand": 2130.84,
-    "div_eur": 21.726
+    "div_eur": 21.765
    },
    "p1w": 3.28,
    "ab": {
@@ -2976,8 +2964,8 @@
     "l2": 251.0,
     "liste": "2025",
     "ziel": 350.0,
-    "keur": 420.39,
-    "abst": 52.9,
+    "keur": 421.15,
+    "abst": 53.1,
     "split": false
    }
   },
@@ -2996,8 +2984,8 @@
    "listen": [],
    "gruppe": "dividendenwachstum",
    "aus": false,
-   "keur": 302.3,
-   "fx": 0.9407,
+   "keur": 302.85,
+   "fx": 0.9424,
    "hoch52": 321.36,
    "tief52": 185.06,
    "ma200": 253.78,
@@ -3009,7 +2997,7 @@
     "sektor": "Technologie",
     "branche": "Software - Application",
     "land": "United States",
-    "div": 2.38,
+    "div": 2.36,
     "div5j": 2.07,
     "kgv": 28.49,
     "kgv_fwd": 23.76,
@@ -3017,12 +3005,12 @@
     "exdiv": "2026-12-11"
    },
    "depot": {
-    "wert": 604.6067,
+    "wert": 605.6993,
     "gew": 0.173,
-    "erg": 33.33,
+    "erg": 33.58,
     "stueck": 2.0,
     "einstand": 453.45,
-    "div_eur": 14.39
+    "div_eur": 14.295
    },
    "p1w": 4.42
   },
@@ -3043,8 +3031,8 @@
    ],
    "gruppe": "dividendenwachstum",
    "aus": false,
-   "keur": 100.64,
-   "fx": 0.9407,
+   "keur": 100.82,
+   "fx": 0.9424,
    "hoch52": 124.68,
    "tief52": 81.474,
    "ma200": 99.788,
@@ -3056,7 +3044,7 @@
     "sektor": "Gesundheit",
     "branche": "Medical Devices",
     "land": "United States",
-    "div": 2.49,
+    "div": 2.51,
     "div5j": 1.89,
     "kgv": 39.92,
     "kgv_fwd": 18.04,
@@ -3064,12 +3052,12 @@
     "exdiv": "2027-01-15"
    },
    "depot": {
-    "wert": 402.5444,
+    "wert": 403.2718,
     "gew": 0.115,
-    "erg": 32.61,
+    "erg": 32.85,
     "stueck": 4.0,
     "einstand": 303.56,
-    "div_eur": 10.023
+    "div_eur": 10.122
    },
    "p1w": 1.35
   },
@@ -3088,14 +3076,15 @@
    "listen": [],
    "gruppe": "anleihen",
    "aus": false,
-   "keur": 76.3,
-   "fx": 0.9407,
+   "keur": 76.438,
+   "fx": 0.9424,
    "hoch52": 81.234,
    "tief52": 79.765,
    "ma200": 80.49,
    "sd": {
     "sektor": "ETF / Fonds",
-    "div": 3.6
+    "div": 3.6,
+    "kgv": 3687.0
    },
    "p1w": 0.074
   },
@@ -3114,8 +3103,8 @@
    "listen": [],
    "gruppe": "anleihen",
    "aus": false,
-   "keur": 85.143,
-   "fx": 0.9407,
+   "keur": 85.297,
+   "fx": 0.9424,
    "hoch52": 94.428,
    "tief52": 87.999,
    "ma200": 91.114,
@@ -3140,8 +3129,8 @@
    "listen": [],
    "gruppe": "anleihen",
    "aus": false,
-   "keur": 74.739,
-   "fx": 0.9407,
+   "keur": 74.874,
+   "fx": 0.9424,
    "hoch52": 87.022,
    "tief52": 76.171,
    "ma200": 81.354,
@@ -3156,24 +3145,24 @@
    "t": "HSBA.L",
    "name": "HSBC",
    "wa": "GBp",
-   "kurs": 1215.4,
-   "tag": null,
-   "dd": -23.9,
-   "a90": -11.7,
-   "a200": -12.2,
-   "rsi": 44.1,
-   "p3m": -19.5,
-   "ytd": 3.59,
+   "kurs": 1227.8,
+   "tag": 1.02,
+   "dd": -23.1,
+   "a90": -10.6,
+   "a200": -11.3,
+   "rsi": 47.2,
+   "p3m": -18.0,
+   "ytd": 4.64,
    "listen": [
     "google_beobachtungsliste"
    ],
    "gruppe": "dividende",
    "aus": false,
-   "keur": 14.561,
-   "fx": 0.0119804,
+   "keur": 14.712,
+   "fx": 0.0119825,
    "hoch52": 1597.2,
    "tief52": 1144.0,
-   "ma200": 1384.6,
+   "ma200": 1384.8,
    "zonen": [
     15.1,
     14.15,
@@ -3184,46 +3173,46 @@
     "sektor": "Finanzen",
     "branche": "Banks - Diversified",
     "land": "United Kingdom",
-    "div": 2.5,
+    "div": 2.53,
     "div5j": 4.79,
-    "kgv": 10.66,
-    "kgv_fwd": 8.719,
+    "kgv": 10.58,
+    "kgv_fwd": 8.807,
     "zahlen": "2027-02-23",
     "exdiv": "2026-11-05"
    },
    "depot": {
-    "wert": 16832.42,
-    "gew": 4.81,
-    "erg": 128.1,
+    "wert": 17007.21,
+    "gew": 4.84,
+    "erg": 130.5,
     "stueck": 1156.0,
     "einstand": 7379.93,
-    "div_eur": 420.81
+    "div_eur": 430.28
    },
-   "p1w": 1.96
+   "p1w": 2.62
   },
   {
    "t": "ALV.DE",
    "name": "Allianz",
    "wa": "EUR",
-   "kurs": 485.8,
-   "tag": -0.0412,
-   "dd": -0.0412,
-   "a90": 8.64,
-   "a200": 16.4,
-   "rsi": 67.8,
-   "p3m": 14.9,
-   "ytd": 30.1,
+   "kurs": 486.9,
+   "tag": 0.226,
+   "dd": 0.0,
+   "a90": 8.77,
+   "a200": 16.5,
+   "rsi": 68.4,
+   "p3m": 17.0,
+   "ytd": 30.4,
    "listen": [
     "abstauber_europa",
     "google_beobachtungsliste"
    ],
    "gruppe": "dividende",
    "aus": false,
-   "keur": 485.8,
+   "keur": 486.9,
    "fx": 1.0,
-   "hoch52": 486.0,
+   "hoch52": 486.9,
    "tief52": 329.06,
-   "ma200": 417.18,
+   "ma200": 417.9,
    "zonen": [
     380,
     350
@@ -3232,29 +3221,29 @@
     "sektor": "Finanzen",
     "branche": "Insurance - Diversified",
     "land": "Germany",
-    "div": 3.54,
+    "div": 3.52,
     "div5j": 4.64,
-    "kgv": 15.91,
-    "kgv_fwd": 14.54,
+    "kgv": 15.94,
+    "kgv_fwd": 14.58,
     "zahlen": "2027-02-24",
     "exdiv": "2026-05-08"
    },
    "depot": {
-    "wert": 49551.6,
-    "gew": 14.2,
-    "erg": 195.9,
+    "wert": 49663.8,
+    "gew": 14.1,
+    "erg": 196.5,
     "stueck": 102.0,
     "einstand": 16747.48,
-    "div_eur": 1754.1
+    "div_eur": 1748.2
    },
-   "p1w": 4.9,
+   "p1w": 4.19,
    "ab": {
     "l1": 325.0,
     "l2": 285.0,
     "liste": "2025",
     "ziel": 400.0,
-    "keur": 485.8,
-    "abst": 49.5,
+    "keur": 486.9,
+    "abst": 49.8,
     "split": false
    }
   },
@@ -3262,25 +3251,25 @@
    "t": "MUV2.DE",
    "name": "Münchener Rück",
    "wa": "EUR",
-   "kurs": 601.4,
-   "tag": 0.267,
+   "kurs": 602.0,
+   "tag": 0.0998,
    "dd": 0.0,
-   "a90": 9.55,
-   "a200": 15.3,
-   "rsi": 65.9,
-   "p3m": 18.5,
-   "ytd": 12.1,
+   "a90": 9.47,
+   "a200": 15.4,
+   "rsi": 66.2,
+   "p3m": 19.8,
+   "ytd": 12.2,
    "listen": [
     "abstauber_europa",
     "google_beobachtungsliste"
    ],
    "gruppe": "dividende",
    "aus": false,
-   "keur": 601.4,
+   "keur": 602.0,
    "fx": 1.0,
-   "hoch52": 601.4,
+   "hoch52": 602.0,
    "tief52": 439.0,
-   "ma200": 521.39,
+   "ma200": 521.83,
    "zonen": [
     538,
     495
@@ -3289,29 +3278,29 @@
     "sektor": "Finanzen",
     "branche": "Insurance - Reinsurance",
     "land": "Germany",
-    "div": 4.03,
+    "div": 4.0,
     "div5j": 3.55,
-    "kgv": 11.01,
-    "kgv_fwd": 11.54,
+    "kgv": 11.3,
+    "kgv_fwd": 11.5,
     "zahlen": "2027-02-25",
     "exdiv": "2026-04-30"
    },
    "depot": {
-    "wert": 3231.322,
-    "gew": 0.923,
-    "erg": 24.9,
+    "wert": 3234.546,
+    "gew": 0.921,
+    "erg": 25.02,
     "stueck": 5.373,
     "einstand": 2587.19,
-    "div_eur": 130.22
+    "div_eur": 129.38
    },
-   "p1w": 4.01,
+   "p1w": 3.61,
    "ab": {
     "l1": 540.0,
     "l2": 470.0,
     "liste": "2025",
     "ziel": 650.0,
-    "keur": 601.4,
-    "abst": 11.4,
+    "keur": 602.0,
+    "abst": 11.5,
     "split": false
    }
   },
@@ -3319,22 +3308,22 @@
    "t": "BATS.L",
    "name": "British American Tobacco",
    "wa": "GBp",
-   "kurs": 4535.0,
-   "tag": null,
-   "dd": -8.57,
-   "a90": 3.93,
-   "a200": 2.64,
-   "rsi": 51.9,
-   "p3m": 9.47,
-   "ytd": 7.68,
+   "kurs": 4560.0,
+   "tag": 0.551,
+   "dd": -8.06,
+   "a90": 4.38,
+   "a200": 3.21,
+   "rsi": 54.1,
+   "p3m": 10.5,
+   "ytd": 8.27,
    "listen": [],
    "gruppe": "dividende",
    "aus": false,
-   "keur": 54.331,
-   "fx": 0.0119804,
+   "keur": 54.64,
+   "fx": 0.0119825,
    "hoch52": 4959.9,
    "tief52": 3959.5,
-   "ma200": 4418.3,
+   "ma200": 4418.2,
    "zonen": [
     44.5,
     41.0
@@ -3343,22 +3332,22 @@
     "sektor": "Basiskonsum",
     "branche": "Tobacco",
     "land": "United Kingdom",
-    "div": 5.42,
+    "div": 5.4,
     "div5j": 6.93,
-    "kgv": 15.58,
-    "kgv_fwd": 11.73,
+    "kgv": 15.67,
+    "kgv_fwd": 11.8,
     "zahlen": "2027-02-11",
     "exdiv": "2026-12-24"
    },
    "depot": {
-    "wert": 3205.523,
-    "gew": 0.916,
-    "erg": 59.74,
+    "wert": 3223.773,
+    "gew": 0.918,
+    "erg": 60.65,
     "stueck": 59.0,
     "einstand": 2006.7,
-    "div_eur": 173.74
+    "div_eur": 174.08
    },
-   "p1w": 2.15
+   "p1w": 2.74
   },
   {
    "t": "MO",
@@ -3377,8 +3366,8 @@
    ],
    "gruppe": "dividende",
    "aus": false,
-   "keur": 73.168,
-   "fx": 0.9407,
+   "keur": 73.3,
+   "fx": 0.9424,
    "hoch52": 78.143,
    "tief52": 51.443,
    "ma200": 69.085,
@@ -3390,17 +3379,17 @@
     "sektor": "Basiskonsum",
     "branche": "Tobacco",
     "land": "United States",
-    "div": 5.72,
-    "div5j": 7.32,
+    "div": 5.71,
+    "div5j": 7.31,
     "kgv": 16.04,
     "kgv_fwd": 13.08,
     "zahlen": "2027-01-28",
     "exdiv": "2026-12-28"
    },
    "depot": {
-    "wert": 219.5029,
-    "gew": 0.0627,
-    "erg": 27.31,
+    "wert": 219.8996,
+    "gew": 0.0626,
+    "erg": 27.54,
     "stueck": 3.0,
     "einstand": 172.41,
     "div_eur": 12.556
@@ -3424,8 +3413,8 @@
    ],
    "gruppe": "dividende",
    "aus": false,
-   "keur": 164.91,
-   "fx": 0.9407,
+   "keur": 165.21,
+   "fx": 0.9424,
    "hoch52": 177.08,
    "tief52": 134.15,
    "ma200": 150.76,
@@ -3445,12 +3434,12 @@
     "exdiv": "2026-10-23"
    },
    "depot": {
-    "wert": 2308.798,
-    "gew": 0.66,
-    "erg": 35.49,
+    "wert": 2312.97,
+    "gew": 0.659,
+    "erg": 35.73,
     "stueck": 14.0,
     "einstand": 1704.06,
-    "div_eur": 57.258
+    "div_eur": 57.362
    },
    "p1w": 1.3,
    "ab": {
@@ -3458,8 +3447,8 @@
     "l2": 135.0,
     "liste": "2025",
     "ziel": 200.0,
-    "keur": 164.91,
-    "abst": 13.0,
+    "keur": 165.21,
+    "abst": 13.2,
     "split": false
    }
   },
@@ -3480,8 +3469,8 @@
    ],
    "gruppe": "dividende",
    "aus": false,
-   "keur": 272.93,
-   "fx": 0.9407,
+   "keur": 273.43,
+   "fx": 0.9424,
    "hoch52": 332.18,
    "tief52": 229.28,
    "ma200": 271.01,
@@ -3493,7 +3482,7 @@
     "sektor": "Zyklischer Konsum",
     "branche": "Restaurants",
     "land": "United States",
-    "div": 2.68,
+    "div": 2.66,
     "div5j": 2.27,
     "kgv": 22.95,
     "kgv_fwd": 21.3,
@@ -3501,12 +3490,12 @@
     "exdiv": "2026-12-01"
    },
    "depot": {
-    "wert": 1172.801,
+    "wert": 1174.92,
     "gew": 0.335,
-    "erg": 30.19,
+    "erg": 30.42,
     "stueck": 4.297,
     "einstand": 900.86,
-    "div_eur": 31.431
+    "div_eur": 31.253
    },
    "p1w": 3.05,
    "ab": {
@@ -3514,8 +3503,8 @@
     "l2": 235.0,
     "liste": "2025",
     "ziel": 330.0,
-    "keur": 272.93,
-    "abst": 4.57,
+    "keur": 273.43,
+    "abst": 4.76,
     "split": false
    }
   },
@@ -3536,8 +3525,8 @@
    ],
    "gruppe": "dividende",
    "aus": false,
-   "keur": 89.084,
-   "fx": 0.9407,
+   "keur": 89.245,
+   "fx": 0.9424,
    "hoch52": 98.93,
    "tief52": 65.887,
    "ma200": 85.002,
@@ -3549,7 +3538,7 @@
     "sektor": "Basiskonsum",
     "branche": "Beverages - Non-Alcoholic",
     "land": "United States",
-    "div": 2.23,
+    "div": 2.24,
     "div5j": 2.8,
     "kgv": 27.77,
     "kgv_fwd": 26.8,
@@ -3562,8 +3551,8 @@
     "l2": 56.0,
     "liste": "2025",
     "ziel": 80.0,
-    "keur": 89.084,
-    "abst": 46.0,
+    "keur": 89.245,
+    "abst": 46.3,
     "split": false
    }
   },
@@ -3586,8 +3575,8 @@
    ],
    "gruppe": "dividende",
    "aus": false,
-   "keur": 133.44,
-   "fx": 0.9407,
+   "keur": 133.68,
+   "fx": 0.9424,
    "hoch52": 163.7,
    "tief52": 122.42,
    "ma200": 139.32,
@@ -3599,7 +3588,7 @@
     "sektor": "Basiskonsum",
     "branche": "Beverages - Non-Alcoholic",
     "land": "United States",
-    "div": 4.19,
+    "div": 4.17,
     "div5j": 3.09,
     "kgv": 17.84,
     "kgv_fwd": 16.58,
@@ -3607,12 +3596,12 @@
     "exdiv": "2026-12-04"
    },
    "depot": {
-    "wert": 1200.945,
+    "wert": 1203.115,
     "gew": 0.343,
-    "erg": 11.78,
+    "erg": 11.98,
     "stueck": 9.0,
     "einstand": 1074.4,
-    "div_eur": 50.32
+    "div_eur": 50.17
    },
    "p1w": 3.67,
    "ab": {
@@ -3620,8 +3609,8 @@
     "l2": 121.0,
     "liste": "2025",
     "ziel": 200.0,
-    "keur": 133.44,
-    "abst": 1.86,
+    "keur": 133.68,
+    "abst": 2.05,
     "split": false
    }
   },
@@ -3640,8 +3629,8 @@
    "listen": [],
    "gruppe": "dividende",
    "aus": false,
-   "keur": 79.16,
-   "fx": 0.9407,
+   "keur": 79.303,
+   "fx": 0.9424,
    "hoch52": 95.74,
    "tief52": 74.939,
    "ma200": 85.092,
@@ -3655,7 +3644,7 @@
     "land": "United States",
     "div": 2.96,
     "div5j": 2.54,
-    "kgv": 15.16,
+    "kgv": 15.08,
     "kgv_fwd": 19.26,
     "zahlen": "2027-01-27",
     "exdiv": "2026-11-27"
@@ -3679,8 +3668,8 @@
    ],
    "gruppe": "dividende",
    "aus": false,
-   "keur": 47.957,
-   "fx": 0.9407,
+   "keur": 48.044,
+   "fx": 0.9424,
    "hoch52": 51.1,
    "tief52": 31.941,
    "ma200": 38.173,
@@ -3692,7 +3681,7 @@
     "sektor": "Versorger",
     "branche": "Utilities - Diversified",
     "land": "United States",
-    "div": 3.56,
+    "div": 3.57,
     "div5j": 4.51,
     "kgv": 364.1,
     "kgv_fwd": 57.91,
@@ -3721,8 +3710,8 @@
    ],
    "gruppe": "dividende",
    "aus": false,
-   "keur": 244.39,
-   "fx": 0.9407,
+   "keur": 244.84,
+   "fx": 0.9424,
    "hoch52": 284.33,
    "tief52": 200.08,
    "ma200": 251.15,
@@ -3734,7 +3723,7 @@
     "sektor": "Gesundheit",
     "branche": "Drug Manufacturers - General",
     "land": "United States",
-    "div": 2.07,
+    "div": 2.06,
     "div5j": 2.65,
     "kgv": 39.42,
     "kgv_fwd": 23.1,
@@ -3742,12 +3731,12 @@
     "exdiv": "2026-11-24"
    },
    "depot": {
-    "wert": 1221.969,
+    "wert": 1224.178,
     "gew": 0.349,
-    "erg": 84.21,
+    "erg": 84.55,
     "stueck": 5.0,
     "einstand": 663.34,
-    "div_eur": 25.295
+    "div_eur": 25.218
    },
    "p1w": 2.11,
    "ab": {
@@ -3755,8 +3744,8 @@
     "l2": 134.0,
     "liste": "2025",
     "ziel": 200.0,
-    "keur": 244.39,
-    "abst": 74.6,
+    "keur": 244.84,
+    "abst": 74.9,
     "split": false
    }
   },
@@ -3775,8 +3764,8 @@
    "listen": [],
    "gruppe": "dividende",
    "aus": false,
-   "keur": 56.169,
-   "fx": 0.9407,
+   "keur": 56.271,
+   "fx": 0.9424,
    "hoch52": 64.892,
    "tief52": 52.856,
    "ma200": 59.484,
@@ -3788,10 +3777,10 @@
     "sektor": "Immobilien",
     "branche": "REIT - Retail",
     "land": "United States",
-    "div": 5.48,
+    "div": 5.52,
     "div5j": 5.12,
     "kgv": 40.9,
-    "kgv_fwd": 38.45,
+    "kgv_fwd": 36.89,
     "zahlen": "2027-02-23",
     "exdiv": "2026-12-31"
    },
@@ -3812,8 +3801,8 @@
    "listen": [],
    "gruppe": "dividende",
    "aus": false,
-   "keur": 56.555,
-   "fx": 0.9407,
+   "keur": 56.657,
+   "fx": 0.9424,
    "hoch52": 60.38,
    "tief52": 47.203,
    "ma200": 53.181,
@@ -3825,7 +3814,7 @@
     "sektor": "Finanzen",
     "branche": "Asset Management",
     "land": "United States",
-    "div": 7.35,
+    "div": 7.39,
     "div5j": 6.48,
     "kgv": 12.4,
     "kgv_fwd": 15.74,
@@ -3833,12 +3822,12 @@
     "exdiv": "2027-01-08"
    },
    "depot": {
-    "wert": 4128.507,
+    "wert": 4135.967,
     "gew": 1.18,
-    "erg": 20.49,
+    "erg": 20.7,
     "stueck": 73.0,
     "einstand": 3426.52,
-    "div_eur": 303.45
+    "div_eur": 305.65
    },
    "p1w": 2.95
   },
@@ -3846,25 +3835,25 @@
    "t": "ADS.DE",
    "name": "Adidas",
    "wa": "EUR",
-   "kurs": 164.6,
-   "tag": -0.242,
-   "dd": -12.4,
-   "a90": 3.56,
-   "a200": 3.94,
-   "rsi": 48.2,
-   "p3m": 12.9,
-   "ytd": -0.805,
+   "kurs": 165.05,
+   "tag": 0.273,
+   "dd": -12.2,
+   "a90": 3.77,
+   "a200": 4.12,
+   "rsi": 49.1,
+   "p3m": 13.6,
+   "ytd": -0.534,
    "listen": [
     "abstauber_europa",
     "schnaeppchen_2027"
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 164.6,
+   "keur": 165.05,
    "fx": 1.0,
    "hoch52": 187.9,
    "tief52": 128.44,
-   "ma200": 158.37,
+   "ma200": 158.52,
    "sd": {
     "branche": "Footwear & Accessories",
     "div": 1.72,
@@ -3877,21 +3866,21 @@
     "zahlen": "2027-03-03"
    },
    "depot": {
-    "wert": 823.0,
+    "wert": 825.25,
     "gew": 0.235,
-    "erg": 0.1277,
+    "erg": 0.4015,
     "stueck": 5.0,
     "einstand": 821.95,
-    "div_eur": 14.156
+    "div_eur": 14.194
    },
-   "p1w": 1.17,
+   "p1w": 2.42,
    "ab": {
     "l1": 151.0,
     "l2": null,
     "liste": "2027",
     "ziel": 300.0,
-    "keur": 164.6,
-    "abst": 9.01,
+    "keur": 165.05,
+    "abst": 9.3,
     "split": false
    }
   },
@@ -3899,24 +3888,24 @@
    "t": "AKSO.OL",
    "name": "Aker Solutions",
    "wa": "NOK",
-   "kurs": 38.6,
-   "tag": 0.731,
-   "dd": -16.7,
-   "a90": -0.833,
-   "a200": -4.94,
-   "rsi": 65.1,
-   "p3m": -6.54,
-   "ytd": 52.4,
+   "kurs": 38.9,
+   "tag": 0.777,
+   "dd": -16.0,
+   "a90": 0.0457,
+   "a200": -4.27,
+   "rsi": 66.8,
+   "p3m": -4.94,
+   "ytd": 53.6,
    "listen": [
     "google_beobachtungsliste"
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 3.6338,
-   "fx": 0.0941389,
+   "keur": 3.6582,
+   "fx": 0.0940406,
    "hoch52": 46.32,
-   "tief52": 25.043,
-   "ma200": 40.605,
+   "tief52": 25.256,
+   "ma200": 40.634,
    "sd": {
     "branche": "Oil & Gas Equipment & Services",
     "div": 9.39,
@@ -3929,34 +3918,34 @@
     "zahlen": "2027-02-04"
    },
    "depot": {
-    "wert": 1388.097,
-    "gew": 0.397,
-    "erg": -8.235,
+    "wert": 1397.425,
+    "gew": 0.398,
+    "erg": -7.618,
     "stueck": 382.0,
     "einstand": 1512.66,
-    "div_eur": 130.34
+    "div_eur": 131.22
    },
-   "p1w": 5.18
+   "p1w": 4.4
   },
   {
    "t": "9988.HK",
    "name": "Alibaba",
    "wa": "HKD",
-   "kurs": 80.9,
-   "tag": 0.0,
-   "dd": -53.3,
-   "a90": -17.6,
-   "a200": -26.9,
-   "rsi": 38.8,
-   "p3m": -23.8,
-   "ytd": -43.3,
+   "kurs": 81.6,
+   "tag": 0.865,
+   "dd": -52.9,
+   "a90": -16.9,
+   "a200": -26.2,
+   "rsi": 40.9,
+   "p3m": -23.2,
+   "ytd": -42.8,
    "listen": [
     "schnaeppchen_2027"
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 9.71,
-   "fx": 0.120025,
+   "keur": 9.8099,
+   "fx": 0.120219,
    "hoch52": 173.31,
    "tief52": 80.55,
    "ma200": 110.6,
@@ -3971,21 +3960,21 @@
     "zahlen": "2027-02-17"
    },
    "depot": {
-    "wert": 116.5202,
-    "gew": 0.0333,
-    "erg": -30.91,
+    "wert": 117.7182,
+    "gew": 0.0335,
+    "erg": -30.2,
     "stueck": 12.0,
     "einstand": 168.65,
-    "div_eur": 1.4798
+    "div_eur": 1.495
    },
-   "p1w": -0.736,
+   "p1w": 0.123,
    "ab": {
     "l1": 10.25,
     "l2": null,
     "liste": "2027",
     "ziel": 20.0,
-    "keur": 9.71,
-    "abst": -5.27,
+    "keur": 9.8099,
+    "abst": -4.29,
     "split": false
    }
   },
@@ -4004,8 +3993,8 @@
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 76.836,
-   "fx": 0.9407,
+   "keur": 76.975,
+   "fx": 0.9424,
    "hoch52": 175.57,
    "tief52": 81.08,
    "ma200": 112.73,
@@ -4020,12 +4009,12 @@
     "zahlen": "2027-02-17"
    },
    "depot": {
-    "wert": 784.8836,
+    "wert": 786.302,
     "gew": 0.224,
-    "erg": -38.34,
+    "erg": -38.23,
     "stueck": 10.215,
     "einstand": 1272.98,
-    "div_eur": 9.8895
+    "div_eur": 9.9074
    },
    "p1w": -3.59
   },
@@ -4047,8 +4036,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 28.992,
-   "fx": 0.9407,
+   "keur": 29.045,
+   "fx": 0.9424,
    "hoch52": 223.1,
    "tief52": 30.82,
    "ma200": 110.35,
@@ -4061,9 +4050,9 @@
     "zahlen": "2027-02-25"
    },
    "depot": {
-    "wert": 28.99238,
-    "gew": 0.00828,
-    "erg": -66.26,
+    "wert": 29.04477,
+    "gew": 0.00827,
+    "erg": -66.2,
     "stueck": 1.0,
     "einstand": 85.92
    },
@@ -4080,14 +4069,14 @@
    "a200": 1.5,
    "rsi": 51.7,
    "p3m": -3.23,
-   "ytd": -0.00689,
+   "ytd": -0.0069,
    "listen": [
     "google_beobachtungsliste"
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 17.168,
-   "fx": 0.9407,
+   "keur": 17.199,
+   "fx": 0.9424,
    "hoch52": 19.19,
    "tief52": 16.173,
    "ma200": 17.981,
@@ -4103,12 +4092,12 @@
     "zahlen": "2027-02-03"
    },
    "depot": {
-    "wert": 1699.61,
+    "wert": 1702.681,
     "gew": 0.485,
-    "erg": 6.664,
+    "erg": 6.856,
     "stueck": 99.0,
     "einstand": 1593.43,
-    "div_eur": 177.27
+    "div_eur": 177.59
    },
    "p1w": 0.773
   },
@@ -4116,25 +4105,25 @@
    "t": "ARGX.BR",
    "name": "Argenx",
    "wa": "EUR",
-   "kurs": 1082.0,
-   "tag": -0.779,
-   "dd": -2.74,
-   "a90": 21.8,
-   "a200": 35.0,
-   "rsi": 66.5,
-   "p3m": 27.8,
-   "ytd": 50.9,
+   "kurs": 1086.0,
+   "tag": 0.37,
+   "dd": -2.38,
+   "a90": 21.9,
+   "a200": 35.1,
+   "rsi": 67.3,
+   "p3m": 29.0,
+   "ytd": 51.5,
    "listen": [
     "google_beobachtungsliste",
     "google_medizin"
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 1082.0,
+   "keur": 1086.0,
    "fx": 1.0,
    "hoch52": 1112.5,
    "tief52": 583.2,
-   "ma200": 801.24,
+   "ma200": 803.71,
    "sd": {
     "branche": "Biotechnology",
     "div": 0.0,
@@ -4145,13 +4134,13 @@
     "zahlen": "2027-02-25"
    },
    "depot": {
-    "wert": 4528.603,
+    "wert": 4545.344,
     "gew": 1.29,
-    "erg": 95.19,
+    "erg": 95.91,
     "stueck": 4.1854,
     "einstand": 2320.14
    },
-   "p1w": 1.41
+   "p1w": 2.12
   },
   {
    "t": "ANET",
@@ -4170,8 +4159,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 218.92,
-   "fx": 0.9407,
+   "keur": 219.32,
+   "fx": 0.9424,
    "hoch52": 234.69,
    "tief52": 116.13,
    "ma200": 176.82,
@@ -4185,9 +4174,9 @@
     "zahlen": "2027-02-09"
    },
    "depot": {
-    "wert": 6786.511,
+    "wert": 6798.775,
     "gew": 1.94,
-    "erg": 139.3,
+    "erg": 139.8,
     "stueck": 31.0,
     "einstand": 2835.72
    },
@@ -4197,7 +4186,7 @@
     "l2": 55.0,
     "liste": "2025",
     "ziel": 120.0,
-    "keur": 218.92,
+    "keur": 219.32,
     "abst": 237.0,
     "split": false
    }
@@ -4206,24 +4195,24 @@
    "t": "ASML.AS",
    "name": "ASML",
    "wa": "EUR",
-   "kurs": 1300.0,
-   "tag": 0.154,
-   "dd": -24.3,
-   "a90": -6.58,
-   "a200": -7.28,
-   "rsi": 54.5,
-   "p3m": -18.5,
-   "ytd": 42.0,
+   "kurs": 1305.4,
+   "tag": 0.415,
+   "dd": -24.0,
+   "a90": -6.05,
+   "a200": -6.94,
+   "rsi": 55.2,
+   "p3m": -18.1,
+   "ytd": 42.5,
    "listen": [
     "abstauber_europa"
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 1300.0,
+   "keur": 1305.4,
    "fx": 1.0,
    "hoch52": 1717.0,
    "tief52": 1006.8,
-   "ma200": 1402.0,
+   "ma200": 1402.7,
    "sd": {
     "branche": "Semiconductor Equipment & Materials",
     "div": 0.58,
@@ -4236,21 +4225,21 @@
     "zahlen": "2027-01-27"
    },
    "depot": {
-    "wert": 4941.3,
+    "wert": 4961.825,
     "gew": 1.41,
-    "erg": 105.7,
+    "erg": 106.5,
     "stueck": 3.801,
     "einstand": 2402.32,
-    "div_eur": 28.66
+    "div_eur": 28.779
    },
-   "p1w": 0.355,
+   "p1w": 4.1,
    "ab": {
     "l1": 560.0,
     "l2": 510.0,
     "liste": "2025",
     "ziel": 1000.0,
-    "keur": 1300.0,
-    "abst": 132.0,
+    "keur": 1305.4,
+    "abst": 133.0,
     "split": false
    }
   },
@@ -4272,8 +4261,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 121.5,
-   "fx": 0.9407,
+   "keur": 121.72,
+   "fx": 0.9424,
    "hoch52": 227.61,
    "tief52": 57.15,
    "ma200": 127.15,
@@ -4287,9 +4276,9 @@
     "zahlen": "2027-02-04"
    },
    "depot": {
-    "wert": 1215.008,
+    "wert": 1217.204,
     "gew": 0.347,
-    "erg": 79.89,
+    "erg": 80.22,
     "stueck": 10.0,
     "einstand": 675.41
    },
@@ -4299,25 +4288,25 @@
    "t": "BAS.DE",
    "name": "BASF",
    "wa": "EUR",
-   "kurs": 50.67,
-   "tag": 0.237,
-   "dd": -9.66,
-   "a90": -2.14,
-   "a200": -0.295,
-   "rsi": 50.7,
-   "p3m": 1.46,
-   "ytd": 18.9,
+   "kurs": 50.87,
+   "tag": 0.395,
+   "dd": -9.31,
+   "a90": -1.73,
+   "a200": 0.0534,
+   "rsi": 52.4,
+   "p3m": 1.38,
+   "ytd": 19.4,
    "listen": [
     "abstauber_europa",
     "google_beobachtungsliste"
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 50.67,
+   "keur": 50.87,
    "fx": 1.0,
    "hoch52": 56.09,
    "tief52": 41.827,
-   "ma200": 50.82,
+   "ma200": 50.843,
    "sd": {
     "branche": "Chemicals",
     "div": 4.49,
@@ -4330,21 +4319,21 @@
     "zahlen": "2027-02-26"
    },
    "depot": {
-    "wert": 608.04,
+    "wert": 610.44,
     "gew": 0.174,
-    "erg": 20.96,
+    "erg": 21.44,
     "stueck": 12.0,
     "einstand": 502.68,
-    "div_eur": 27.301
+    "div_eur": 27.409
    },
-   "p1w": 2.49,
+   "p1w": 2.41,
    "ab": {
     "l1": 42.0,
     "l2": 38.0,
     "liste": "2025",
     "ziel": 70.0,
-    "keur": 50.67,
-    "abst": 20.6,
+    "keur": 50.87,
+    "abst": 21.1,
     "split": false
    }
   },
@@ -4367,8 +4356,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 77.532,
-   "fx": 0.9407,
+   "keur": 77.673,
+   "fx": 0.9424,
    "hoch52": 119.34,
    "tief52": 80.96,
    "ma200": 93.132,
@@ -4382,9 +4371,9 @@
     "zahlen": "2027-03-02"
    },
    "depot": {
-    "wert": 3333.897,
-    "gew": 0.952,
-    "erg": -7.509,
+    "wert": 3339.922,
+    "gew": 0.951,
+    "erg": -7.342,
     "stueck": 43.0,
     "einstand": 3604.57
    },
@@ -4394,8 +4383,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 160.0,
-    "keur": 77.532,
-    "abst": 7.68,
+    "keur": 77.673,
+    "abst": 7.88,
     "split": false
    }
   },
@@ -4414,8 +4403,8 @@
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 1071.4,
-   "fx": 0.9407,
+   "keur": 1073.3,
+   "fx": 0.9424,
    "hoch52": 1220.1,
    "tief52": 908.43,
    "ma200": 1069.7,
@@ -4431,12 +4420,12 @@
     "zahlen": "2027-01-14"
    },
    "depot": {
-    "wert": 896.7625,
+    "wert": 898.3831,
     "gew": 0.256,
-    "erg": 24.26,
+    "erg": 24.48,
     "stueck": 0.837,
     "einstand": 721.71,
-    "div_eur": 18.025
+    "div_eur": 18.058
    },
    "p1w": 1.89
   },
@@ -4457,8 +4446,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 108.43,
-   "fx": 0.9407,
+   "keur": 108.62,
+   "fx": 0.9424,
    "hoch52": 157.02,
    "tief52": 99.214,
    "ma200": 120.02,
@@ -4474,12 +4463,12 @@
     "zahlen": "2027-01-28"
    },
    "depot": {
-    "wert": 542.1254,
+    "wert": 543.1051,
     "gew": 0.155,
-    "erg": 5.764,
+    "erg": 5.955,
     "stueck": 5.0,
     "einstand": 512.58,
-    "div_eur": 23.799
+    "div_eur": 23.842
    },
    "p1w": -0.303
   },
@@ -4501,8 +4490,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 140.34,
-   "fx": 0.9407,
+   "keur": 140.6,
+   "fx": 0.9424,
    "hoch52": 217.5,
    "tief52": 144.51,
    "ma200": 170.43,
@@ -4517,12 +4506,12 @@
     "zahlen": "2027-02-24"
    },
    "depot": {
-    "wert": 140.343,
-    "gew": 0.0401,
-    "erg": -5.365,
+    "wert": 140.5967,
+    "gew": 0.04,
+    "erg": -5.194,
     "stueck": 1.0,
     "einstand": 148.3,
-    "div_eur": 1.5578
+    "div_eur": 1.5606
    },
    "p1w": -1.36,
    "ab": {
@@ -4530,8 +4519,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 225.0,
-    "keur": 140.34,
-    "abst": 4.73,
+    "keur": 140.6,
+    "abst": 4.92,
     "split": false
    }
   },
@@ -4553,8 +4542,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 53.065,
-   "fx": 0.9407,
+   "keur": 53.161,
+   "fx": 0.9424,
    "hoch52": 67.392,
    "tief52": 51.4,
    "ma200": 59.517,
@@ -4570,12 +4559,12 @@
     "zahlen": "2027-02-02"
    },
    "depot": {
-    "wert": 636.7787,
+    "wert": 637.9294,
     "gew": 0.182,
-    "erg": 11.48,
+    "erg": 11.69,
     "stueck": 12.0,
     "einstand": 571.18,
-    "div_eur": 28.4
+    "div_eur": 28.452
    },
    "p1w": 1.18
   },
@@ -4584,23 +4573,23 @@
    "name": "British American Tobacco",
    "wa": "USD",
    "kurs": 58.09,
-   "tag": -1.84,
-   "dd": -10.3,
-   "a90": 0.992,
-   "a200": 0.192,
-   "rsi": 47.3,
-   "p3m": 7.6,
-   "ytd": 7.22,
+   "tag": -0.437,
+   "dd": -9.01,
+   "a90": 2.42,
+   "a200": 1.62,
+   "rsi": 52.0,
+   "p3m": 9.14,
+   "ytd": 8.75,
    "listen": [
     "google_beobachtungsliste"
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 54.645,
-   "fx": 0.9407,
-   "hoch52": 64.752,
-   "tief52": 50.992,
-   "ma200": 57.979,
+   "keur": 54.744,
+   "fx": 0.9424,
+   "hoch52": 63.839,
+   "tief52": 50.273,
+   "ma200": 57.165,
    "sd": {
     "branche": "Tobacco",
     "div": 5.64,
@@ -4613,14 +4602,14 @@
     "zahlen": "2027-02-11"
    },
    "depot": {
-    "wert": 437.1621,
+    "wert": 437.9521,
     "gew": 0.125,
-    "erg": 15.35,
+    "erg": 15.55,
     "stueck": 8.0,
     "einstand": 379.0,
-    "div_eur": 24.656
+    "div_eur": 24.701
    },
-   "p1w": 2.15
+   "p1w": 3.61
   },
   {
    "t": "CALM",
@@ -4639,8 +4628,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 60.553,
-   "fx": 0.9407,
+   "keur": 60.662,
+   "fx": 0.9424,
    "hoch52": 93.5,
    "tief52": 60.61,
    "ma200": 74.868,
@@ -4656,12 +4645,12 @@
     "zahlen": "2027-01-06"
    },
    "depot": {
-    "wert": 1664.962,
-    "gew": 0.476,
-    "erg": -15.58,
+    "wert": 1667.97,
+    "gew": 0.475,
+    "erg": -15.43,
     "stueck": 27.496,
     "einstand": 1972.29,
-    "div_eur": 28.471
+    "div_eur": 28.522
    },
    "p1w": 1.47
   },
@@ -4683,8 +4672,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 42.36,
-   "fx": 0.9407,
+   "keur": 42.436,
+   "fx": 0.9424,
    "hoch52": 132.84,
    "tief52": 40.71,
    "ma200": 81.284,
@@ -4698,9 +4687,9 @@
     "zahlen": "2027-02-24"
    },
    "depot": {
-    "wert": 169.4389,
+    "wert": 169.7451,
     "gew": 0.0484,
-    "erg": -37.61,
+    "erg": -37.5,
     "stueck": 4.0,
     "einstand": 271.6
    },
@@ -4725,8 +4714,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 90.683,
-   "fx": 0.9407,
+   "keur": 90.847,
+   "fx": 0.9424,
    "hoch52": 255.86,
    "tief52": 86.57,
    "ma200": 162.62,
@@ -4739,9 +4728,9 @@
     "zahlen": "2027-02-11"
    },
    "depot": {
-    "wert": 453.4174,
-    "gew": 0.13,
-    "erg": -43.79,
+    "wert": 454.2368,
+    "gew": 0.129,
+    "erg": -43.69,
     "stueck": 5.0,
     "einstand": 806.7
    },
@@ -4751,8 +4740,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 220.0,
-    "keur": 90.683,
-    "abst": -13.6,
+    "keur": 90.847,
+    "abst": -13.5,
     "split": false
    }
   },
@@ -4760,19 +4749,19 @@
    "t": "CSL.AX",
    "name": "CSL LTD",
    "wa": "AUD",
-   "kurs": 202.4,
-   "tag": 0.23,
-   "dd": -3.08,
-   "a90": 6.73,
-   "a200": 33.1,
-   "rsi": 57.3,
-   "p3m": 9.87,
-   "ytd": 20.3,
+   "kurs": 203.51,
+   "tag": 0.782,
+   "dd": -2.54,
+   "a90": 7.31,
+   "a200": 33.9,
+   "rsi": 58.8,
+   "p3m": 10.5,
+   "ytd": 20.9,
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 123.8,
-   "fx": 0.611651,
+   "keur": 124.32,
+   "fx": 0.610885,
    "hoch52": 208.82,
    "tief52": 91.056,
    "ma200": 152.04,
@@ -4787,38 +4776,38 @@
     "zahlen": "2027-02-09"
    },
    "depot": {
-    "wert": 2352.106,
-    "gew": 0.672,
-    "erg": 103.9,
+    "wert": 2362.102,
+    "gew": 0.673,
+    "erg": 104.8,
     "stueck": 19.0,
     "einstand": 1153.63,
-    "div_eur": 47.748
+    "div_eur": 47.951
    },
-   "p1w": 3.98
+   "p1w": 4.55
   },
   {
    "t": "EVD.DE",
    "name": "CTS Eventim",
    "wa": "EUR",
-   "kurs": 76.95,
-   "tag": 1.12,
-   "dd": -1.46,
+   "kurs": 77.15,
+   "tag": 0.26,
+   "dd": -0.519,
    "a90": 24.0,
-   "a200": 31.6,
-   "rsi": 79.0,
-   "p3m": 36.3,
-   "ytd": 0.55,
+   "a200": 31.8,
+   "rsi": 79.3,
+   "p3m": 45.7,
+   "ytd": 0.812,
    "listen": [
     "schnaeppchen_2027",
     "google_beobachtungsliste"
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 76.95,
+   "keur": 77.15,
    "fx": 1.0,
-   "hoch52": 78.089,
+   "hoch52": 77.553,
    "tief52": 47.692,
-   "ma200": 58.485,
+   "ma200": 58.547,
    "sd": {
     "branche": "Entertainment",
     "div": 1.9,
@@ -4831,21 +4820,21 @@
     "zahlen": "2027-03-24"
    },
    "depot": {
-    "wert": 1539.0,
+    "wert": 1543.0,
     "gew": 0.44,
-    "erg": 7.747,
+    "erg": 8.027,
     "stueck": 20.0,
     "einstand": 1428.35,
-    "div_eur": 29.241
+    "div_eur": 29.317
    },
-   "p1w": 4.98,
+   "p1w": 3.21,
    "ab": {
     "l1": 51.0,
     "l2": null,
     "liste": "2027",
     "ziel": 100.0,
-    "keur": 76.95,
-    "abst": 50.9,
+    "keur": 77.15,
+    "abst": 51.3,
     "split": false
    }
   },
@@ -4853,22 +4842,22 @@
    "t": "DNB.OL",
    "name": "DNB BANK ASA NK 100",
    "wa": "NOK",
-   "kurs": 321.0,
-   "tag": 0.659,
-   "dd": -2.67,
-   "a90": 0.892,
-   "a200": 5.88,
-   "rsi": 51.5,
-   "p3m": 0.344,
-   "ytd": 21.1,
+   "kurs": 322.5,
+   "tag": 0.467,
+   "dd": -2.21,
+   "a90": 1.33,
+   "a200": 6.29,
+   "rsi": 53.2,
+   "p3m": 2.12,
+   "ytd": 21.7,
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 30.219,
-   "fx": 0.0941389,
+   "keur": 30.328,
+   "fx": 0.0940406,
    "hoch52": 329.8,
    "tief52": 259.51,
-   "ma200": 303.17,
+   "ma200": 303.41,
    "sd": {
     "branche": "Banks - Regional",
     "div": 5.64,
@@ -4881,14 +4870,14 @@
     "zahlen": "2027-02-04"
    },
    "depot": {
-    "wert": 664.809,
+    "wert": 667.2183,
     "gew": 0.19,
-    "erg": 4.094,
+    "erg": 4.472,
     "stueck": 22.0,
     "einstand": 638.66,
-    "div_eur": 37.495
+    "div_eur": 37.631
    },
-   "p1w": 1.55
+   "p1w": 3.17
   },
   {
    "t": "DBX",
@@ -4908,8 +4897,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 33.602,
-   "fx": 0.9407,
+   "keur": 33.663,
+   "fx": 0.9424,
    "hoch52": 39.25,
    "tief52": 22.06,
    "ma200": 31.041,
@@ -4923,9 +4912,9 @@
     "zahlen": "2027-02-18"
    },
    "depot": {
-    "wert": 638.4343,
+    "wert": 639.5881,
     "gew": 0.182,
-    "erg": 37.87,
+    "erg": 38.12,
     "stueck": 19.0,
     "einstand": 463.08
    },
@@ -4935,8 +4924,8 @@
     "l2": 20.0,
     "liste": "2025",
     "ziel": 40.0,
-    "keur": 33.602,
-    "abst": 52.7,
+    "keur": 33.663,
+    "abst": 53.0,
     "split": false
    }
   },
@@ -4958,8 +4947,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 1270.3,
-   "fx": 0.9407,
+   "keur": 1272.6,
+   "fx": 0.9424,
    "hoch52": 1443.5,
    "tief52": 847.5,
    "ma200": 1159.4,
@@ -4975,12 +4964,12 @@
     "zahlen": "2027-02-03"
    },
    "depot": {
-    "wert": 3898.587,
+    "wert": 3905.633,
     "gew": 1.11,
-    "erg": 72.66,
+    "erg": 72.98,
     "stueck": 3.069,
     "einstand": 2257.91,
-    "div_eur": 23.002
+    "div_eur": 23.043
    },
    "p1w": 2.73
   },
@@ -4988,14 +4977,14 @@
    "t": "EL.PA",
    "name": "EssilorLuxottica",
    "wa": "EUR",
-   "kurs": 156.85,
-   "tag": -1.13,
-   "dd": -43.1,
-   "a90": -3.46,
-   "a200": -7.7,
-   "rsi": 32.5,
-   "p3m": 7.73,
-   "ytd": -40.5,
+   "kurs": 157.3,
+   "tag": 0.287,
+   "dd": -42.9,
+   "a90": -3.17,
+   "a200": -7.34,
+   "rsi": 33.7,
+   "p3m": 8.78,
+   "ytd": -40.3,
    "listen": [
     "abstauber_europa",
     "schnaeppchen_2027",
@@ -5003,11 +4992,11 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 156.85,
+   "keur": 157.3,
    "fx": 1.0,
    "hoch52": 275.49,
    "tief52": 139.0,
-   "ma200": 169.94,
+   "ma200": 169.76,
    "sd": {
     "branche": "Medical Instruments & Supplies",
     "div": 2.52,
@@ -5020,21 +5009,21 @@
     "zahlen": "2027-02-11"
    },
    "depot": {
-    "wert": 550.3867,
+    "wert": 551.9657,
     "gew": 0.157,
-    "erg": -11.43,
+    "erg": -11.18,
     "stueck": 3.509,
     "einstand": 621.43,
-    "div_eur": 13.87
+    "div_eur": 13.91
    },
-   "p1w": 0.384,
+   "p1w": -0.254,
    "ab": {
     "l1": 162.0,
     "l2": null,
     "liste": "2027",
     "ziel": 280.0,
-    "keur": 156.85,
-    "abst": -3.18,
+    "keur": 157.3,
+    "abst": -2.9,
     "split": false
    }
   },
@@ -5055,8 +5044,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 63.356,
-   "fx": 0.9407,
+   "keur": 63.471,
+   "fx": 0.9424,
    "hoch52": 72.75,
    "tief52": 40.74,
    "ma200": 55.972,
@@ -5070,9 +5059,9 @@
     "zahlen": "2027-02-09"
    },
    "depot": {
-    "wert": 1649.604,
+    "wert": 1652.585,
     "gew": 0.471,
-    "erg": 93.62,
+    "erg": 93.97,
     "stueck": 26.037,
     "einstand": 851.99
    },
@@ -5093,8 +5082,8 @@
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 153.18,
-   "fx": 0.9407,
+   "keur": 153.46,
+   "fx": 0.9424,
    "hoch52": 186.08,
    "tief52": 115.43,
    "ma200": 156.19,
@@ -5110,12 +5099,12 @@
     "zahlen": "2027-01-29"
    },
    "depot": {
-    "wert": 459.5508,
+    "wert": 460.3813,
     "gew": 0.131,
-    "erg": 31.4,
+    "erg": 31.64,
     "stueck": 3.0,
     "einstand": 349.74,
-    "div_eur": 12.178
+    "div_eur": 12.2
    },
    "p1w": 4.45
   },
@@ -5134,8 +5123,8 @@
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 29.623,
-   "fx": 0.9407,
+   "keur": 29.676,
+   "fx": 0.9424,
    "hoch52": 36.3,
    "tief52": 21.975,
    "ma200": 31.247,
@@ -5151,12 +5140,12 @@
     "zahlen": "2027-01-29"
    },
    "depot": {
-    "wert": 799.8114,
+    "wert": 801.2568,
     "gew": 0.228,
-    "erg": 61.0,
+    "erg": 61.29,
     "stueck": 27.0,
     "einstand": 496.78,
-    "div_eur": 34.552
+    "div_eur": 34.614
    },
    "p1w": 1.84
   },
@@ -5175,8 +5164,8 @@
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 51.014,
-   "fx": 0.9407,
+   "keur": 51.106,
+   "fx": 0.9424,
    "hoch52": 56.459,
    "tief52": 17.082,
    "ma200": 38.735,
@@ -5192,12 +5181,12 @@
     "zahlen": "2027-02-26"
    },
    "depot": {
-    "wert": 5118.914,
+    "wert": 5128.165,
     "gew": 1.46,
-    "erg": 228.7,
+    "erg": 229.3,
     "stueck": 100.343,
     "einstand": 1557.34,
-    "div_eur": 743.78
+    "div_eur": 745.12
    },
    "p1w": 12.1
   },
@@ -5205,10 +5194,10 @@
    "t": "GENB",
    "name": "Generate Biomedicines Inc",
    "wa": "USD",
-   "kurs": 12.245,
-   "tag": 2.04,
+   "kurs": 12.25,
+   "tag": 2.08,
    "dd": -39.9,
-   "a90": -10.8,
+   "a90": -10.7,
    "a200": -11.1,
    "rsi": 50.2,
    "p3m": -20.6,
@@ -5219,8 +5208,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 11.519,
-   "fx": 0.9407,
+   "keur": 11.544,
+   "fx": 0.9424,
    "hoch52": 20.38,
    "tief52": 9.54,
    "ma200": 13.778,
@@ -5233,13 +5222,13 @@
     "zahlen": "2027-03-25"
    },
    "depot": {
-    "wert": 207.3397,
+    "wert": 207.7992,
     "gew": 0.0592,
-    "erg": -6.547,
+    "erg": -6.508,
     "stueck": 18.0,
-    "einstand": 221.8641
+    "einstand": 222.265
    },
-   "p1w": -3.81
+   "p1w": -3.77
   },
   {
    "t": "GILD",
@@ -5261,8 +5250,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 156.05,
-   "fx": 0.9407,
+   "keur": 156.33,
+   "fx": 0.9424,
    "hoch52": 177.37,
    "tief52": 115.61,
    "ma200": 143.11,
@@ -5277,12 +5266,12 @@
     "zahlen": "2027-02-09"
    },
    "depot": {
-    "wert": 2808.949,
+    "wert": 2814.025,
     "gew": 0.802,
-    "erg": 141.4,
+    "erg": 141.8,
     "stueck": 18.0,
     "einstand": 1163.72,
-    "div_eur": 55.617
+    "div_eur": 55.718
    },
    "p1w": 6.57,
    "ab": {
@@ -5290,8 +5279,8 @@
     "l2": 82.0,
     "liste": "2025",
     "ziel": 125.0,
-    "keur": 156.05,
-    "abst": 69.6,
+    "keur": 156.33,
+    "abst": 69.9,
     "split": false
    }
   },
@@ -5299,22 +5288,22 @@
    "t": "GJF.OL",
    "name": "GJENSIDIGE FORSIKRNG NK 2",
    "wa": "NOK",
-   "kurs": 295.0,
+   "kurs": 294.4,
    "tag": -0.203,
-   "dd": -0.203,
-   "a90": 7.33,
-   "a200": 9.71,
-   "rsi": 62.8,
-   "p3m": 13.5,
-   "ytd": 3.52,
+   "dd": -0.406,
+   "a90": 7.05,
+   "a200": 9.4,
+   "rsi": 61.7,
+   "p3m": 13.8,
+   "ytd": 3.31,
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 27.771,
-   "fx": 0.0941389,
+   "keur": 27.686,
+   "fx": 0.0940406,
    "hoch52": 295.6,
    "tief52": 241.0,
-   "ma200": 268.88,
+   "ma200": 269.09,
    "sd": {
     "branche": "Insurance - Property & Casualty",
     "div": 3.38,
@@ -5327,35 +5316,35 @@
     "zahlen": "2027-01-26"
    },
    "depot": {
-    "wert": 666.5035,
-    "gew": 0.19,
-    "erg": 19.39,
+    "wert": 664.4535,
+    "gew": 0.189,
+    "erg": 19.03,
     "stueck": 24.0,
     "einstand": 558.24,
-    "div_eur": 22.528
+    "div_eur": 22.459
    },
-   "p1w": 2.01
+   "p1w": 2.87
   },
   {
    "t": "GSK.L",
    "name": "GSK PLC LS-,3125",
    "wa": "GBp",
-   "kurs": 1926.0,
-   "tag": null,
-   "dd": -15.0,
-   "a90": 2.68,
-   "a200": 0.157,
-   "rsi": 51.4,
-   "p3m": 3.78,
-   "ytd": 5.6,
+   "kurs": 1932.0,
+   "tag": 0.312,
+   "dd": -14.8,
+   "a90": 2.99,
+   "a200": 0.493,
+   "rsi": 52.6,
+   "p3m": 5.47,
+   "ytd": 5.93,
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 23.074,
-   "fx": 0.0119804,
+   "keur": 23.15,
+   "fx": 0.0119825,
    "hoch52": 2267.2,
    "tief52": 1735.3,
-   "ma200": 1923.0,
+   "ma200": 1922.5,
    "sd": {
     "branche": "Drug Manufacturers - General",
     "div": 3.53,
@@ -5368,14 +5357,14 @@
     "zahlen": "2027-02-03"
    },
    "depot": {
-    "wert": 553.7798,
+    "wert": 555.6048,
     "gew": 0.158,
-    "erg": 36.31,
+    "erg": 36.76,
     "stueck": 24.0,
     "einstand": 406.26,
-    "div_eur": 19.548
+    "div_eur": 19.613
    },
-   "p1w": 2.67
+   "p1w": 2.99
   },
   {
    "t": "HTGC",
@@ -5394,8 +5383,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 15.173,
-   "fx": 0.9407,
+   "keur": 15.201,
+   "fx": 0.9424,
    "hoch52": 17.25,
    "tief52": 12.733,
    "ma200": 15.336,
@@ -5411,12 +5400,12 @@
     "zahlen": "2027-02-11"
    },
    "depot": {
-    "wert": 1031.797,
-    "gew": 0.295,
-    "erg": 13.99,
+    "wert": 1033.662,
+    "gew": 0.294,
+    "erg": 14.19,
     "stueck": 68.0,
     "einstand": 905.19,
-    "div_eur": 120.0
+    "div_eur": 120.21
    },
    "p1w": 2.09
   },
@@ -5438,8 +5427,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 46.188,
-   "fx": 0.9407,
+   "keur": 46.272,
+   "fx": 0.9424,
    "hoch52": 73.195,
    "tief52": 19.693,
    "ma200": 45.478,
@@ -5455,12 +5444,12 @@
     "zahlen": "2027-03-02"
    },
    "depot": {
-    "wert": 3602.693,
+    "wert": 3609.204,
     "gew": 1.03,
-    "erg": 150.8,
+    "erg": 151.3,
     "stueck": 78.0,
     "einstand": 1436.44,
-    "div_eur": 48.997
+    "div_eur": 49.085
    },
    "p1w": 1.32,
    "ab": {
@@ -5468,7 +5457,7 @@
     "l2": 12.0,
     "liste": "2025",
     "ziel": 25.0,
-    "keur": 46.188,
+    "keur": 46.272,
     "abst": 235.0,
     "split": false
    }
@@ -5477,22 +5466,22 @@
    "t": "HAUTO.OL",
    "name": "HOEGH AUTOLINERS NK 1",
    "wa": "NOK",
-   "kurs": 175.4,
-   "tag": 2.39,
-   "dd": -6.24,
-   "a90": 2.51,
-   "a200": 13.1,
-   "rsi": 65.1,
-   "p3m": -3.17,
-   "ytd": 98.7,
+   "kurs": 178.1,
+   "tag": 1.54,
+   "dd": -4.8,
+   "a90": 4.03,
+   "a200": 14.6,
+   "rsi": 67.9,
+   "p3m": -3.29,
+   "ytd": 102.0,
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 16.512,
-   "fx": 0.0941389,
+   "keur": 16.749,
+   "fx": 0.0940406,
    "hoch52": 187.08,
-   "tief52": 87.461,
-   "ma200": 155.09,
+   "tief52": 87.686,
+   "ma200": 155.4,
    "sd": {
     "branche": "Marine Shipping",
     "div": 8.96,
@@ -5505,14 +5494,14 @@
     "zahlen": "2027-02-24"
    },
    "depot": {
-    "wert": 11872.1,
-    "gew": 3.39,
-    "erg": 72.78,
+    "wert": 12042.27,
+    "gew": 3.43,
+    "erg": 75.26,
     "stueck": 719.0,
     "einstand": 6871.14,
-    "div_eur": 1063.7
+    "div_eur": 1079.0
    },
-   "p1w": 7.34
+   "p1w": 7.68
   },
   {
    "t": "HONA",
@@ -5529,8 +5518,8 @@
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 162.68,
-   "fx": 0.9407,
+   "keur": 162.97,
+   "fx": 0.9424,
    "hoch52": 269.3,
    "tief52": 149.23,
    "ma200": null,
@@ -5545,12 +5534,12 @@
     "zahlen": "2027-02-24"
    },
    "depot": {
-    "wert": 81.33763,
+    "wert": 81.48462,
     "gew": 0.0232,
-    "erg": 29.54,
+    "erg": 29.77,
     "stueck": 0.5,
     "einstand": 62.79,
-    "div_eur": 0.74831
+    "div_eur": 0.74966
    },
    "p1w": 0.816
   },
@@ -5569,8 +5558,8 @@
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 222.17,
-   "fx": 0.9407,
+   "keur": 222.58,
+   "fx": 0.9424,
    "hoch52": 257.13,
    "tief52": 200.75,
    "ma200": 225.6,
@@ -5586,12 +5575,12 @@
     "zahlen": "2027-01-28"
    },
    "depot": {
-    "wert": 222.1745,
-    "gew": 0.0635,
-    "erg": -6.307,
+    "wert": 222.576,
+    "gew": 0.0634,
+    "erg": -6.138,
     "stueck": 1.0,
     "einstand": 237.13,
-    "div_eur": 2.6439
+    "div_eur": 2.6487
    },
    "p1w": 2.87
   },
@@ -5613,8 +5602,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 162.48,
-   "fx": 0.9407,
+   "keur": 162.77,
+   "fx": 0.9424,
    "hoch52": 396.98,
    "tief52": 145.58,
    "ma200": 284.67,
@@ -5628,9 +5617,9 @@
     "zahlen": "2027-01-29"
    },
    "depot": {
-    "wert": 481.259,
+    "wert": 482.1287,
     "gew": 0.137,
-    "erg": 16.84,
+    "erg": 17.05,
     "stueck": 2.962,
     "einstand": 411.91
    },
@@ -5653,8 +5642,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 107.72,
-   "fx": 0.9407,
+   "keur": 107.91,
+   "fx": 0.9424,
    "hoch52": 129.93,
    "tief52": 90.3,
    "ma200": 111.59,
@@ -5668,9 +5657,9 @@
     "zahlen": "2027-02-09"
    },
    "depot": {
-    "wert": 1508.074,
-    "gew": 0.431,
-    "erg": 59.25,
+    "wert": 1510.799,
+    "gew": 0.43,
+    "erg": 59.54,
     "stueck": 14.0,
     "einstand": 946.96
    },
@@ -5680,22 +5669,22 @@
    "t": "INGA.AS",
    "name": "ING GROEP NV EO -,01",
    "wa": "EUR",
-   "kurs": 27.7,
-   "tag": 0.581,
-   "dd": -14.3,
-   "a90": -5.76,
-   "a200": 0.0808,
-   "rsi": 53.2,
-   "p3m": -12.0,
-   "ytd": 21.3,
+   "kurs": 27.745,
+   "tag": 0.162,
+   "dd": -14.1,
+   "a90": -5.53,
+   "a200": 0.126,
+   "rsi": 53.7,
+   "p3m": -8.28,
+   "ytd": 21.5,
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 27.7,
+   "keur": 27.745,
    "fx": 1.0,
    "hoch52": 32.31,
    "tief52": 20.806,
-   "ma200": 27.678,
+   "ma200": 27.71,
    "sd": {
     "branche": "Banks - Diversified",
     "div": 4.12,
@@ -5708,14 +5697,14 @@
     "zahlen": "2027-01-28"
    },
    "depot": {
-    "wert": 581.7,
+    "wert": 582.645,
     "gew": 0.166,
-    "erg": -11.69,
+    "erg": -11.54,
     "stueck": 21.0,
     "einstand": 658.67,
-    "div_eur": 23.966
+    "div_eur": 24.005
    },
-   "p1w": 3.4
+   "p1w": 2.65
   },
   {
    "t": "IBM",
@@ -5735,8 +5724,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 267.64,
-   "fx": 0.9407,
+   "keur": 268.12,
+   "fx": 0.9424,
    "hoch52": 324.64,
    "tief52": 202.9,
    "ma200": 243.88,
@@ -5752,12 +5741,12 @@
     "zahlen": "2027-01-27"
    },
    "depot": {
-    "wert": 535.2772,
+    "wert": 536.2445,
     "gew": 0.153,
-    "erg": 42.68,
+    "erg": 42.94,
     "stueck": 2.0,
     "einstand": 375.16,
-    "div_eur": 12.847
+    "div_eur": 12.87
    },
    "p1w": 1.09,
    "ab": {
@@ -5765,8 +5754,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 300.0,
-    "keur": 267.64,
-    "abst": 33.2,
+    "keur": 268.12,
+    "abst": 33.4,
     "split": false
    }
   },
@@ -5788,8 +5777,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 406.84,
-   "fx": 0.9407,
+   "keur": 407.58,
+   "fx": 0.9424,
    "hoch52": 592.85,
    "tief52": 332.02,
    "ma200": 418.57,
@@ -5803,9 +5792,9 @@
     "zahlen": "2027-01-21"
    },
    "depot": {
-    "wert": 2025.266,
-    "gew": 0.579,
-    "erg": -2.577,
+    "wert": 2028.926,
+    "gew": 0.578,
+    "erg": -2.401,
     "stueck": 4.978,
     "einstand": 2078.84
    },
@@ -5829,8 +5818,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 30.149,
-   "fx": 0.9407,
+   "keur": 30.204,
+   "fx": 0.9424,
    "hoch52": 72.07,
    "tief52": 20.72,
    "ma200": 40.31,
@@ -5844,9 +5833,9 @@
     "zahlen": "2027-02-24"
    },
    "depot": {
-    "wert": 542.6898,
+    "wert": 543.6706,
     "gew": 0.155,
-    "erg": -39.71,
+    "erg": -39.6,
     "stueck": 18.0,
     "einstand": 900.17
    },
@@ -5856,8 +5845,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 60.0,
-    "keur": 30.149,
-    "abst": 50.7,
+    "keur": 30.204,
+    "abst": 51.0,
     "split": false
    }
   },
@@ -5879,8 +5868,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 259.92,
-   "fx": 0.9407,
+   "keur": 260.39,
+   "fx": 0.9424,
    "hoch52": 279.36,
    "tief52": 156.66,
    "ma200": 223.42,
@@ -5894,9 +5883,9 @@
     "zahlen": "2027-02-11"
    },
    "depot": {
-    "wert": 1559.549,
+    "wert": 1562.367,
     "gew": 0.445,
-    "erg": 103.8,
+    "erg": 104.2,
     "stueck": 6.0,
     "einstand": 765.3
    },
@@ -5906,19 +5895,19 @@
    "t": "9618.HK",
    "name": "JD.com Inc.",
    "wa": "HKD",
-   "kurs": 105.4,
-   "tag": -1.68,
-   "dd": -19.2,
-   "a90": 0.204,
-   "a200": -4.98,
-   "rsi": 51.8,
-   "p3m": 2.23,
-   "ytd": -4.96,
+   "kurs": 106.1,
+   "tag": -1.03,
+   "dd": -18.6,
+   "a90": 0.862,
+   "a200": -4.36,
+   "rsi": 53.7,
+   "p3m": 2.91,
+   "ytd": -4.33,
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 12.651,
-   "fx": 0.120025,
+   "keur": 12.755,
+   "fx": 0.120219,
    "hoch52": 130.4,
    "tief52": 96.0,
    "ma200": 110.93,
@@ -5933,14 +5922,14 @@
     "zahlen": "2027-03-04"
    },
    "depot": {
-    "wert": 822.291,
-    "gew": 0.235,
-    "erg": -23.39,
+    "wert": 829.0886,
+    "gew": 0.236,
+    "erg": -22.76,
     "stueck": 65.0,
     "einstand": 1073.41,
-    "div_eur": 29.849
+    "div_eur": 30.096
    },
-   "p1w": 1.44
+   "p1w": 2.12
   },
   {
    "t": "JD",
@@ -5957,8 +5946,8 @@
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 25.103,
-   "fx": 0.9407,
+   "keur": 25.148,
+   "fx": 0.9424,
    "hoch52": 33.77,
    "tief52": 24.526,
    "ma200": 28.261,
@@ -5973,12 +5962,12 @@
     "zahlen": "2027-03-04"
    },
    "depot": {
-    "wert": 75.30774,
+    "wert": 75.44383,
     "gew": 0.0215,
-    "erg": 3.161,
+    "erg": 3.348,
     "stueck": 3.0,
     "einstand": 73.0,
-    "div_eur": 2.7487
+    "div_eur": 2.7537
    },
    "p1w": 1.66
   },
@@ -5986,24 +5975,24 @@
    "t": "3896.HK",
    "name": "Kingsoft Cloud Holdings Ltd",
    "wa": "HKD",
-   "kurs": 3.35,
-   "tag": -1.62,
-   "dd": -64.4,
-   "a90": -23.8,
-   "a200": -40.6,
-   "rsi": 37.9,
-   "p3m": -30.9,
-   "ytd": -39.3,
+   "kurs": 3.395,
+   "tag": -0.294,
+   "dd": -64.0,
+   "a90": -22.8,
+   "a200": -39.8,
+   "rsi": 39.3,
+   "p3m": -29.9,
+   "ytd": -38.5,
    "listen": [
     "google_beobachtungsliste"
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 0.40208,
-   "fx": 0.120025,
+   "keur": 0.40814,
+   "fx": 0.120219,
    "hoch52": 9.42,
    "tief52": 3.045,
-   "ma200": 5.6423,
+   "ma200": 5.6425,
    "sd": {
     "branche": "Software - Application",
     "div": 0.0,
@@ -6013,13 +6002,13 @@
     "zahlen": "2025-08-18"
    },
    "depot": {
-    "wert": 171.6897,
-    "gew": 0.049,
-    "erg": -48.99,
+    "wert": 174.2769,
+    "gew": 0.0496,
+    "erg": -48.22,
     "stueck": 427.0,
     "einstand": 336.59
    },
-   "p1w": -8.97
+   "p1w": -7.74
   },
   {
    "t": "LRCX",
@@ -6039,8 +6028,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 170.47,
-   "fx": 0.9407,
+   "keur": 170.78,
+   "fx": 0.9424,
    "hoch52": 432.18,
    "tief52": 170.4,
    "ma200": 277.89,
@@ -6056,12 +6045,12 @@
     "zahlen": "2027-01-27"
    },
    "depot": {
-    "wert": 1363.789,
-    "gew": 0.39,
-    "erg": 74.61,
+    "wert": 1366.254,
+    "gew": 0.389,
+    "erg": 74.93,
     "stueck": 8.0,
     "einstand": 781.03,
-    "div_eur": 9.6829
+    "div_eur": 9.7004
    },
    "p1w": -5.18,
    "ab": {
@@ -6069,8 +6058,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 350.0,
-    "keur": 170.47,
-    "abst": 6.55,
+    "keur": 170.78,
+    "abst": 6.74,
     "split": false
    }
   },
@@ -6089,8 +6078,8 @@
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 481.6,
-   "fx": 0.9407,
+   "keur": 482.47,
+   "fx": 0.9424,
    "hoch52": 543.18,
    "tief52": 420.94,
    "ma200": 498.25,
@@ -6106,12 +6095,12 @@
     "zahlen": "2027-02-04"
    },
    "depot": {
-    "wert": 481.6008,
-    "gew": 0.138,
-    "erg": 43.33,
+    "wert": 482.4711,
+    "gew": 0.137,
+    "erg": 43.59,
     "stueck": 1.0,
     "einstand": 336.0,
-    "div_eur": 6.02
+    "div_eur": 6.0309
    },
    "p1w": 2.29
   },
@@ -6130,8 +6119,8 @@
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 4.8164,
-   "fx": 0.9407,
+   "keur": 4.8251,
+   "fx": 0.9424,
    "hoch52": 10.99,
    "tief52": 3.66,
    "ma200": 6.5905,
@@ -6146,9 +6135,9 @@
     "zahlen": "2027-02-02"
    },
    "depot": {
-    "wert": 4.816384,
-    "gew": 0.00138,
-    "erg": 288.4,
+    "wert": 4.825088,
+    "gew": 0.00137,
+    "erg": 289.1,
     "stueck": 1.0,
     "einstand": 1.24
    },
@@ -6158,14 +6147,14 @@
    "t": "MC.PA",
    "name": "LVMH",
    "wa": "EUR",
-   "kurs": 373.0,
-   "tag": -0.666,
-   "dd": -41.0,
-   "a90": -5.28,
-   "a200": -14.1,
-   "rsi": 43.6,
-   "p3m": -3.01,
-   "ytd": -40.4,
+   "kurs": 371.8,
+   "tag": -0.322,
+   "dd": -41.2,
+   "a90": -5.39,
+   "a200": -14.3,
+   "rsi": 42.7,
+   "p3m": -0.648,
+   "ytd": -40.6,
    "listen": [
     "abstauber_europa",
     "schnaeppchen_2027",
@@ -6173,11 +6162,11 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 373.0,
+   "keur": 371.8,
    "fx": 1.0,
    "hoch52": 632.72,
    "tief52": 357.7,
-   "ma200": 434.37,
+   "ma200": 434.0,
    "sd": {
     "branche": "Luxury Goods",
     "div": 3.46,
@@ -6190,21 +6179,21 @@
     "zahlen": "2027-01-26"
    },
    "depot": {
-    "wert": 1714.308,
-    "gew": 0.49,
-    "erg": -26.79,
+    "wert": 1708.793,
+    "gew": 0.487,
+    "erg": -27.02,
     "stueck": 4.596,
     "einstand": 2341.52,
-    "div_eur": 59.315
+    "div_eur": 59.124
    },
-   "p1w": 0.865,
+   "p1w": 1.17,
    "ab": {
     "l1": 375.0,
     "l2": null,
     "liste": "2027",
     "ziel": 800.0,
-    "keur": 373.0,
-    "abst": -0.533,
+    "keur": 371.8,
+    "abst": -0.853,
     "split": false
    }
   },
@@ -6223,8 +6212,8 @@
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 1405.1,
-   "fx": 0.9407,
+   "keur": 1407.6,
+   "fx": 0.9424,
    "hoch52": 2295.0,
    "tief52": 1355.0,
    "ma200": 1718.5,
@@ -6240,9 +6229,9 @@
     "zahlen": "2027-02-25"
    },
    "depot": {
-    "wert": 1405.105,
+    "wert": 1407.644,
     "gew": 0.401,
-    "erg": -1.285,
+    "erg": -1.107,
     "stueck": 1.0,
     "einstand": 1423.4
    },
@@ -6265,8 +6254,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 1341.5,
-   "fx": 0.9407,
+   "keur": 1343.9,
+   "fx": 0.9424,
    "hoch52": 1684.8,
    "tief52": 901.84,
    "ma200": 1357.9,
@@ -6282,12 +6271,12 @@
     "zahlen": "2027-02-04"
    },
    "depot": {
-    "wert": 4390.712,
+    "wert": 4398.647,
     "gew": 1.25,
-    "erg": 133.8,
+    "erg": 134.2,
     "stueck": 3.273,
     "einstand": 1877.84,
-    "div_eur": 24.149
+    "div_eur": 24.193
    },
    "p1w": -6.95
   },
@@ -6295,25 +6284,25 @@
    "t": "NEM.DE",
    "name": "Nemetschek",
    "wa": "EUR",
-   "kurs": 54.65,
-   "tag": 0.367,
-   "dd": -40.4,
-   "a90": -12.7,
-   "a200": -11.0,
-   "rsi": 46.7,
-   "p3m": -10.6,
-   "ytd": -40.5,
+   "kurs": 55.55,
+   "tag": 1.65,
+   "dd": -39.3,
+   "a90": -11.1,
+   "a200": -9.45,
+   "rsi": 49.9,
+   "p3m": -8.26,
+   "ytd": -39.5,
    "listen": [
     "abstauber_europa",
     "schnaeppchen_2027"
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 54.65,
+   "keur": 55.55,
    "fx": 1.0,
-   "hoch52": 91.668,
+   "hoch52": 91.569,
    "tief52": 51.0,
-   "ma200": 61.403,
+   "ma200": 61.344,
    "sd": {
     "branche": "Software - Application",
     "div": 1.25,
@@ -6326,21 +6315,21 @@
     "zahlen": "2027-03-18"
    },
    "depot": {
-    "wert": 437.2,
-    "gew": 0.125,
-    "erg": -16.07,
+    "wert": 444.4,
+    "gew": 0.127,
+    "erg": -14.69,
     "stueck": 8.0,
     "einstand": 520.9,
-    "div_eur": 5.465
+    "div_eur": 5.555
    },
-   "p1w": 2.15,
+   "p1w": 2.49,
    "ab": {
     "l1": 61.0,
     "l2": null,
     "liste": "2027",
     "ziel": 100.0,
-    "keur": 54.65,
-    "abst": -10.4,
+    "keur": 55.55,
+    "abst": -8.93,
     "split": false
    }
   },
@@ -6364,8 +6353,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 59.292,
-   "fx": 0.9407,
+   "keur": 59.399,
+   "fx": 0.9424,
    "hoch52": 107.79,
    "tief52": 56.73,
    "ma200": 76.659,
@@ -6379,9 +6368,9 @@
     "zahlen": "2027-01-21"
    },
    "depot": {
-    "wert": 1067.262,
+    "wert": 1069.191,
     "gew": 0.305,
-    "erg": -18.2,
+    "erg": -18.06,
     "stueck": 18.0,
     "einstand": 1304.79
    },
@@ -6391,8 +6380,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 110.0,
-    "keur": 59.292,
-    "abst": 11.9,
+    "keur": 59.399,
+    "abst": 12.1,
     "split": false
    }
   },
@@ -6415,8 +6404,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 31.438,
-   "fx": 0.9407,
+   "keur": 31.495,
+   "fx": 0.9424,
    "hoch52": 63.863,
    "tief52": 31.75,
    "ma200": 39.994,
@@ -6432,12 +6421,12 @@
     "zahlen": "2027-03-30"
    },
    "depot": {
-    "wert": 1477.595,
+    "wert": 1480.265,
     "gew": 0.422,
-    "erg": -45.02,
+    "erg": -44.92,
     "stueck": 47.0,
     "einstand": 2687.29,
-    "div_eur": 71.959
+    "div_eur": 72.089
    },
    "p1w": 3.18,
    "ab": {
@@ -6445,8 +6434,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 80.0,
-    "keur": 31.438,
-    "abst": 1.41,
+    "keur": 31.495,
+    "abst": 1.6,
     "split": false
    }
   },
@@ -6454,24 +6443,24 @@
    "t": "NOVO-B.CO",
    "name": "Novo Nordisk",
    "wa": "DKK",
-   "kurs": 282.05,
-   "tag": -0.424,
-   "dd": -26.4,
-   "a90": 3.24,
-   "a200": 1.51,
-   "rsi": 55.0,
-   "p3m": 12.1,
-   "ytd": -9.15,
+   "kurs": 284.1,
+   "tag": 0.727,
+   "dd": -25.8,
+   "a90": 4.05,
+   "a200": 2.16,
+   "rsi": 56.9,
+   "p3m": 12.2,
+   "ytd": -8.49,
    "listen": [
     "schnaeppchen_2027"
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 37.729,
+   "keur": 38.004,
    "fx": 0.133769,
    "hoch52": 383.09,
    "tief52": 220.97,
-   "ma200": 277.86,
+   "ma200": 278.09,
    "sd": {
     "branche": "Drug Manufacturers - General",
     "div": 4.13,
@@ -6484,21 +6473,21 @@
     "zahlen": "2027-02-03"
    },
    "depot": {
-    "wert": 5055.93,
-    "gew": 1.44,
-    "erg": -28.6,
+    "wert": 5092.678,
+    "gew": 1.45,
+    "erg": -28.08,
     "stueck": 134.005,
     "einstand": 7081.39,
-    "div_eur": 208.81
+    "div_eur": 210.33
    },
-   "p1w": 3.33,
+   "p1w": 5.38,
    "ab": {
     "l1": 31.0,
     "l2": null,
     "liste": "2027",
     "ziel": 60.0,
-    "keur": 37.729,
-    "abst": 21.7,
+    "keur": 38.004,
+    "abst": 22.6,
     "split": false
    }
   },
@@ -6519,8 +6508,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 12.248,
-   "fx": 0.9407,
+   "keur": 12.27,
+   "fx": 0.9424,
    "hoch52": 18.76,
    "tief52": 11.27,
    "ma200": 13.62,
@@ -6534,9 +6523,9 @@
     "zahlen": "2027-02-24"
    },
    "depot": {
-    "wert": 2559.814,
-    "gew": 0.731,
-    "erg": 3.436,
+    "wert": 2564.44,
+    "gew": 0.73,
+    "erg": 3.623,
     "stueck": 209.0,
     "einstand": 2474.79
    },
@@ -6562,8 +6551,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 47.242,
-   "fx": 0.9407,
+   "keur": 47.327,
+   "fx": 0.9424,
    "hoch52": 74.63,
    "tief52": 34.41,
    "ma200": 54.856,
@@ -6577,9 +6566,9 @@
     "zahlen": "2027-02-24"
    },
    "depot": {
-    "wert": 992.0811,
+    "wert": 993.8739,
     "gew": 0.283,
-    "erg": 21.91,
+    "erg": 22.13,
     "stueck": 21.0,
     "einstand": 813.8
    },
@@ -6589,8 +6578,8 @@
     "l2": 48.0,
     "liste": "2025",
     "ziel": 100.0,
-    "keur": 47.242,
-    "abst": -14.1,
+    "keur": 47.327,
+    "abst": -14.0,
     "split": false
    }
   },
@@ -6612,8 +6601,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 228.12,
-   "fx": 0.9407,
+   "keur": 228.53,
+   "fx": 0.9424,
    "hoch52": 242.5,
    "tief52": 62.93,
    "ma200": 148.63,
@@ -6627,9 +6616,9 @@
     "zahlen": "2027-03-03"
    },
    "depot": {
-    "wert": 10949.75,
-    "gew": 3.13,
-    "erg": 182.8,
+    "wert": 10969.54,
+    "gew": 3.12,
+    "erg": 183.3,
     "stueck": 48.0,
     "einstand": 3871.63
    },
@@ -6639,7 +6628,7 @@
     "l2": 91.0,
     "liste": "2025",
     "ziel": 150.0,
-    "keur": 228.12,
+    "keur": 228.53,
     "abst": 151.0,
     "split": false
    }
@@ -6662,8 +6651,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 477.6,
-   "fx": 0.9407,
+   "keur": 478.47,
+   "fx": 0.9424,
    "hoch52": 507.71,
    "tief52": 141.67,
    "ma200": 317.09,
@@ -6677,9 +6666,9 @@
     "zahlen": "2027-02-16"
    },
    "depot": {
-    "wert": 12417.67,
-    "gew": 3.55,
-    "erg": 212.6,
+    "wert": 12440.11,
+    "gew": 3.54,
+    "erg": 213.2,
     "stueck": 26.0,
     "einstand": 3972.35
    },
@@ -6689,8 +6678,8 @@
     "l2": 131.0,
     "liste": "2025",
     "ziel": 250.0,
-    "keur": 477.6,
-    "abst": 216.0,
+    "keur": 478.47,
+    "abst": 217.0,
     "split": false
    }
   },
@@ -6709,8 +6698,8 @@
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 107.46,
-   "fx": 0.9407,
+   "keur": 107.65,
+   "fx": 0.9424,
    "hoch52": 126.06,
    "tief52": 82.77,
    "ma200": 105.06,
@@ -6726,12 +6715,12 @@
     "zahlen": "2027-03-24"
    },
    "depot": {
-    "wert": 322.3685,
-    "gew": 0.0921,
-    "erg": 36.03,
+    "wert": 322.9511,
+    "gew": 0.092,
+    "erg": 36.28,
     "stueck": 3.0,
     "einstand": 236.98,
-    "div_eur": 13.475
+    "div_eur": 13.499
    },
    "p1w": 6.3
   },
@@ -6750,8 +6739,8 @@
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 7.891,
-   "fx": 0.165881,
+   "keur": 7.9199,
+   "fx": 0.166489,
    "hoch52": 63.149,
    "tief52": 27.993,
    "ma200": 46.894,
@@ -6767,12 +6756,12 @@
     "zahlen": "2027-03-04"
    },
    "depot": {
-    "wert": 1570.306,
+    "wert": 1576.057,
     "gew": 0.449,
-    "erg": 40.66,
+    "erg": 41.18,
     "stueck": 199.0,
     "einstand": 1116.35,
-    "div_eur": 162.21
+    "div_eur": 162.81
    },
    "p1w": 6.43
   },
@@ -6791,8 +6780,8 @@
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 15.681,
-   "fx": 0.9407,
+   "keur": 15.71,
+   "fx": 0.9424,
    "hoch52": 24.861,
    "tief52": 10.511,
    "ma200": 18.116,
@@ -6808,12 +6797,12 @@
     "zahlen": "2027-03-04"
    },
    "depot": {
-    "wert": 784.0735,
+    "wert": 785.4904,
     "gew": 0.224,
-    "erg": 51.07,
+    "erg": 51.35,
     "stueck": 50.0,
     "einstand": 519.0,
-    "div_eur": 104.75
+    "div_eur": 104.94
    },
    "p1w": 4.22
   },
@@ -6835,8 +6824,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 25.088,
-   "fx": 0.9407,
+   "keur": 25.134,
+   "fx": 0.9424,
    "hoch52": 30.347,
    "tief52": 22.928,
    "ma200": 26.481,
@@ -6852,12 +6841,12 @@
     "zahlen": "2027-02-02"
    },
    "depot": {
-    "wert": 5119.403,
+    "wert": 5128.654,
     "gew": 1.46,
-    "erg": 4.164,
+    "erg": 4.352,
     "stueck": 204.054,
     "einstand": 4914.75,
-    "div_eur": 329.69
+    "div_eur": 330.29
    },
    "p1w": 2.14
   },
@@ -6865,24 +6854,24 @@
    "t": "PRY.MI",
    "name": "Prysmian",
    "wa": "EUR",
-   "kurs": 106.2,
-   "tag": 0.0471,
-   "dd": -32.3,
-   "a90": -5.84,
-   "a200": -13.5,
-   "rsi": 52.6,
-   "p3m": -14.9,
-   "ytd": 23.9,
+   "kurs": 105.9,
+   "tag": -0.282,
+   "dd": -32.5,
+   "a90": -5.99,
+   "a200": -13.8,
+   "rsi": 52.0,
+   "p3m": -14.6,
+   "ytd": 23.5,
    "listen": [
     "google_beobachtungsliste"
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 106.2,
+   "keur": 105.9,
    "fx": 1.0,
    "hoch52": 156.9,
    "tief52": 85.145,
-   "ma200": 122.81,
+   "ma200": 122.84,
    "sd": {
     "branche": "Electrical Equipment & Parts",
     "div": 0.85,
@@ -6895,14 +6884,14 @@
     "zahlen": "2027-02-25"
    },
    "depot": {
-    "wert": 1062.0,
-    "gew": 0.303,
-    "erg": 71.31,
+    "wert": 1059.0,
+    "gew": 0.302,
+    "erg": 70.83,
     "stueck": 10.0,
     "einstand": 619.93,
-    "div_eur": 9.027
+    "div_eur": 9.0015
    },
-   "p1w": 1.68
+   "p1w": 0.953
   },
   {
    "t": "PWR",
@@ -6921,8 +6910,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 629.53,
-   "fx": 0.9407,
+   "keur": 630.66,
+   "fx": 0.9424,
    "hoch52": 784.99,
    "tief52": 412.96,
    "ma200": 645.27,
@@ -6938,12 +6927,12 @@
     "zahlen": "2027-02-18"
    },
    "depot": {
-    "wert": 1259.052,
-    "gew": 0.36,
-    "erg": 154.6,
+    "wert": 1261.327,
+    "gew": 0.359,
+    "erg": 155.0,
     "stueck": 2.0,
     "einstand": 494.6,
-    "div_eur": 1.0072
+    "div_eur": 1.0091
    },
    "p1w": 0.991
   },
@@ -6962,8 +6951,8 @@
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 18.005,
-   "fx": 0.9407,
+   "keur": 18.038,
+   "fx": 0.9424,
    "hoch52": 23.412,
    "tief52": 17.746,
    "ma200": 20.015,
@@ -6979,12 +6968,12 @@
     "zahlen": "2027-02-10"
    },
    "depot": {
-    "wert": 792.2199,
+    "wert": 793.6516,
     "gew": 0.226,
-    "erg": -8.807,
+    "erg": -8.642,
     "stueck": 44.0,
     "einstand": 868.73,
-    "div_eur": 42.859
+    "div_eur": 42.937
    },
    "p1w": 4.19
   },
@@ -6992,25 +6981,25 @@
    "t": "ROP.SW",
    "name": "Roche Holding",
    "wa": "CHF",
-   "kurs": 408.5,
-   "tag": -0.922,
-   "dd": -0.922,
-   "a90": 7.1,
-   "a200": 15.5,
-   "rsi": 58.8,
-   "p3m": 16.9,
-   "ytd": 28.3,
+   "kurs": 409.8,
+   "tag": 0.343,
+   "dd": -0.606,
+   "a90": 7.32,
+   "a200": 15.8,
+   "rsi": 60.0,
+   "p3m": 17.4,
+   "ytd": 28.7,
    "listen": [
     "google_beobachtungsliste",
     "google_medizin"
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 443.32,
-   "fx": 1.08525,
+   "keur": 445.11,
+   "fx": 1.08615,
    "hoch52": 412.3,
    "tief52": 300.9,
-   "ma200": 353.6,
+   "ma200": 354.04,
    "sd": {
     "branche": "Drug Manufacturers - General",
     "div": 2.38,
@@ -7023,14 +7012,14 @@
     "zahlen": "2027-01-28"
    },
    "depot": {
-    "wert": 1454.543,
-    "gew": 0.415,
-    "erg": 75.31,
+    "wert": 1460.392,
+    "gew": 0.416,
+    "erg": 76.01,
     "stueck": 3.281,
     "einstand": 829.71,
-    "div_eur": 34.618
+    "div_eur": 34.757
    },
-   "p1w": 2.2
+   "p1w": 1.49
   },
   {
    "t": "ROK",
@@ -7047,8 +7036,8 @@
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 380.19,
-   "fx": 0.9407,
+   "keur": 380.88,
+   "fx": 0.9424,
    "hoch52": 491.78,
    "tief52": 345.12,
    "ma200": 423.51,
@@ -7064,12 +7053,12 @@
     "zahlen": "2027-02-04"
    },
    "depot": {
-    "wert": 650.1306,
+    "wert": 651.3055,
     "gew": 0.186,
-    "erg": 3.676,
+    "erg": 3.863,
     "stueck": 1.71,
     "einstand": 627.08,
-    "div_eur": 9.2969
+    "div_eur": 9.3137
    },
    "p1w": 1.54
   },
@@ -7091,8 +7080,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 26.547,
-   "fx": 0.9407,
+   "keur": 26.595,
+   "fx": 0.9424,
    "hoch52": 28.73,
    "tief52": 10.49,
    "ma200": 17.628,
@@ -7105,11 +7094,11 @@
     "zahlen": "2027-03-17"
    },
    "depot": {
-    "wert": 398.1983,
+    "wert": 398.9179,
     "gew": 0.114,
     "erg": 44.73,
     "stueck": 15.0,
-    "einstand": 275.1359
+    "einstand": 275.6332
    },
    "p1w": -1.78
   },
@@ -7117,25 +7106,25 @@
    "t": "SAP.DE",
    "name": "SAP",
    "wa": "EUR",
-   "kurs": 193.16,
-   "tag": 0.793,
-   "dd": -10.5,
-   "a90": 0.0342,
-   "a200": 14.1,
-   "rsi": 53.5,
-   "p3m": 4.23,
-   "ytd": -5.72,
+   "kurs": 195.22,
+   "tag": 1.07,
+   "dd": -9.52,
+   "a90": 1.05,
+   "a200": 15.2,
+   "rsi": 55.9,
+   "p3m": 5.15,
+   "ytd": -4.71,
    "listen": [
     "abstauber_europa",
     "schnaeppchen_2027"
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 193.16,
+   "keur": 195.22,
    "fx": 1.0,
    "hoch52": 215.75,
    "tief52": 128.32,
-   "ma200": 169.23,
+   "ma200": 169.42,
    "sd": {
     "branche": "Software - Application",
     "div": 1.32,
@@ -7148,21 +7137,21 @@
     "zahlen": "2027-01-28"
    },
    "depot": {
-    "wert": 1931.6,
-    "gew": 0.552,
-    "erg": 28.99,
+    "wert": 1952.2,
+    "gew": 0.556,
+    "erg": 30.36,
     "stueck": 10.0,
     "einstand": 1497.5,
-    "div_eur": 25.497
+    "div_eur": 25.769
    },
-   "p1w": 3.18,
+   "p1w": 2.66,
    "ab": {
     "l1": 181.0,
     "l2": null,
     "liste": "2027",
     "ziel": 280.0,
-    "keur": 193.16,
-    "abst": 6.72,
+    "keur": 195.22,
+    "abst": 7.86,
     "split": false
    }
   },
@@ -7183,8 +7172,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 34.411,
-   "fx": 0.9407,
+   "keur": 34.473,
+   "fx": 0.9424,
    "hoch52": 36.58,
    "tief52": 11.94,
    "ma200": 20.408,
@@ -7197,9 +7186,9 @@
     "zahlen": "2027-03-11"
    },
    "depot": {
-    "wert": 757.0378,
+    "wert": 758.4059,
     "gew": 0.216,
-    "erg": 169.8,
+    "erg": 170.3,
     "stueck": 22.0,
     "einstand": 280.56
    },
@@ -7223,8 +7212,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 285.62,
-   "fx": 0.9407,
+   "keur": 286.13,
+   "fx": 0.9424,
    "hoch52": 368.89,
    "tief52": 121.11,
    "ma200": 259.71,
@@ -7237,9 +7226,9 @@
     "zahlen": "2027-02-24"
    },
    "depot": {
-    "wert": 3285.148,
-    "gew": 0.938,
-    "erg": 117.8,
+    "wert": 3291.084,
+    "gew": 0.937,
+    "erg": 118.2,
     "stueck": 11.502,
     "einstand": 1508.13
    },
@@ -7249,8 +7238,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 350.0,
-    "keur": 285.62,
-    "abst": 36.0,
+    "keur": 286.13,
+    "abst": 36.3,
     "split": false
    }
   },
@@ -7258,22 +7247,22 @@
    "t": "8729.T",
    "name": "Sony Financial Group Inc.",
    "wa": "JPY",
-   "kurs": 155.2,
-   "tag": 0.258,
-   "dd": -8.15,
-   "a90": 3.81,
-   "a200": 6.56,
-   "rsi": 67.3,
-   "p3m": -1.02,
-   "ytd": -1.62,
+   "kurs": 154.1,
+   "tag": -0.452,
+   "dd": -8.8,
+   "a90": 3.09,
+   "a200": 5.81,
+   "rsi": 64.9,
+   "p3m": -1.72,
+   "ytd": -2.32,
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 0.89752,
-   "fx": 0.00578302,
+   "keur": 0.89406,
+   "fx": 0.00580181,
    "hoch52": 168.98,
    "tief52": 129.21,
-   "ma200": 145.65,
+   "ma200": 145.64,
    "sd": {
     "branche": "Insurance - Life",
     "div": 5.25,
@@ -7285,35 +7274,35 @@
     "zahlen": "2027-02-10"
    },
    "depot": {
-    "wert": 43.97872,
-    "gew": 0.0126,
+    "wert": 43.80889,
+    "gew": 0.0125,
     "erg": null,
     "stueck": 49.0,
     "einstand": 0.0,
-    "div_eur": 2.3089
+    "div_eur": 2.3
    },
-   "p1w": 3.6
+   "p1w": 2.87
   },
   {
    "t": "6758.T",
    "name": "Sony Group Corp.",
    "wa": "JPY",
-   "kurs": 4342.0,
-   "tag": 1.9,
-   "dd": -3.79,
-   "a90": 8.13,
-   "a200": 18.1,
-   "rsi": 59.7,
-   "p3m": 16.3,
-   "ytd": 8.84,
+   "kurs": 4284.0,
+   "tag": 0.54,
+   "dd": -5.07,
+   "a90": 6.71,
+   "a200": 16.5,
+   "rsi": 56.0,
+   "p3m": 14.8,
+   "ytd": 7.39,
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 25.11,
-   "fx": 0.00578302,
+   "keur": 24.855,
+   "fx": 0.00580181,
    "hoch52": 4513.0,
    "tief52": 3098.2,
-   "ma200": 3676.2,
+   "ma200": 3675.9,
    "sd": {
     "branche": "Consumer Electronics",
     "div": 0.83,
@@ -7326,14 +7315,14 @@
     "zahlen": "2027-02-04"
    },
    "depot": {
-    "wert": 1858.131,
-    "gew": 0.531,
-    "erg": 33.73,
+    "wert": 1839.267,
+    "gew": 0.524,
+    "erg": 32.37,
     "stueck": 74.0,
     "einstand": 1389.47,
-    "div_eur": 15.422
+    "div_eur": 15.266
    },
-   "p1w": 1.88
+   "p1w": 0.516
   },
   {
    "t": "SONY",
@@ -7350,8 +7339,8 @@
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 24.834,
-   "fx": 0.9407,
+   "keur": 24.879,
+   "fx": 0.9424,
    "hoch52": 28.49,
    "tief52": 19.32,
    "ma200": 23.121,
@@ -7367,12 +7356,12 @@
     "zahlen": "2027-02-04"
    },
    "depot": {
-    "wert": 1117.552,
+    "wert": 1119.571,
     "gew": 0.319,
-    "erg": 10.88,
+    "erg": 11.08,
     "stueck": 45.0,
     "einstand": 1007.9,
-    "div_eur": 7.9346
+    "div_eur": 7.949
    },
    "p1w": 0.648
   },
@@ -7380,24 +7369,24 @@
    "t": "SNI.OL",
    "name": "Stolt-Nielsen",
    "wa": "NOK",
-   "kurs": 353.5,
-   "tag": 2.46,
-   "dd": -5.2,
-   "a90": 4.25,
-   "a200": 9.6,
-   "rsi": 67.1,
-   "p3m": -4.17,
-   "ytd": 9.12,
+   "kurs": 358.0,
+   "tag": 1.27,
+   "dd": -3.99,
+   "a90": 5.47,
+   "a200": 10.9,
+   "rsi": 69.6,
+   "p3m": -3.99,
+   "ytd": 10.5,
    "listen": [
     "google_beobachtungsliste"
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 33.278,
-   "fx": 0.0941389,
+   "keur": 33.667,
+   "fx": 0.0940406,
    "hoch52": 372.87,
    "tief52": 280.65,
-   "ma200": 322.53,
+   "ma200": 322.76,
    "sd": {
     "branche": "Marine Shipping",
     "div": 5.69,
@@ -7410,14 +7399,14 @@
     "zahlen": "2027-02-04"
    },
    "depot": {
-    "wert": 998.3432,
-    "gew": 0.285,
-    "erg": 48.9,
+    "wert": 1009.996,
+    "gew": 0.288,
+    "erg": 50.63,
     "stueck": 30.0,
     "einstand": 670.5,
-    "div_eur": 56.806
+    "div_eur": 57.469
    },
-   "p1w": 5.05
+   "p1w": 5.29
   },
   {
    "t": "TTD",
@@ -7434,8 +7423,8 @@
    "listen": [],
    "gruppe": null,
    "aus": true,
-   "keur": 13.913,
-   "fx": 0.9407,
+   "keur": 13.938,
+   "fx": 0.9424,
    "hoch52": 40.11,
    "tief52": 11.92,
    "ma200": 17.289,
@@ -7449,9 +7438,9 @@
     "zahlen": "2027-02-25"
    },
    "depot": {
-    "wert": 111.3036,
+    "wert": 111.5048,
     "gew": 0.0318,
-    "erg": -60.84,
+    "erg": -60.77,
     "stueck": 8.0,
     "einstand": 284.24
    },
@@ -7461,24 +7450,24 @@
    "t": "TOM.OL",
    "name": "Tomra Systems",
    "wa": "NOK",
-   "kurs": 86.65,
-   "tag": 0.991,
-   "dd": -36.2,
-   "a90": -5.95,
-   "a200": -11.7,
-   "rsi": 57.7,
-   "p3m": -6.78,
-   "ytd": -35.1,
+   "kurs": 86.35,
+   "tag": -0.346,
+   "dd": -36.4,
+   "a90": -6.02,
+   "a200": -11.9,
+   "rsi": 56.6,
+   "p3m": -5.73,
+   "ytd": -35.4,
    "listen": [
     "google_beobachtungsliste"
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 8.1571,
-   "fx": 0.0941389,
+   "keur": 8.1204,
+   "fx": 0.0940406,
    "hoch52": 135.84,
    "tief52": 78.0,
-   "ma200": 98.112,
+   "ma200": 97.995,
    "sd": {
     "branche": "Waste Management",
     "div": 2.51,
@@ -7491,37 +7480,37 @@
     "zahlen": "2027-02-12"
    },
    "depot": {
-    "wert": 840.1851,
-    "gew": 0.24,
-    "erg": -34.61,
+    "wert": 836.4021,
+    "gew": 0.238,
+    "erg": -34.9,
     "stueck": 103.0,
     "einstand": 1284.81,
-    "div_eur": 21.089
+    "div_eur": 20.994
    },
-   "p1w": 4.9
+   "p1w": 5.82
   },
   {
    "t": "TTE.PA",
    "name": "TotalEnergies",
    "wa": "EUR",
-   "kurs": 80.49,
-   "tag": 1.04,
-   "dd": -5.78,
-   "a90": 2.18,
-   "a200": 5.9,
-   "rsi": 57.6,
-   "p3m": 6.33,
-   "ytd": 49.9,
+   "kurs": 80.7,
+   "tag": 0.261,
+   "dd": -5.54,
+   "a90": 2.36,
+   "a200": 6.15,
+   "rsi": 58.4,
+   "p3m": 8.31,
+   "ytd": 50.3,
    "listen": [
     "abstauber_europa"
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 80.49,
+   "keur": 80.7,
    "fx": 1.0,
    "hoch52": 85.43,
    "tief52": 51.568,
-   "ma200": 76.003,
+   "ma200": 76.027,
    "sd": {
     "branche": "Oil & Gas Integrated",
     "div": 4.52,
@@ -7534,21 +7523,21 @@
     "zahlen": "2027-02-10"
    },
    "depot": {
-    "wert": 1046.37,
+    "wert": 1049.1,
     "gew": 0.299,
-    "erg": 15.45,
+    "erg": 15.76,
     "stueck": 13.0,
     "einstand": 906.31,
-    "div_eur": 47.296
+    "div_eur": 47.419
    },
-   "p1w": 3.26,
+   "p1w": 2.37,
    "ab": {
     "l1": 54.0,
     "l2": 52.0,
     "liste": "2025",
     "ziel": 75.0,
-    "keur": 80.49,
-    "abst": 49.1,
+    "keur": 80.7,
+    "abst": 49.4,
     "split": false
    }
   },
@@ -7556,25 +7545,25 @@
    "t": "4704.T",
    "name": "Trend Micro",
    "wa": "JPY",
-   "kurs": 8450.0,
-   "tag": 2.66,
-   "dd": -3.28,
-   "a90": 20.2,
-   "a200": 31.9,
-   "rsi": 64.0,
-   "p3m": 29.4,
-   "ytd": 30.0,
+   "kurs": 8404.0,
+   "tag": 2.1,
+   "dd": -3.81,
+   "a90": 19.6,
+   "a200": 31.2,
+   "rsi": 63.2,
+   "p3m": 28.7,
+   "ytd": 29.3,
    "listen": [
     "google_beobachtungsliste",
     "google_golden_eye"
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 48.867,
-   "fx": 0.00578302,
+   "keur": 48.758,
+   "fx": 0.00580181,
    "hoch52": 8737.0,
    "tief52": 4906.0,
-   "ma200": 6405.6,
+   "ma200": 6405.3,
    "sd": {
     "branche": "Software - Infrastructure",
     "div": 2.25,
@@ -7587,14 +7576,14 @@
     "zahlen": "2027-02-24"
    },
    "depot": {
-    "wert": 537.5318,
-    "gew": 0.154,
-    "erg": 7.588,
+    "wert": 536.3425,
+    "gew": 0.153,
+    "erg": 7.35,
     "stueck": 11.0,
     "einstand": 499.62,
-    "div_eur": 12.094
+    "div_eur": 12.068
    },
-   "p1w": 5.39
+   "p1w": 4.81
   },
   {
    "t": "TRIN",
@@ -7611,8 +7600,8 @@
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 15.55,
-   "fx": 0.9407,
+   "keur": 15.578,
+   "fx": 0.9424,
    "hoch52": 18.004,
    "tief52": 12.844,
    "ma200": 16.208,
@@ -7628,12 +7617,12 @@
     "zahlen": "2027-02-24"
    },
    "depot": {
-    "wert": 575.3416,
+    "wert": 576.3813,
     "gew": 0.164,
-    "erg": 9.863,
+    "erg": 10.06,
     "stueck": 37.0,
     "einstand": 523.69,
-    "div_eur": 70.192
+    "div_eur": 70.319
    },
    "p1w": 2.16
   },
@@ -7652,8 +7641,8 @@
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 55.37,
-   "fx": 0.9407,
+   "keur": 55.47,
+   "fx": 0.9424,
    "hoch52": 87.59,
    "tief52": 57.61,
    "ma200": 71.006,
@@ -7667,9 +7656,9 @@
     "zahlen": "2027-02-03"
    },
    "depot": {
-    "wert": 442.9568,
-    "gew": 0.127,
-    "erg": -10.1,
+    "wert": 443.7573,
+    "gew": 0.126,
+    "erg": -9.941,
     "stueck": 8.0,
     "einstand": 492.74
    },
@@ -7679,22 +7668,22 @@
    "t": "UCB.BR",
    "name": "UCB S.A.",
    "wa": "EUR",
-   "kurs": 300.0,
-   "tag": -0.859,
-   "dd": -3.35,
-   "a90": 18.7,
-   "a200": 20.9,
-   "rsi": 58.2,
-   "p3m": 46.3,
-   "ytd": 26.5,
+   "kurs": 299.5,
+   "tag": -0.167,
+   "dd": -3.51,
+   "a90": 18.1,
+   "a200": 20.6,
+   "rsi": 57.5,
+   "p3m": 48.8,
+   "ytd": 26.3,
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 300.0,
+   "keur": 299.5,
    "fx": 1.0,
    "hoch52": 310.4,
    "tief52": 197.9,
-   "ma200": 248.19,
+   "ma200": 248.43,
    "sd": {
     "branche": "Biotechnology",
     "div": 0.48,
@@ -7707,14 +7696,14 @@
     "zahlen": "2027-02-25"
    },
    "depot": {
-    "wert": 4800.0,
+    "wert": 4792.0,
     "gew": 1.37,
-    "erg": 79.33,
+    "erg": 79.03,
     "stueck": 16.0,
     "einstand": 2676.6,
-    "div_eur": 23.04
+    "div_eur": 23.002
    },
-   "p1w": 3.66
+   "p1w": 1.94
   },
   {
    "t": "UNH",
@@ -7734,8 +7723,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 332.87,
-   "fx": 0.9407,
+   "keur": 333.47,
+   "fx": 0.9424,
    "hoch52": 430.9,
    "tief52": 254.33,
    "ma200": 372.37,
@@ -7751,12 +7740,12 @@
     "zahlen": "2027-01-15"
    },
    "depot": {
-    "wert": 1664.334,
+    "wert": 1667.341,
     "gew": 0.475,
-    "erg": 26.98,
+    "erg": 27.21,
     "stueck": 5.0,
     "einstand": 1310.75,
-    "div_eur": 43.439
+    "div_eur": 43.518
    },
    "p1w": 1.47
   },
@@ -7778,8 +7767,8 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 522.1,
-   "fx": 0.9407,
+   "keur": 523.04,
+   "fx": 0.9424,
    "hoch52": 608.49,
    "tief52": 464.93,
    "ma200": 547.83,
@@ -7793,9 +7782,9 @@
     "zahlen": "2027-02-24"
    },
    "depot": {
-    "wert": 3654.686,
+    "wert": 3661.29,
     "gew": 1.04,
-    "erg": 91.56,
+    "erg": 91.9,
     "stueck": 7.0,
     "einstand": 1907.9
    },
@@ -7805,24 +7794,24 @@
    "t": "VAR.OL",
    "name": "Vår Energi",
    "wa": "NOK",
-   "kurs": 45.87,
-   "tag": 1.87,
-   "dd": -20.2,
-   "a90": -6.61,
-   "a200": 0.391,
-   "rsi": 54.1,
-   "p3m": -7.78,
-   "ytd": 55.8,
+   "kurs": 45.73,
+   "tag": -0.305,
+   "dd": -20.4,
+   "a90": -6.85,
+   "a200": 0.00161,
+   "rsi": 53.4,
+   "p3m": -7.48,
+   "ytd": 55.3,
    "listen": [
     "google_beobachtungsliste"
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 4.3182,
-   "fx": 0.0941389,
+   "keur": 4.3005,
+   "fx": 0.0940406,
    "hoch52": 57.483,
    "tief52": 28.352,
-   "ma200": 45.691,
+   "ma200": 45.729,
    "sd": {
     "branche": "Oil & Gas E&P",
     "div": 12.15,
@@ -7835,14 +7824,14 @@
     "zahlen": "2027-02-09"
    },
    "depot": {
-    "wert": 3532.248,
-    "gew": 1.01,
-    "erg": 39.3,
+    "wert": 3517.791,
+    "gew": 1.0,
+    "erg": 38.73,
     "stueck": 818.0,
     "einstand": 2535.66,
-    "div_eur": 429.17
+    "div_eur": 427.41
    },
-   "p1w": 6.06
+   "p1w": 3.81
   },
   {
    "t": "VRTX",
@@ -7863,24 +7852,24 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 491.27,
-   "fx": 0.9407,
+   "keur": 492.16,
+   "fx": 0.9424,
    "hoch52": 564.12,
    "tief52": 423.24,
    "ma200": 491.77,
    "sd": {
-    "sektor": "Gesundheit",
     "branche": "Biotechnology",
-    "land": "United States",
     "div": 0.0,
     "kgv": 33.98,
     "kgv_fwd": 26.22,
+    "land": "United States",
+    "sektor": "Gesundheit",
     "zahlen": "2027-02-11"
    },
    "depot": {
-    "wert": 5696.781,
+    "wert": 5707.076,
     "gew": 1.63,
-    "erg": 24.97,
+    "erg": 25.2,
     "stueck": 11.596,
     "einstand": 4558.49
    },
@@ -7890,8 +7879,8 @@
     "l2": 385.0,
     "liste": "2025",
     "ziel": 550.0,
-    "keur": 491.27,
-    "abst": 17.0,
+    "keur": 492.16,
+    "abst": 17.2,
     "split": false
    }
   },
@@ -7910,29 +7899,29 @@
    "listen": [],
    "gruppe": null,
    "aus": false,
-   "keur": 228.99,
-   "fx": 0.9407,
+   "keur": 229.4,
+   "fx": 0.9424,
    "hoch52": 246.32,
    "tief52": 201.11,
    "ma200": 225.25,
    "sd": {
-    "sektor": "Industrie",
     "branche": "Waste Management",
-    "land": "United States",
     "div": 1.56,
     "div5j": 1.5,
+    "exdiv": "2026-12-04",
     "kgv": 31.94,
     "kgv_fwd": 27.22,
-    "zahlen": "2027-02-03",
-    "exdiv": "2026-12-04"
+    "land": "United States",
+    "sektor": "Industrie",
+    "zahlen": "2027-02-03"
    },
    "depot": {
-    "wert": 457.9704,
+    "wert": 458.798,
     "gew": 0.131,
-    "erg": 30.98,
+    "erg": 31.22,
     "stueck": 2.0,
     "einstand": 349.64,
-    "div_eur": 7.1443
+    "div_eur": 7.1572
    },
    "p1w": 3.4
   },
@@ -7954,23 +7943,23 @@
    ],
    "gruppe": null,
    "aus": false,
-   "keur": 276.29,
-   "fx": 0.9407,
+   "keur": 276.79,
+   "fx": 0.9424,
    "hoch52": 302.75,
    "tief52": 118.05,
    "ma200": 180.21,
    "sd": {
-    "sektor": "Technologie",
     "branche": "Software - Infrastructure",
-    "land": "United States",
     "div": 0.0,
     "kgv_fwd": 51.63,
+    "land": "United States",
+    "sektor": "Technologie",
     "zahlen": "2027-02-25"
    },
    "depot": {
-    "wert": 4565.466,
+    "wert": 4573.716,
     "gew": 1.3,
-    "erg": 69.48,
+    "erg": 69.79,
     "stueck": 16.524,
     "einstand": 2693.73
    },
@@ -7980,8 +7969,8 @@
     "l2": 151.0,
     "liste": "2025",
     "ziel": 250.0,
-    "keur": 276.29,
-    "abst": 61.6,
+    "keur": 276.79,
+    "abst": 61.9,
     "split": false
    }
   },
@@ -7989,14 +7978,14 @@
    "t": "AI.PA",
    "name": "Air Liquide",
    "wa": null,
-   "kurs": 186.44,
-   "tag": -0.0536,
-   "dd": -4.39,
-   "a90": 4.45,
-   "a200": 8.46,
-   "rsi": 50.5,
-   "p3m": 9.11,
-   "ytd": 30.7,
+   "kurs": 186.98,
+   "tag": 0.29,
+   "dd": -4.11,
+   "a90": 4.62,
+   "a200": 8.66,
+   "rsi": 52.3,
+   "p3m": 12.3,
+   "ytd": 31.1,
    "listen": [
     "abstauber_europa"
    ],
@@ -8004,15 +7993,15 @@
    "aus": false,
    "hoch52": 195.0,
    "tief52": 138.56,
-   "ma200": 171.89,
-   "p1w": 2.29,
+   "ma200": 172.08,
+   "p1w": 1.59,
    "ab": {
     "l1": 152.73,
     "l2": 140.0,
     "liste": "2025",
     "ziel": 200.0,
-    "keur": 186.44,
-    "abst": 22.1,
+    "keur": 186.98,
+    "abst": 22.4,
     "split": true
    }
   },
@@ -8020,14 +8009,14 @@
    "t": "NDA.DE",
    "name": "Aurubis",
    "wa": null,
-   "kurs": 120.3,
-   "tag": 0.417,
-   "dd": -45.1,
-   "a90": -17.0,
-   "a200": -27.5,
-   "rsi": 45.5,
-   "p3m": -25.8,
-   "ytd": -2.18,
+   "kurs": 121.3,
+   "tag": 0.831,
+   "dd": -44.7,
+   "a90": -16.0,
+   "a200": -26.8,
+   "rsi": 47.7,
+   "p3m": -24.6,
+   "ytd": -1.36,
    "listen": [
     "abstauber_europa"
    ],
@@ -8035,15 +8024,15 @@
    "aus": false,
    "hoch52": 219.2,
    "tief52": 107.1,
-   "ma200": 165.84,
-   "p1w": 1.18,
+   "ma200": 165.63,
+   "p1w": 0.248,
    "ab": {
     "l1": 76.0,
     "l2": 65.0,
     "liste": "2025",
     "ziel": 110.0,
-    "keur": 120.3,
-    "abst": 58.3,
+    "keur": 121.3,
+    "abst": 59.6,
     "split": false
    }
   },
@@ -8051,30 +8040,30 @@
    "t": "CS.PA",
    "name": "Axa",
    "wa": null,
-   "kurs": 49.04,
-   "tag": 0.286,
+   "kurs": 49.17,
+   "tag": 0.265,
    "dd": 0.0,
-   "a90": 10.1,
-   "a200": 14.6,
-   "rsi": 71.2,
-   "p3m": 15.3,
-   "ytd": 26.9,
+   "a90": 10.2,
+   "a200": 14.8,
+   "rsi": 71.9,
+   "p3m": 17.4,
+   "ytd": 27.2,
    "listen": [
     "abstauber_europa"
    ],
    "gruppe": null,
    "aus": false,
-   "hoch52": 49.04,
+   "hoch52": 49.17,
    "tief52": 35.342,
-   "ma200": 42.774,
-   "p1w": 3.9,
+   "ma200": 42.839,
+   "p1w": 2.35,
    "ab": {
     "l1": 37.5,
     "l2": 34.0,
     "liste": "2025",
     "ziel": 50.0,
-    "keur": 49.04,
-    "abst": 30.8,
+    "keur": 49.17,
+    "abst": 31.1,
     "split": false
    }
   },
@@ -8082,31 +8071,31 @@
    "t": "BMW.DE",
    "name": "BMW",
    "wa": null,
-   "kurs": 62.42,
-   "tag": 0.775,
-   "dd": -29.5,
-   "a90": 7.43,
-   "a200": -1.5,
-   "rsi": 65.2,
-   "p3m": 14.5,
-   "ytd": -29.1,
+   "kurs": 63.02,
+   "tag": 0.961,
+   "dd": -28.4,
+   "a90": 8.36,
+   "a200": -0.463,
+   "rsi": 66.9,
+   "p3m": 13.9,
+   "ytd": -28.4,
    "listen": [
     "abstauber_europa",
     "schnaeppchen_2027"
    ],
    "gruppe": null,
    "aus": false,
-   "hoch52": 88.516,
+   "hoch52": 87.986,
    "tief52": 52.18,
-   "ma200": 63.372,
-   "p1w": 6.63,
+   "ma200": 63.313,
+   "p1w": 5.03,
    "ab": {
     "l1": 53.0,
     "l2": null,
     "liste": "2027",
     "ziel": 100.0,
-    "keur": 62.42,
-    "abst": 17.8,
+    "keur": 63.02,
+    "abst": 18.9,
     "split": false
    }
   },
@@ -8114,14 +8103,14 @@
    "t": "BNP.PA",
    "name": "BNP Paribas",
    "wa": null,
-   "kurs": 97.13,
-   "tag": 0.695,
+   "kurs": 97.17,
+   "tag": 0.0412,
    "dd": -11.0,
-   "a90": 3.71,
-   "a200": 4.17,
-   "rsi": 64.6,
-   "p3m": 2.24,
-   "ytd": 27.9,
+   "a90": 3.8,
+   "a200": 4.11,
+   "rsi": 64.7,
+   "p3m": 6.15,
+   "ytd": 28.0,
    "listen": [
     "abstauber_europa"
    ],
@@ -8129,15 +8118,15 @@
    "aus": false,
    "hoch52": 109.16,
    "tief52": 74.91,
-   "ma200": 93.241,
-   "p1w": 4.14,
+   "ma200": 93.33,
+   "p1w": 3.38,
    "ab": {
     "l1": 68.0,
     "l2": 62.0,
     "liste": "2025",
     "ziel": 90.0,
-    "keur": 97.13,
-    "abst": 42.8,
+    "keur": 97.17,
+    "abst": 42.9,
     "split": false
    }
   },
@@ -8146,12 +8135,12 @@
    "name": "Carl Zeiss Meditec",
    "wa": null,
    "kurs": 34.3,
-   "tag": 1.12,
+   "tag": 0.0,
    "dd": -17.7,
-   "a90": 5.46,
-   "a200": 15.9,
+   "a90": 5.39,
+   "a200": 15.7,
    "rsi": 65.3,
-   "p3m": 8.54,
+   "p3m": 9.65,
    "ytd": -12.3,
    "listen": [
     "abstauber_europa"
@@ -8160,8 +8149,8 @@
    "aus": false,
    "hoch52": 41.702,
    "tief52": 22.905,
-   "ma200": 29.599,
-   "p1w": 2.27,
+   "ma200": 29.656,
+   "p1w": 2.33,
    "ab": {
     "l1": 48.0,
     "l2": 43.0,
@@ -8176,14 +8165,14 @@
    "t": "BN.PA",
    "name": "Danone",
    "wa": null,
-   "kurs": 66.14,
-   "tag": -1.52,
-   "dd": -11.8,
-   "a90": 2.71,
-   "a200": 0.657,
-   "rsi": 44.5,
-   "p3m": 12.7,
-   "ytd": -10.9,
+   "kurs": 66.28,
+   "tag": 0.212,
+   "dd": -11.6,
+   "a90": 2.91,
+   "a200": 0.876,
+   "rsi": 45.5,
+   "p3m": 15.1,
+   "ytd": -10.7,
    "listen": [
     "abstauber_europa"
    ],
@@ -8191,15 +8180,15 @@
    "aus": false,
    "hoch52": 74.965,
    "tief52": 57.58,
-   "ma200": 65.708,
-   "p1w": 0.364,
+   "ma200": 65.704,
+   "p1w": 0.0906,
    "ab": {
     "l1": 68.0,
     "l2": 65.0,
     "liste": "2025",
     "ziel": 90.0,
-    "keur": 66.14,
-    "abst": -2.74,
+    "keur": 66.28,
+    "abst": -2.53,
     "split": false
    }
   },
@@ -8207,14 +8196,14 @@
    "t": "DB1.DE",
    "name": "Deutsche Börse",
    "wa": null,
-   "kurs": 327.5,
-   "tag": 0.153,
-   "dd": -0.878,
-   "a90": 7.8,
-   "a200": 18.6,
-   "rsi": 61.1,
-   "p3m": 14.1,
-   "ytd": 49.0,
+   "kurs": 326.8,
+   "tag": -0.214,
+   "dd": -1.09,
+   "a90": 7.41,
+   "a200": 18.2,
+   "rsi": 60.2,
+   "p3m": 14.2,
+   "ytd": 48.6,
    "listen": [
     "abstauber_europa"
    ],
@@ -8222,15 +8211,15 @@
    "aus": false,
    "hoch52": 330.4,
    "tief52": 199.82,
-   "ma200": 276.11,
-   "p1w": 4.83,
+   "ma200": 276.52,
+   "p1w": 4.14,
    "ab": {
     "l1": 262.0,
     "l2": 242.0,
     "liste": "2025",
     "ziel": 320.0,
-    "keur": 327.5,
-    "abst": 25.0,
+    "keur": 326.8,
+    "abst": 24.7,
     "split": false
    }
   },
@@ -8238,14 +8227,14 @@
    "t": "DHL.DE",
    "name": "Deutsche Post (DHL)",
    "wa": null,
-   "kurs": 59.0,
-   "tag": -0.237,
-   "dd": -3.28,
-   "a90": 2.58,
-   "a200": 9.55,
-   "rsi": 54.6,
-   "p3m": 3.58,
-   "ytd": 31.7,
+   "kurs": 59.36,
+   "tag": 0.61,
+   "dd": -2.69,
+   "a90": 3.15,
+   "a200": 10.1,
+   "rsi": 56.4,
+   "p3m": 4.14,
+   "ytd": 32.5,
    "listen": [
     "abstauber_europa"
    ],
@@ -8253,15 +8242,15 @@
    "aus": false,
    "hoch52": 61.0,
    "tief52": 42.126,
-   "ma200": 53.857,
-   "p1w": 3.62,
+   "ma200": 53.936,
+   "p1w": 4.1,
    "ab": {
     "l1": 36.0,
     "l2": 33.0,
     "liste": "2025",
     "ziel": 50.0,
-    "keur": 59.0,
-    "abst": 63.9,
+    "keur": 59.36,
+    "abst": 64.9,
     "split": false
    }
   },
@@ -8269,14 +8258,14 @@
    "t": "DTE.DE",
    "name": "Deutsche Telekom",
    "wa": null,
-   "kurs": 29.34,
-   "tag": 0.342,
-   "dd": -11.1,
-   "a90": 8.57,
-   "a200": 6.27,
-   "rsi": 74.7,
-   "p3m": 11.1,
-   "ytd": 9.51,
+   "kurs": 29.42,
+   "tag": 0.273,
+   "dd": -10.9,
+   "a90": 8.85,
+   "a200": 6.6,
+   "rsi": 75.3,
+   "p3m": 12.7,
+   "ytd": 9.81,
    "listen": [
     "abstauber_europa",
     "schnaeppchen_2027"
@@ -8285,15 +8274,15 @@
    "aus": false,
    "hoch52": 33.019,
    "tief52": 23.85,
-   "ma200": 27.609,
-   "p1w": 4.97,
+   "ma200": 27.598,
+   "p1w": 3.34,
    "ab": {
     "l1": 24.0,
     "l2": null,
     "liste": "2027",
     "ziel": 35.0,
-    "keur": 29.34,
-    "abst": 22.3,
+    "keur": 29.42,
+    "abst": 22.6,
     "split": false
    }
   },
@@ -8301,13 +8290,13 @@
    "t": "EOAN.DE",
    "name": "E.ON",
    "wa": null,
-   "kurs": 19.37,
-   "tag": -0.0516,
-   "dd": -1.69,
-   "a90": 6.3,
-   "a200": 5.44,
-   "rsi": 58.9,
-   "p3m": 14.6,
+   "kurs": 19.38,
+   "tag": 0.0516,
+   "dd": -1.64,
+   "a90": 6.23,
+   "a200": 5.49,
+   "rsi": 59.1,
+   "p3m": 14.9,
    "ytd": 23.8,
    "listen": [
     "abstauber_europa"
@@ -8315,16 +8304,16 @@
    "gruppe": null,
    "aus": false,
    "hoch52": 19.703,
-   "tief52": 15.864,
-   "ma200": 18.371,
-   "p1w": 2.87,
+   "tief52": 15.971,
+   "ma200": 18.372,
+   "p1w": 3.11,
    "ab": {
     "l1": 13.0,
     "l2": 12.0,
     "liste": "2025",
     "ziel": 17.0,
-    "keur": 19.37,
-    "abst": 49.0,
+    "keur": 19.38,
+    "abst": 49.1,
     "split": false
    }
   },
@@ -8332,14 +8321,14 @@
    "t": "ENEL.MI",
    "name": "Enel",
    "wa": null,
-   "kurs": 10.058,
-   "tag": -0.573,
-   "dd": -0.573,
-   "a90": 7.34,
-   "a200": 6.05,
-   "rsi": 60.3,
-   "p3m": 14.6,
-   "ytd": 19.2,
+   "kurs": 10.052,
+   "tag": -0.0596,
+   "dd": -0.633,
+   "a90": 7.21,
+   "a200": 5.95,
+   "rsi": 59.9,
+   "p3m": 14.9,
+   "ytd": 19.1,
    "listen": [
     "abstauber_europa"
    ],
@@ -8347,15 +8336,15 @@
    "aus": false,
    "hoch52": 10.116,
    "tief52": 8.612,
-   "ma200": 9.4839,
-   "p1w": 2.18,
+   "ma200": 9.4875,
+   "p1w": 1.15,
    "ab": {
     "l1": 7.1,
     "l2": 6.5,
     "liste": "2025",
     "ziel": 9.0,
-    "keur": 10.058,
-    "abst": 41.7,
+    "keur": 10.052,
+    "abst": 41.6,
     "split": false
    }
   },
@@ -8364,12 +8353,12 @@
    "name": "Fresenius",
    "wa": null,
    "kurs": 52.01,
-   "tag": -0.535,
+   "tag": 0.0,
    "dd": -3.43,
-   "a90": 8.09,
-   "a200": 17.0,
+   "a90": 7.94,
+   "a200": 16.9,
    "rsi": 54.5,
-   "p3m": 17.7,
+   "p3m": 16.2,
    "ytd": 9.14,
    "listen": [
     "abstauber_europa"
@@ -8378,8 +8367,8 @@
    "aus": false,
    "hoch52": 53.86,
    "tief52": 35.45,
-   "ma200": 44.462,
-   "p1w": 3.81,
+   "ma200": 44.498,
+   "p1w": 3.44,
    "ab": {
     "l1": 29.8,
     "l2": 27.8,
@@ -8394,14 +8383,14 @@
    "t": "FPE3.DE",
    "name": "Fuchs Petrolub",
    "wa": null,
-   "kurs": 43.72,
-   "tag": 0.923,
-   "dd": -5.24,
-   "a90": 1.49,
-   "a200": 8.19,
-   "rsi": 56.5,
-   "p3m": 1.82,
-   "ytd": 18.3,
+   "kurs": 43.88,
+   "tag": 0.366,
+   "dd": -4.9,
+   "a90": 1.76,
+   "a200": 8.45,
+   "rsi": 58.1,
+   "p3m": 1.86,
+   "ytd": 18.7,
    "listen": [
     "abstauber_europa"
    ],
@@ -8409,15 +8398,15 @@
    "aus": false,
    "hoch52": 46.14,
    "tief52": 31.632,
-   "ma200": 40.409,
-   "p1w": 3.6,
+   "ma200": 40.46,
+   "p1w": 3.59,
    "ab": {
     "l1": 40.5,
     "l2": 36.0,
     "liste": "2025",
     "ziel": 50.0,
-    "keur": 43.72,
-    "abst": 7.95,
+    "keur": 43.88,
+    "abst": 8.35,
     "split": false
    }
   },
@@ -8425,14 +8414,14 @@
    "t": "GXI.DE",
    "name": "Gerresheimer",
    "wa": null,
-   "kurs": 38.76,
-   "tag": -0.768,
-   "dd": -0.768,
-   "a90": 25.2,
-   "a200": 39.7,
-   "rsi": 68.2,
-   "p3m": 41.3,
-   "ytd": 40.5,
+   "kurs": 38.84,
+   "tag": 0.206,
+   "dd": -0.563,
+   "a90": 25.0,
+   "a200": 39.5,
+   "rsi": 68.5,
+   "p3m": 34.2,
+   "ytd": 40.8,
    "listen": [
     "abstauber_europa"
    ],
@@ -8440,15 +8429,15 @@
    "aus": false,
    "hoch52": 39.06,
    "tief52": 15.7,
-   "ma200": 27.74,
-   "p1w": 2.76,
+   "ma200": 27.846,
+   "p1w": 3.57,
    "ab": {
     "l1": 61.0,
     "l2": 51.0,
     "liste": "2025",
     "ziel": 100.0,
-    "keur": 38.76,
-    "abst": -36.5,
+    "keur": 38.84,
+    "abst": -36.3,
     "split": false
    }
   },
@@ -8456,14 +8445,14 @@
    "t": "HNR1.DE",
    "name": "Hannover Rück",
    "wa": null,
-   "kurs": 301.8,
+   "kurs": 302.0,
    "tag": 0.0663,
-   "dd": -1.5,
-   "a90": 9.02,
+   "dd": -1.44,
+   "a90": 8.87,
    "a200": 16.0,
-   "rsi": 61.8,
-   "p3m": 17.8,
-   "ytd": 19.1,
+   "rsi": 62.0,
+   "p3m": 19.7,
+   "ytd": 19.2,
    "listen": [
     "abstauber_europa"
    ],
@@ -8471,15 +8460,15 @@
    "aus": false,
    "hoch52": 306.4,
    "tief52": 223.15,
-   "ma200": 260.13,
-   "p1w": 3.64,
+   "ma200": 260.37,
+   "p1w": 3.28,
    "ab": {
     "l1": 262.0,
     "l2": 225.0,
     "liste": "2025",
     "ziel": 310.0,
-    "keur": 301.8,
-    "abst": 15.2,
+    "keur": 302.0,
+    "abst": 15.3,
     "split": false
    }
   },
@@ -8487,13 +8476,13 @@
    "t": "HEI.DE",
    "name": "Heidelberg Materials",
    "wa": null,
-   "kurs": 170.75,
-   "tag": -0.524,
+   "kurs": 170.7,
+   "tag": -0.0293,
    "dd": -27.1,
-   "a90": 5.17,
-   "a200": 0.801,
-   "rsi": 45.3,
-   "p3m": 18.2,
+   "a90": 5.06,
+   "a200": 0.766,
+   "rsi": 45.2,
+   "p3m": 20.4,
    "ytd": -21.9,
    "listen": [
     "abstauber_europa"
@@ -8502,15 +8491,15 @@
    "aus": false,
    "hoch52": 234.32,
    "tief52": 139.8,
-   "ma200": 169.39,
-   "p1w": 4.5,
+   "ma200": 169.4,
+   "p1w": 3.05,
    "ab": {
     "l1": 151.0,
     "l2": 138.0,
     "liste": "2025",
     "ziel": 200.0,
-    "keur": 170.75,
-    "abst": 13.1,
+    "keur": 170.7,
+    "abst": 13.0,
     "split": false
    }
   },
@@ -8518,14 +8507,14 @@
    "t": "HEN3.DE",
    "name": "Henkel Vz.",
    "wa": null,
-   "kurs": 86.12,
-   "tag": -1.06,
-   "dd": -3.99,
-   "a90": 7.01,
-   "a200": 15.9,
-   "rsi": 46.9,
-   "p3m": 16.7,
-   "ytd": 27.9,
+   "kurs": 86.76,
+   "tag": 0.743,
+   "dd": -3.28,
+   "a90": 7.65,
+   "a200": 16.6,
+   "rsi": 51.4,
+   "p3m": 18.8,
+   "ytd": 28.9,
    "listen": [
     "abstauber_europa"
    ],
@@ -8533,15 +8522,15 @@
    "aus": false,
    "hoch52": 89.7,
    "tief52": 61.5,
-   "ma200": 74.31,
-   "p1w": 0.514,
+   "ma200": 74.411,
+   "p1w": 1.26,
    "ab": {
     "l1": 71.0,
     "l2": 66.0,
     "liste": "2025",
     "ziel": 100.0,
-    "keur": 86.12,
-    "abst": 21.3,
+    "keur": 86.76,
+    "abst": 22.2,
     "split": false
    }
   },
@@ -8549,14 +8538,14 @@
    "t": "HOT.DE",
    "name": "Hochtief",
    "wa": null,
-   "kurs": 357.8,
-   "tag": -0.334,
-   "dd": -34.8,
-   "a90": -5.56,
-   "a200": -15.8,
-   "rsi": 52.6,
-   "p3m": -9.05,
-   "ytd": 7.76,
+   "kurs": 356.2,
+   "tag": -0.447,
+   "dd": -35.1,
+   "a90": -5.79,
+   "a200": -16.1,
+   "rsi": 51.5,
+   "p3m": -8.05,
+   "ytd": 7.27,
    "listen": [
     "abstauber_europa"
    ],
@@ -8564,15 +8553,15 @@
    "aus": false,
    "hoch52": 549.0,
    "tief52": 325.6,
-   "ma200": 424.81,
-   "p1w": 3.05,
+   "ma200": 424.57,
+   "p1w": 1.19,
    "ab": {
     "l1": 142.0,
     "l2": 125.0,
     "liste": "2025",
     "ziel": 180.0,
-    "keur": 357.8,
-    "abst": 152.0,
+    "keur": 356.2,
+    "abst": 151.0,
     "split": false
    }
   },
@@ -8581,12 +8570,12 @@
    "name": "Hugo Boss",
    "wa": null,
    "kurs": 37.75,
-   "tag": -0.0265,
+   "tag": 0.0,
    "dd": -5.06,
-   "a90": -1.15,
-   "a200": 0.339,
+   "a90": -1.14,
+   "a200": 0.329,
    "rsi": 41.3,
-   "p3m": -1.05,
+   "p3m": -0.788,
    "ytd": 4.54,
    "listen": [
     "abstauber_europa"
@@ -8595,8 +8584,8 @@
    "aus": false,
    "hoch52": 39.76,
    "tief52": 34.152,
-   "ma200": 37.622,
-   "p1w": -0.159,
+   "ma200": 37.626,
+   "p1w": -0.132,
    "ab": {
     "l1": 32.0,
     "l2": 30.0,
@@ -8611,14 +8600,14 @@
    "t": "IBE.MC",
    "name": "Iberdrola",
    "wa": null,
-   "kurs": 23.85,
-   "tag": -0.376,
-   "dd": -0.376,
-   "a90": 9.1,
-   "a200": 14.4,
-   "rsi": 61.9,
-   "p3m": 15.7,
-   "ytd": 33.6,
+   "kurs": 23.84,
+   "tag": -0.0419,
+   "dd": -0.418,
+   "a90": 8.85,
+   "a200": 14.2,
+   "rsi": 61.6,
+   "p3m": 15.0,
+   "ytd": 33.5,
    "listen": [
     "abstauber_europa"
    ],
@@ -8626,15 +8615,15 @@
    "aus": false,
    "hoch52": 23.94,
    "tief52": 17.887,
-   "ma200": 20.844,
-   "p1w": 1.62,
+   "ma200": 20.867,
+   "p1w": 0.506,
    "ab": {
     "l1": 14.5,
     "l2": 13.0,
     "liste": "2025",
     "ziel": 18.0,
-    "keur": 23.85,
-    "abst": 64.5,
+    "keur": 23.84,
+    "abst": 64.4,
     "split": false
    }
   },
@@ -8642,14 +8631,14 @@
    "t": "ITX.MC",
    "name": "Inditex",
    "wa": null,
-   "kurs": 59.82,
-   "tag": 0.0,
-   "dd": -0.796,
-   "a90": 6.11,
-   "a200": 9.83,
-   "rsi": 59.6,
-   "p3m": 12.7,
-   "ytd": 9.68,
+   "kurs": 60.02,
+   "tag": 0.334,
+   "dd": -0.464,
+   "a90": 6.41,
+   "a200": 10.1,
+   "rsi": 61.1,
+   "p3m": 14.9,
+   "ytd": 10.0,
    "listen": [
     "abstauber_europa"
    ],
@@ -8657,15 +8646,15 @@
    "aus": false,
    "hoch52": 60.3,
    "tief52": 47.667,
-   "ma200": 54.468,
-   "p1w": 1.49,
+   "ma200": 54.522,
+   "p1w": 1.28,
    "ab": {
     "l1": 42.0,
     "l2": 38.0,
     "liste": "2025",
     "ziel": 55.0,
-    "keur": 59.82,
-    "abst": 42.4,
+    "keur": 60.02,
+    "abst": 42.9,
     "split": false
    }
   },
@@ -8673,14 +8662,14 @@
    "t": "IFX.DE",
    "name": "Infineon",
    "wa": null,
-   "kurs": 49.315,
-   "tag": 0.438,
-   "dd": -44.0,
-   "a90": -5.68,
-   "a200": -15.1,
-   "rsi": 56.0,
-   "p3m": -16.8,
-   "ytd": 31.7,
+   "kurs": 48.975,
+   "tag": -0.689,
+   "dd": -44.3,
+   "a90": -6.23,
+   "a200": -15.8,
+   "rsi": 54.6,
+   "p3m": -17.7,
+   "ytd": 30.8,
    "listen": [
     "abstauber_europa"
    ],
@@ -8688,15 +8677,15 @@
    "aus": false,
    "hoch52": 88.0,
    "tief52": 37.095,
-   "ma200": 58.093,
-   "p1w": -1.37,
+   "ma200": 58.138,
+   "p1w": -1.65,
    "ab": {
     "l1": 27.0,
     "l2": 25.0,
     "liste": "2025",
     "ziel": 40.0,
-    "keur": 49.315,
-    "abst": 82.6,
+    "keur": 48.975,
+    "abst": 81.4,
     "split": false
    }
   },
@@ -8704,14 +8693,14 @@
    "t": "JUN3.DE",
    "name": "Jungheinrich Vz.",
    "wa": null,
-   "kurs": 20.86,
-   "tag": 1.36,
-   "dd": -44.7,
-   "a90": -7.48,
-   "a200": -13.0,
-   "rsi": 54.4,
-   "p3m": -12.6,
-   "ytd": -40.4,
+   "kurs": 20.9,
+   "tag": 0.192,
+   "dd": -44.6,
+   "a90": -7.14,
+   "a200": -12.6,
+   "rsi": 54.9,
+   "p3m": -12.3,
+   "ytd": -40.3,
    "listen": [
     "abstauber_europa"
    ],
@@ -8719,15 +8708,15 @@
    "aus": false,
    "hoch52": 37.713,
    "tief52": 19.36,
-   "ma200": 23.963,
-   "p1w": 6.21,
+   "ma200": 23.922,
+   "p1w": 2.55,
    "ab": {
     "l1": 28.0,
     "l2": 26.0,
     "liste": "2025",
     "ziel": 40.0,
-    "keur": 20.86,
-    "abst": -25.5,
+    "keur": 20.9,
+    "abst": -25.4,
     "split": false
    }
   },
@@ -8735,14 +8724,14 @@
    "t": "KER.PA",
    "name": "Kering",
    "wa": null,
-   "kurs": 150.18,
-   "tag": -1.12,
-   "dd": -52.0,
-   "a90": -24.8,
-   "a200": -34.5,
-   "rsi": 27.3,
-   "p3m": -32.8,
-   "ytd": -49.3,
+   "kurs": 146.46,
+   "tag": -2.48,
+   "dd": -53.2,
+   "a90": -26.3,
+   "a200": -36.0,
+   "rsi": 24.4,
+   "p3m": -32.6,
+   "ytd": -50.6,
    "listen": [
     "abstauber_europa",
     "schnaeppchen_2027"
@@ -8750,16 +8739,16 @@
    "gruppe": null,
    "aus": false,
    "hoch52": 312.63,
-   "tief52": 149.96,
-   "ma200": 229.42,
-   "p1w": -2.73,
+   "tief52": 146.46,
+   "ma200": 229.0,
+   "p1w": -2.55,
    "ab": {
     "l1": 165.0,
     "l2": null,
     "liste": "2027",
     "ziel": 350.0,
-    "keur": 150.18,
-    "abst": -8.98,
+    "keur": 146.46,
+    "abst": -11.2,
     "split": false
    }
   },
@@ -8767,14 +8756,14 @@
    "t": "SDF.DE",
    "name": "K+S",
    "wa": null,
-   "kurs": 12.9,
-   "tag": 1.9,
-   "dd": -29.0,
-   "a90": -8.35,
-   "a200": -10.6,
-   "rsi": 58.1,
-   "p3m": -15.0,
-   "ytd": 4.34,
+   "kurs": 13.04,
+   "tag": 1.09,
+   "dd": -28.3,
+   "a90": -7.12,
+   "a200": -9.49,
+   "rsi": 61.0,
+   "p3m": -14.9,
+   "ytd": 5.47,
    "listen": [
     "abstauber_europa"
    ],
@@ -8782,15 +8771,15 @@
    "aus": false,
    "hoch52": 18.177,
    "tief52": 11.85,
-   "ma200": 14.431,
-   "p1w": 1.1,
+   "ma200": 14.407,
+   "p1w": 2.84,
    "ab": {
     "l1": 11.5,
     "l2": 10.2,
     "liste": "2025",
     "ziel": 15.0,
-    "keur": 12.9,
-    "abst": 12.2,
+    "keur": 13.04,
+    "abst": 13.4,
     "split": false
    }
   },
@@ -8798,14 +8787,14 @@
    "t": "OR.PA",
    "name": "L´Oreal",
    "wa": null,
-   "kurs": 451.45,
-   "tag": -1.08,
-   "dd": -2.88,
-   "a90": 8.03,
-   "a200": 15.2,
-   "rsi": 50.4,
-   "p3m": 19.0,
-   "ytd": 25.6,
+   "kurs": 453.25,
+   "tag": 0.399,
+   "dd": -2.5,
+   "a90": 8.27,
+   "a200": 15.5,
+   "rsi": 52.4,
+   "p3m": 21.9,
+   "ytd": 26.1,
    "listen": [
     "abstauber_europa",
     "schnaeppchen_2027"
@@ -8814,15 +8803,15 @@
    "aus": false,
    "hoch52": 464.85,
    "tief52": 338.25,
-   "ma200": 391.97,
-   "p1w": 0.155,
+   "ma200": 392.54,
+   "p1w": 0.689,
    "ab": {
     "l1": 410.0,
     "l2": null,
     "liste": "2027",
     "ziel": 600.0,
-    "keur": 451.45,
-    "abst": 10.1,
+    "keur": 453.25,
+    "abst": 10.5,
     "split": false
    }
   },
@@ -8830,14 +8819,14 @@
    "t": "LXS.DE",
    "name": "Lanxess",
    "wa": null,
-   "kurs": 11.19,
-   "tag": 0.269,
-   "dd": -47.8,
-   "a90": -11.3,
-   "a200": -23.9,
-   "rsi": 44.2,
-   "p3m": -10.5,
-   "ytd": -36.1,
+   "kurs": 11.26,
+   "tag": 0.626,
+   "dd": -47.5,
+   "a90": -10.5,
+   "a200": -23.3,
+   "rsi": 45.9,
+   "p3m": -10.6,
+   "ytd": -35.7,
    "listen": [
     "abstauber_europa"
    ],
@@ -8845,15 +8834,15 @@
    "aus": false,
    "hoch52": 21.456,
    "tief52": 10.84,
-   "ma200": 14.696,
-   "p1w": 0.993,
+   "ma200": 14.686,
+   "p1w": 1.44,
    "ab": {
     "l1": 23.0,
     "l2": 21.0,
     "liste": "2025",
     "ziel": 40.0,
-    "keur": 11.19,
-    "abst": -51.3,
+    "keur": 11.26,
+    "abst": -51.0,
     "split": false
    }
   },
@@ -8861,14 +8850,14 @@
    "t": "MBG.DE",
    "name": "Mercedes",
    "wa": null,
-   "kurs": 39.71,
-   "tag": 0.71,
-   "dd": -30.8,
-   "a90": -3.47,
-   "a200": -11.5,
-   "rsi": 59.8,
-   "p3m": -2.35,
-   "ytd": -29.3,
+   "kurs": 40.0,
+   "tag": 0.73,
+   "dd": -30.3,
+   "a90": -2.63,
+   "a200": -10.7,
+   "rsi": 61.5,
+   "p3m": -1.47,
+   "ytd": -28.7,
    "listen": [
     "abstauber_europa",
     "schnaeppchen_2027"
@@ -8877,15 +8866,15 @@
    "aus": false,
    "hoch52": 57.419,
    "tief52": 36.115,
-   "ma200": 44.845,
-   "p1w": 7.72,
+   "ma200": 44.795,
+   "p1w": 5.15,
    "ab": {
     "l1": 38.0,
     "l2": null,
     "liste": "2027",
     "ziel": 70.0,
-    "keur": 39.71,
-    "abst": 4.5,
+    "keur": 40.0,
+    "abst": 5.26,
     "split": false
    }
   },
@@ -8893,14 +8882,14 @@
    "t": "P911.DE",
    "name": "Porsche AG",
    "wa": null,
-   "kurs": 47.47,
-   "tag": 0.275,
-   "dd": -2.58,
-   "a90": 6.32,
-   "a200": 8.04,
-   "rsi": 60.6,
-   "p3m": 4.79,
-   "ytd": 6.37,
+   "kurs": 47.72,
+   "tag": 0.527,
+   "dd": -2.07,
+   "a90": 6.78,
+   "a200": 8.46,
+   "rsi": 61.8,
+   "p3m": 4.88,
+   "ytd": 6.93,
    "listen": [
     "abstauber_europa",
     "schnaeppchen_2027"
@@ -8909,15 +8898,15 @@
    "aus": false,
    "hoch52": 48.727,
    "tief52": 35.52,
-   "ma200": 43.939,
-   "p1w": 5.21,
+   "ma200": 43.996,
+   "p1w": 3.47,
    "ab": {
     "l1": 41.0,
     "l2": null,
     "liste": "2027",
     "ziel": 80.0,
-    "keur": 47.47,
-    "abst": 15.8,
+    "keur": 47.72,
+    "abst": 16.4,
     "split": false
    }
   },
@@ -8925,14 +8914,14 @@
    "t": "PUM.DE",
    "name": "Puma",
    "wa": null,
-   "kurs": 18.755,
-   "tag": 0.806,
-   "dd": -37.5,
-   "a90": -19.9,
-   "a200": -24.9,
-   "rsi": 29.6,
-   "p3m": -16.8,
-   "ytd": -15.9,
+   "kurs": 18.71,
+   "tag": -0.24,
+   "dd": -37.6,
+   "a90": -19.8,
+   "a200": -25.0,
+   "rsi": 29.3,
+   "p3m": -17.9,
+   "ytd": -16.1,
    "listen": [
     "abstauber_europa"
    ],
@@ -8940,15 +8929,15 @@
    "aus": false,
    "hoch52": 30.0,
    "tief52": 18.265,
-   "ma200": 24.96,
-   "p1w": 0.16,
+   "ma200": 24.946,
+   "p1w": 2.35,
    "ab": {
     "l1": 19.0,
     "l2": 17.0,
     "liste": "2025",
     "ziel": 40.0,
-    "keur": 18.755,
-    "abst": -1.29,
+    "keur": 18.71,
+    "abst": -1.53,
     "split": false
    }
   },
@@ -8956,30 +8945,30 @@
    "t": "RWE.DE",
    "name": "RWE",
    "wa": null,
-   "kurs": 60.84,
-   "tag": -0.262,
-   "dd": -0.262,
-   "a90": 3.87,
-   "a200": 5.56,
-   "rsi": 61.0,
-   "p3m": 3.26,
-   "ytd": 37.1,
+   "kurs": 60.8,
+   "tag": -0.0657,
+   "dd": -0.328,
+   "a90": 3.73,
+   "a200": 5.46,
+   "rsi": 60.7,
+   "p3m": 2.53,
+   "ytd": 37.0,
    "listen": [
     "abstauber_europa"
    ],
    "gruppe": null,
    "aus": false,
    "hoch52": 61.0,
-   "tief52": 46.325,
-   "ma200": 57.633,
-   "p1w": 3.05,
+   "tief52": 46.943,
+   "ma200": 57.653,
+   "p1w": 2.53,
    "ab": {
     "l1": 32.0,
     "l2": 30.0,
     "liste": "2025",
     "ziel": 40.0,
-    "keur": 60.84,
-    "abst": 90.1,
+    "keur": 60.8,
+    "abst": 90.0,
     "split": false
    }
   },
@@ -8987,30 +8976,30 @@
    "t": "SAN.PA",
    "name": "Sanofi",
    "wa": null,
-   "kurs": 100.86,
-   "tag": 0.179,
+   "kurs": 101.08,
+   "tag": 0.218,
    "dd": 0.0,
-   "a90": 21.7,
+   "a90": 21.6,
    "a200": 27.8,
-   "rsi": 69.4,
-   "p3m": 38.8,
-   "ytd": 28.7,
+   "rsi": 70.0,
+   "p3m": 38.3,
+   "ytd": 29.0,
    "listen": [
     "abstauber_europa"
    ],
    "gruppe": null,
    "aus": false,
-   "hoch52": 100.86,
+   "hoch52": 101.08,
    "tief52": 69.99,
-   "ma200": 78.941,
-   "p1w": 3.32,
+   "ma200": 79.077,
+   "p1w": 1.79,
    "ab": {
     "l1": 94.0,
     "l2": 88.0,
     "liste": "2025",
     "ziel": 120.0,
-    "keur": 100.86,
-    "abst": 7.3,
+    "keur": 101.08,
+    "abst": 7.53,
     "split": false
    }
   },
@@ -9018,14 +9007,14 @@
    "t": "SIE.DE",
    "name": "Siemens",
    "wa": null,
-   "kurs": 264.7,
-   "tag": -0.0755,
-   "dd": -8.68,
-   "a90": -1.25,
-   "a200": 0.427,
-   "rsi": 53.6,
-   "p3m": -6.13,
-   "ytd": 13.0,
+   "kurs": 265.2,
+   "tag": 0.189,
+   "dd": -8.5,
+   "a90": -1.0,
+   "a200": 0.527,
+   "rsi": 54.1,
+   "p3m": -3.74,
+   "ytd": 13.3,
    "listen": [
     "abstauber_europa"
    ],
@@ -9033,15 +9022,15 @@
    "aus": false,
    "hoch52": 289.85,
    "tief52": 203.75,
-   "ma200": 263.58,
-   "p1w": 3.5,
+   "ma200": 263.81,
+   "p1w": 2.81,
    "ab": {
     "l1": 180.0,
     "l2": 160.0,
     "liste": "2025",
     "ziel": 240.0,
-    "keur": 264.7,
-    "abst": 47.1,
+    "keur": 265.2,
+    "abst": 47.3,
     "split": false
    }
   },
@@ -9049,14 +9038,14 @@
    "t": "ENR.DE",
    "name": "Siemens Energy",
    "wa": null,
-   "kurs": 140.66,
-   "tag": 2.08,
-   "dd": -25.0,
-   "a90": 4.82,
-   "a200": -5.5,
-   "rsi": 64.5,
-   "p3m": -3.54,
-   "ytd": 17.3,
+   "kurs": 139.72,
+   "tag": -0.668,
+   "dd": -25.5,
+   "a90": 4.2,
+   "a200": -6.1,
+   "rsi": 62.9,
+   "p3m": -2.02,
+   "ytd": 16.5,
    "listen": [
     "abstauber_europa"
    ],
@@ -9064,15 +9053,15 @@
    "aus": false,
    "hoch52": 187.62,
    "tief52": 112.46,
-   "ma200": 148.85,
-   "p1w": 7.34,
+   "ma200": 148.79,
+   "p1w": 4.3,
    "ab": {
     "l1": 46.0,
     "l2": 41.0,
     "liste": "2025",
     "ziel": 65.0,
-    "keur": 140.66,
-    "abst": 206.0,
+    "keur": 139.72,
+    "abst": 204.0,
     "split": false
    }
   },
@@ -9080,30 +9069,30 @@
    "t": "SHL.DE",
    "name": "Siemens Healthineers",
    "wa": null,
-   "kurs": 46.15,
-   "tag": -0.324,
-   "dd": -0.324,
-   "a90": 11.3,
-   "a200": 20.2,
-   "rsi": 69.0,
-   "p3m": 19.4,
-   "ytd": 5.21,
+   "kurs": 46.35,
+   "tag": 0.433,
+   "dd": 0.0,
+   "a90": 11.6,
+   "a200": 20.6,
+   "rsi": 70.3,
+   "p3m": 22.1,
+   "ytd": 5.66,
    "listen": [
     "abstauber_europa"
    ],
    "gruppe": null,
    "aus": false,
-   "hoch52": 46.3,
+   "hoch52": 46.35,
    "tief52": 33.4,
-   "ma200": 38.4,
-   "p1w": 4.6,
+   "ma200": 38.443,
+   "p1w": 3.0,
    "ab": {
     "l1": 45.0,
     "l2": 42.0,
     "liste": "2025",
     "ziel": 65.0,
-    "keur": 46.15,
-    "abst": 2.56,
+    "keur": 46.35,
+    "abst": 3.0,
     "split": false
    }
   },
@@ -9112,12 +9101,12 @@
    "name": "Sixt",
    "wa": null,
    "kurs": 78.2,
-   "tag": 1.23,
+   "tag": 0.0,
    "dd": -0.191,
-   "a90": 7.44,
-   "a200": 11.0,
+   "a90": 7.36,
+   "a200": 10.9,
    "rsi": 60.1,
-   "p3m": 12.4,
+   "p3m": 13.0,
    "ytd": 15.3,
    "listen": [
     "abstauber_europa"
@@ -9126,8 +9115,8 @@
    "aus": false,
    "hoch52": 78.35,
    "tief52": 57.556,
-   "ma200": 70.421,
-   "p1w": 1.36,
+   "ma200": 70.515,
+   "p1w": 0.838,
    "ab": {
     "l1": 71.0,
     "l2": 66.0,
@@ -9142,30 +9131,30 @@
    "t": "TLX.DE",
    "name": "Talanx",
    "wa": null,
-   "kurs": 142.3,
-   "tag": -0.0702,
-   "dd": -0.0702,
-   "a90": 11.0,
-   "a200": 21.0,
-   "rsi": 67.0,
-   "p3m": 18.9,
-   "ytd": 29.3,
+   "kurs": 142.7,
+   "tag": 0.281,
+   "dd": 0.0,
+   "a90": 11.1,
+   "a200": 21.1,
+   "rsi": 67.8,
+   "p3m": 21.4,
+   "ytd": 29.6,
    "listen": [
     "abstauber_europa"
    ],
    "gruppe": null,
    "aus": false,
-   "hoch52": 142.4,
+   "hoch52": 142.7,
    "tief52": 97.95,
-   "ma200": 117.64,
-   "p1w": 4.25,
+   "ma200": 117.82,
+   "p1w": 3.86,
    "ab": {
     "l1": 90.0,
     "l2": 82.0,
     "liste": "2025",
     "ziel": 120.0,
-    "keur": 142.3,
-    "abst": 58.1,
+    "keur": 142.7,
+    "abst": 58.6,
     "split": false
    }
   },
@@ -9173,14 +9162,14 @@
    "t": "TMV.DE",
    "name": "Teamviewer",
    "wa": null,
-   "kurs": 4.298,
-   "tag": 1.37,
-   "dd": -43.7,
-   "a90": -25.5,
-   "a200": -23.0,
-   "rsi": 43.3,
-   "p3m": -29.3,
-   "ytd": -29.0,
+   "kurs": 4.392,
+   "tag": 2.19,
+   "dd": -42.5,
+   "a90": -23.6,
+   "a200": -21.3,
+   "rsi": 48.1,
+   "p3m": -28.6,
+   "ytd": -27.4,
    "listen": [
     "abstauber_europa"
    ],
@@ -9188,15 +9177,15 @@
    "aus": false,
    "hoch52": 7.635,
    "tief52": 3.978,
-   "ma200": 5.5823,
-   "p1w": 5.14,
+   "ma200": 5.5821,
+   "p1w": 3.73,
    "ab": {
     "l1": 11.0,
     "l2": 10.0,
     "liste": "2025",
     "ziel": 18.0,
-    "keur": 4.298,
-    "abst": -60.9,
+    "keur": 4.392,
+    "abst": -60.1,
     "split": false
    }
   },
@@ -9205,12 +9194,12 @@
    "name": "United Internet",
    "wa": null,
    "kurs": 28.02,
-   "tag": -0.214,
+   "tag": 0.0,
    "dd": -4.48,
-   "a90": 9.68,
-   "a200": 10.0,
+   "a90": 9.52,
+   "a200": 9.95,
    "rsi": 73.7,
-   "p3m": 12.6,
+   "p3m": 14.9,
    "ytd": 3.18,
    "listen": [
     "abstauber_europa"
@@ -9219,8 +9208,8 @@
    "aus": false,
    "hoch52": 29.333,
    "tief52": 22.86,
-   "ma200": 25.472,
-   "p1w": 4.09,
+   "ma200": 25.485,
+   "p1w": 2.26,
    "ab": {
     "l1": 17.0,
     "l2": 15.5,
@@ -9235,14 +9224,14 @@
    "t": "VNA.DE",
    "name": "Vonovia",
    "wa": null,
-   "kurs": 18.005,
-   "tag": -0.194,
-   "dd": -33.5,
-   "a90": 2.68,
-   "a200": -7.55,
-   "rsi": 55.0,
-   "p3m": 3.45,
-   "ytd": -22.3,
+   "kurs": 17.945,
+   "tag": -0.333,
+   "dd": -33.7,
+   "a90": 2.46,
+   "a200": -7.74,
+   "rsi": 53.7,
+   "p3m": 5.56,
+   "ytd": -22.5,
    "listen": [
     "abstauber_europa"
    ],
@@ -9250,15 +9239,15 @@
    "aus": false,
    "hoch52": 27.081,
    "tief52": 15.975,
-   "ma200": 19.476,
-   "p1w": 1.15,
+   "ma200": 19.45,
+   "p1w": 2.81,
    "ab": {
     "l1": 25.0,
     "l2": 23.0,
     "liste": "2025",
     "ziel": 40.0,
-    "keur": 18.005,
-    "abst": -28.0,
+    "keur": 17.945,
+    "abst": -28.2,
     "split": false
    }
   },
@@ -9266,14 +9255,14 @@
    "t": "WCH.DE",
    "name": "Wacker Chemie",
    "wa": null,
-   "kurs": 76.5,
-   "tag": 0.131,
-   "dd": -27.6,
-   "a90": -8.65,
-   "a200": -13.5,
-   "rsi": 47.0,
-   "p3m": -13.1,
-   "ytd": 10.3,
+   "kurs": 76.95,
+   "tag": 0.588,
+   "dd": -27.1,
+   "a90": -7.92,
+   "a200": -13.0,
+   "rsi": 49.0,
+   "p3m": -14.5,
+   "ytd": 11.0,
    "listen": [
     "abstauber_europa"
    ],
@@ -9281,15 +9270,15 @@
    "aus": false,
    "hoch52": 105.6,
    "tief52": 65.25,
-   "ma200": 88.412,
-   "p1w": 1.86,
+   "ma200": 88.422,
+   "p1w": 1.52,
    "ab": {
     "l1": 61.0,
     "l2": 56.0,
     "liste": "2025",
     "ziel": 100.0,
-    "keur": 76.5,
-    "abst": 25.4,
+    "keur": 76.95,
+    "abst": 26.1,
     "split": false
    }
   },
@@ -9320,8 +9309,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 400.0,
-    "keur": 192.85,
-    "abst": -4.05,
+    "keur": 193.2,
+    "abst": -3.88,
     "split": false
    }
   },
@@ -9352,8 +9341,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 580.0,
-    "keur": 448.67,
-    "abst": 33.9,
+    "keur": 449.48,
+    "abst": 34.2,
     "split": false
    }
   },
@@ -9383,8 +9372,8 @@
     "l2": 201.0,
     "liste": "2025",
     "ziel": 300.0,
-    "keur": 287.72,
-    "abst": 27.9,
+    "keur": 288.24,
+    "abst": 28.1,
     "split": false
    }
   },
@@ -9415,8 +9404,8 @@
     "l2": 251.0,
     "liste": "2025",
     "ziel": 350.0,
-    "keur": 448.33,
-    "abst": 65.4,
+    "keur": 449.14,
+    "abst": 65.7,
     "split": false
    }
   },
@@ -9447,8 +9436,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 500.0,
-    "keur": 464.65,
-    "abst": 82.2,
+    "keur": 465.49,
+    "abst": 82.5,
     "split": false
    }
   },
@@ -9479,8 +9468,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 300.0,
-    "keur": 169.13,
-    "abst": 16.6,
+    "keur": 169.43,
+    "abst": 16.9,
     "split": false
    }
   },
@@ -9510,8 +9499,8 @@
     "l2": 550.0,
     "liste": "2025",
     "ziel": 1000.0,
-    "keur": 1293.7,
-    "abst": 115.0,
+    "keur": 1296.1,
+    "abst": 116.0,
     "split": false
    }
   },
@@ -9541,8 +9530,8 @@
     "l2": 401.0,
     "liste": "2025",
     "ziel": 550.0,
-    "keur": 555.84,
-    "abst": 27.8,
+    "keur": 556.85,
+    "abst": 28.0,
     "split": false
    }
   },
@@ -9573,8 +9562,8 @@
     "l2": 41.0,
     "liste": "2025",
     "ziel": 80.0,
-    "keur": 68.332,
-    "abst": 48.5,
+    "keur": 68.456,
+    "abst": 48.8,
     "split": false
    }
   },
@@ -9604,8 +9593,8 @@
     "l2": 172.0,
     "liste": "2025",
     "ziel": 300.0,
-    "keur": 262.47,
-    "abst": 30.6,
+    "keur": 262.95,
+    "abst": 30.8,
     "split": false
    }
   },
@@ -9635,8 +9624,8 @@
     "l2": 265.0,
     "liste": "2025",
     "ziel": 400.0,
-    "keur": 549.37,
-    "abst": 82.5,
+    "keur": 550.36,
+    "abst": 82.8,
     "split": false
    }
   },
@@ -9666,8 +9655,8 @@
     "l2": 46.0,
     "liste": "2025",
     "ziel": 75.0,
-    "keur": 126.95,
-    "abst": 135.0,
+    "keur": 127.18,
+    "abst": 136.0,
     "split": false
    }
   },
@@ -9697,8 +9686,8 @@
     "l2": 162.0,
     "liste": "2025",
     "ziel": 250.0,
-    "keur": 225.47,
-    "abst": 28.1,
+    "keur": 225.87,
+    "abst": 28.3,
     "split": false
    }
   },
@@ -9728,8 +9717,8 @@
     "l2": 385.0,
     "liste": "2025",
     "ziel": 520.0,
-    "keur": 598.39,
-    "abst": 41.8,
+    "keur": 599.47,
+    "abst": 42.1,
     "split": false
    }
   },
@@ -9759,8 +9748,8 @@
     "l2": 62.0,
     "liste": "2025",
     "ziel": 130.0,
-    "keur": 336.0,
-    "abst": 342.0,
+    "keur": 336.61,
+    "abst": 343.0,
     "split": false
    }
   },
@@ -9791,8 +9780,8 @@
     "l2": 451.0,
     "liste": "2025",
     "ziel": 650.0,
-    "keur": 765.37,
-    "abst": 61.1,
+    "keur": 766.76,
+    "abst": 61.4,
     "split": false
    }
   },
@@ -9822,8 +9811,8 @@
     "l2": 270.0,
     "liste": "2025",
     "ziel": 380.0,
-    "keur": 310.77,
-    "abst": 3.59,
+    "keur": 311.33,
+    "abst": 3.78,
     "split": false
    }
   },
@@ -9855,8 +9844,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 100.0,
-    "keur": 54.09,
-    "abst": 17.6,
+    "keur": 54.188,
+    "abst": 17.8,
     "split": false
    }
   },
@@ -9886,8 +9875,8 @@
     "l2": 181.0,
     "liste": "2025",
     "ziel": 250.0,
-    "keur": 292.74,
-    "abst": 50.1,
+    "keur": 293.27,
+    "abst": 50.4,
     "split": false
    }
   },
@@ -9918,8 +9907,8 @@
     "l2": 251.0,
     "liste": "2025",
     "ziel": 400.0,
-    "keur": 91.982,
-    "abst": -66.6,
+    "keur": 92.148,
+    "abst": -66.5,
     "split": false
    }
   },
@@ -9950,8 +9939,8 @@
     "l2": 65.0,
     "liste": "2025",
     "ziel": 120.0,
-    "keur": 670.11,
-    "abst": 759.0,
+    "keur": 671.32,
+    "abst": 761.0,
     "split": false
    }
   },
@@ -9981,8 +9970,8 @@
     "l2": 26.0,
     "liste": "2025",
     "ziel": 60.0,
-    "keur": 236.12,
-    "abst": 687.0,
+    "keur": 236.54,
+    "abst": 688.0,
     "split": false
    }
   },
@@ -10015,8 +10004,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 260.0,
-    "keur": 131.8,
-    "abst": -13.3,
+    "keur": 132.04,
+    "abst": -13.1,
     "split": false
    }
   },
@@ -10047,8 +10036,8 @@
     "l2": 56.0,
     "liste": "2025",
     "ziel": 100.0,
-    "keur": 53.14,
-    "abst": -11.4,
+    "keur": 53.236,
+    "abst": -11.3,
     "split": false
    }
   },
@@ -10079,8 +10068,8 @@
     "l2": 105.0,
     "liste": "2025",
     "ziel": 180.0,
-    "keur": 153.41,
-    "abst": 22.7,
+    "keur": 153.69,
+    "abst": 22.9,
     "split": false
    }
   },
@@ -10110,8 +10099,8 @@
     "l2": 62.0,
     "liste": "2025",
     "ziel": 100.0,
-    "keur": 117.22,
-    "abst": 67.5,
+    "keur": 117.43,
+    "abst": 67.8,
     "split": false
    }
   },
@@ -10142,8 +10131,8 @@
     "l2": 81.0,
     "liste": "2025",
     "ziel": 150.0,
-    "keur": 127.46,
-    "abst": 50.0,
+    "keur": 127.7,
+    "abst": 50.2,
     "split": false
    }
   },
@@ -10151,14 +10140,14 @@
    "t": "9888.HK",
    "name": "Baidu",
    "wa": null,
-   "kurs": 58.05,
-   "tag": -1.44,
-   "dd": -63.8,
-   "a90": -24.3,
-   "a200": -40.7,
-   "rsi": 33.9,
-   "p3m": -31.6,
-   "ytd": -55.8,
+   "kurs": 58.25,
+   "tag": -1.1,
+   "dd": -63.7,
+   "a90": -24.0,
+   "a200": -40.5,
+   "rsi": 34.2,
+   "p3m": -31.3,
+   "ytd": -55.6,
    "listen": [
     "schnaeppchen_2027",
     "google_beobachtungsliste"
@@ -10166,16 +10155,16 @@
    "gruppe": null,
    "aus": false,
    "hoch52": 160.35,
-   "tief52": 58.05,
-   "ma200": 97.926,
-   "p1w": -5.37,
+   "tief52": 58.25,
+   "ma200": 97.927,
+   "p1w": -5.04,
    "ab": {
     "l1": 8.1,
     "l2": null,
     "liste": "2027",
     "ziel": 16.0,
-    "keur": 6.9674,
-    "abst": -14.0,
+    "keur": 7.0027,
+    "abst": -13.5,
     "split": false
    }
   },
@@ -10183,14 +10172,14 @@
    "t": "GBF.DE",
    "name": "Bilfinger",
    "wa": null,
-   "kurs": 58.1,
-   "tag": 0.693,
+   "kurs": 58.05,
+   "tag": -0.0861,
    "dd": -53.1,
-   "a90": -5.74,
-   "a200": -24.0,
-   "rsi": 55.6,
-   "p3m": 3.38,
-   "ytd": -44.1,
+   "a90": -5.55,
+   "a200": -23.8,
+   "rsi": 55.3,
+   "p3m": 3.66,
+   "ytd": -44.2,
    "listen": [
     "schnaeppchen_2027"
    ],
@@ -10198,15 +10187,15 @@
    "aus": false,
    "hoch52": 123.87,
    "tief52": 53.2,
-   "ma200": 76.405,
-   "p1w": 4.5,
+   "ma200": 76.202,
+   "p1w": 2.38,
    "ab": {
     "l1": 55.0,
     "l2": null,
     "liste": "2027",
     "ziel": 100.0,
-    "keur": 58.1,
-    "abst": 5.64,
+    "keur": 58.05,
+    "abst": 5.55,
     "split": false
    }
   },
@@ -10238,8 +10227,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 100.0,
-    "keur": 53.112,
-    "abst": 51.7,
+    "keur": 53.208,
+    "abst": 52.0,
     "split": false
    }
   },
@@ -10269,8 +10258,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 25.0,
-    "keur": 8.4569,
-    "abst": 19.1,
+    "keur": 8.4722,
+    "abst": 19.3,
     "split": false
    }
   },
@@ -10278,14 +10267,14 @@
    "t": "NESN.SW",
    "name": "Nestlé",
    "wa": null,
-   "kurs": 86.68,
-   "tag": -0.539,
-   "dd": -1.88,
-   "a90": 5.37,
-   "a200": 7.53,
-   "rsi": 52.4,
-   "p3m": 13.7,
-   "ytd": 14.6,
+   "kurs": 86.97,
+   "tag": 0.381,
+   "dd": -1.55,
+   "a90": 5.63,
+   "a200": 7.83,
+   "rsi": 53.8,
+   "p3m": 14.4,
+   "ytd": 15.0,
    "listen": [
     "schnaeppchen_2027"
    ],
@@ -10293,15 +10282,15 @@
    "aus": false,
    "hoch52": 88.34,
    "tief52": 69.031,
-   "ma200": 80.607,
-   "p1w": 1.87,
+   "ma200": 80.654,
+   "p1w": 2.47,
    "ab": {
     "l1": 87.0,
     "l2": null,
     "liste": "2027",
     "ziel": 140.0,
-    "keur": 94.069,
-    "abst": 8.13,
+    "keur": 94.463,
+    "abst": 8.58,
     "split": false
    }
   },
@@ -10310,12 +10299,12 @@
    "name": "Schaeffler",
    "wa": null,
    "kurs": 5.64,
-   "tag": 1.81,
+   "tag": 0.0,
    "dd": -50.8,
-   "a90": -6.26,
-   "a200": -22.5,
+   "a90": -5.92,
+   "a200": -22.4,
    "rsi": 61.6,
-   "p3m": -11.9,
+   "p3m": -11.7,
    "ytd": -30.1,
    "listen": [
     "schnaeppchen_2027"
@@ -10324,8 +10313,8 @@
    "aus": false,
    "hoch52": 11.469,
    "tief52": 4.83,
-   "ma200": 7.2761,
-   "p1w": 11.0,
+   "ma200": 7.269,
+   "p1w": 7.02,
    "ab": {
     "l1": 5.1,
     "l2": null,
@@ -10362,8 +10351,8 @@
     "l2": null,
     "liste": "2027",
     "ziel": 50.0,
-    "keur": 19.642,
-    "abst": -6.47,
+    "keur": 19.677,
+    "abst": -6.3,
     "split": false
    }
   },
@@ -10371,14 +10360,14 @@
    "t": "0700.HK",
    "name": "Tencent",
    "wa": null,
-   "kurs": 350.2,
-   "tag": 0.574,
-   "dd": -44.0,
-   "a90": -11.6,
-   "a200": -19.6,
-   "rsi": 46.9,
-   "p3m": -18.9,
-   "ytd": -40.9,
+   "kurs": 352.8,
+   "tag": 1.32,
+   "dd": -43.6,
+   "a90": -10.9,
+   "a200": -19.0,
+   "rsi": 48.7,
+   "p3m": -18.3,
+   "ytd": -40.4,
    "listen": [
     "schnaeppchen_2027"
    ],
@@ -10386,15 +10375,15 @@
    "aus": false,
    "hoch52": 625.71,
    "tief52": 334.4,
-   "ma200": 435.64,
-   "p1w": 1.63,
+   "ma200": 435.65,
+   "p1w": 2.38,
    "ab": {
     "l1": 43.0,
     "l2": null,
     "liste": "2027",
     "ziel": 70.0,
-    "keur": 42.033,
-    "abst": -2.25,
+    "keur": 42.413,
+    "abst": -1.36,
     "split": false
    }
   },
@@ -10402,14 +10391,14 @@
    "t": "1810.HK",
    "name": "Xiaomi",
    "wa": null,
-   "kurs": 23.88,
-   "tag": -0.417,
-   "dd": -40.7,
-   "a90": -9.87,
-   "a200": -14.0,
-   "rsi": 39.5,
-   "p3m": -5.24,
-   "ytd": -39.1,
+   "kurs": 24.12,
+   "tag": 0.584,
+   "dd": -40.1,
+   "a90": -8.98,
+   "a200": -13.1,
+   "rsi": 41.4,
+   "p3m": -4.29,
+   "ytd": -38.5,
    "listen": [
     "schnaeppchen_2027"
    ],
@@ -10417,15 +10406,15 @@
    "aus": false,
    "hoch52": 40.28,
    "tief52": 21.42,
-   "ma200": 27.755,
-   "p1w": -2.37,
+   "ma200": 27.756,
+   "p1w": -1.39,
    "ab": {
     "l1": 3.1,
     "l2": null,
     "liste": "2027",
     "ziel": 6.0,
-    "keur": 2.8662,
-    "abst": -7.54,
+    "keur": 2.8997,
+    "abst": -6.46,
     "split": false
    }
   },
@@ -10567,14 +10556,14 @@
    "t": "6324.T",
    "name": "Harmonic Drive Systems Inc",
    "wa": null,
-   "kurs": 6770.0,
-   "tag": -4.65,
-   "dd": -23.7,
-   "a90": 24.6,
-   "a200": 17.3,
-   "rsi": 65.1,
-   "p3m": 4.96,
-   "ytd": 79.9,
+   "kurs": 6911.0,
+   "tag": -2.66,
+   "dd": -22.1,
+   "a90": 27.2,
+   "a200": 19.7,
+   "rsi": 67.5,
+   "p3m": 7.15,
+   "ytd": 83.6,
    "listen": [
     "google_beobachtungsliste",
     "google_bloch_live"
@@ -10583,8 +10572,8 @@
    "aus": false,
    "hoch52": 8873.3,
    "tief52": 3315.6,
-   "ma200": 5771.8,
-   "p1w": 6.36
+   "ma200": 5772.5,
+   "p1w": 8.58
   },
   {
    "t": "ATEN",
@@ -10634,14 +10623,14 @@
    "t": "PARB.OL",
    "name": "Pareto Bank ASA",
    "wa": null,
-   "kurs": 50.3,
-   "tag": 0.6,
-   "dd": -39.2,
-   "a90": -2.66,
-   "a200": -17.9,
-   "rsi": 62.9,
-   "p3m": -6.85,
-   "ytd": -39.2,
+   "kurs": 50.5,
+   "tag": 0.398,
+   "dd": -39.0,
+   "a90": -2.06,
+   "a200": -17.3,
+   "rsi": 64.1,
+   "p3m": -6.48,
+   "ytd": -39.0,
    "listen": [
     "google_beobachtungsliste",
     "google_bloch_live",
@@ -10651,8 +10640,8 @@
    "aus": false,
    "hoch52": 82.771,
    "tief52": 46.9,
-   "ma200": 61.23,
-   "p1w": 4.68
+   "ma200": 61.1,
+   "p1w": 3.91
   },
   {
    "t": "FIX",
@@ -10793,14 +10782,14 @@
    "t": "BAYN.DE",
    "name": "Bayer AG",
    "wa": null,
-   "kurs": 55.44,
-   "tag": -0.929,
-   "dd": -2.87,
-   "a90": 9.77,
-   "a200": 20.8,
-   "rsi": 55.7,
-   "p3m": 13.4,
-   "ytd": 50.2,
+   "kurs": 55.9,
+   "tag": 0.83,
+   "dd": -2.07,
+   "a90": 10.5,
+   "a200": 21.6,
+   "rsi": 57.8,
+   "p3m": 16.6,
+   "ytd": 51.5,
    "listen": [
     "google_beobachtungsliste"
    ],
@@ -10808,43 +10797,43 @@
    "aus": false,
    "hoch52": 57.08,
    "tief52": 34.1,
-   "ma200": 45.885,
-   "p1w": 1.91
+   "ma200": 45.967,
+   "p1w": 2.38
   },
   {
    "t": "BBZA.DE",
    "name": "BB Biotech",
    "wa": null,
-   "kurs": 65.4,
-   "tag": 95.8,
+   "kurs": 65.7,
+   "tag": 0.459,
    "dd": 0.0,
-   "a90": 93.7,
-   "a200": 95.1,
+   "a90": 92.6,
+   "a200": 95.0,
    "rsi": 100.0,
-   "p3m": 95.8,
-   "ytd": 110.0,
+   "p3m": 96.7,
+   "ytd": 111.0,
    "listen": [
     "google_beobachtungsliste"
    ],
    "gruppe": null,
    "aus": false,
-   "hoch52": 65.4,
+   "hoch52": 65.7,
    "tief52": 31.15,
-   "ma200": 33.526,
-   "p1w": 95.8
+   "ma200": 33.699,
+   "p1w": 96.7
   },
   {
    "t": "0HN3.L",
    "name": "BHP Billiton",
    "wa": null,
-   "kurs": 75.83,
-   "tag": -0.577,
-   "dd": -21.1,
-   "a90": -6.94,
-   "a200": -6.11,
-   "rsi": 52.7,
-   "p3m": -10.4,
-   "ytd": 30.6,
+   "kurs": 75.67,
+   "tag": -0.787,
+   "dd": -21.2,
+   "a90": -7.13,
+   "a200": -6.31,
+   "rsi": 52.0,
+   "p3m": -10.6,
+   "ytd": 30.3,
    "listen": [
     "google_beobachtungsliste"
    ],
@@ -10852,8 +10841,8 @@
    "aus": false,
    "hoch52": 96.07,
    "tief52": 58.015,
-   "ma200": 80.769,
-   "p1w": 0.0792
+   "ma200": 80.768,
+   "p1w": -0.132
   },
   {
    "t": "BILN.L",
@@ -11040,14 +11029,14 @@
    "t": "D05.SI",
    "name": "DBS Group Holdings Ltd",
    "wa": null,
-   "kurs": 61.82,
-   "tag": -0.563,
-   "dd": -20.5,
-   "a90": -12.8,
-   "a200": -7.05,
-   "rsi": 38.2,
-   "p3m": -19.3,
-   "ytd": 15.3,
+   "kurs": 61.92,
+   "tag": -0.402,
+   "dd": -20.4,
+   "a90": -12.6,
+   "a200": -6.9,
+   "rsi": 38.7,
+   "p3m": -19.2,
+   "ytd": 15.5,
    "listen": [
     "google_beobachtungsliste"
    ],
@@ -11055,8 +11044,8 @@
    "aus": false,
    "hoch52": 77.753,
    "tief52": 51.65,
-   "ma200": 66.507,
-   "p1w": 2.18
+   "ma200": 66.508,
+   "p1w": 2.35
   },
   {
    "t": "DECK",
@@ -11129,12 +11118,12 @@
    "name": "Endesa",
    "wa": null,
    "kurs": 44.32,
-   "tag": -0.337,
+   "tag": 0.0,
    "dd": -3.63,
-   "a90": 2.86,
-   "a200": 10.5,
+   "a90": 2.8,
+   "a200": 10.4,
    "rsi": 54.3,
-   "p3m": 6.87,
+   "p3m": 7.21,
    "ytd": 51.2,
    "listen": [
     "google_beobachtungsliste"
@@ -11143,8 +11132,8 @@
    "aus": false,
    "hoch52": 45.99,
    "tief52": 29.13,
-   "ma200": 40.108,
-   "p1w": 2.07
+   "ma200": 40.158,
+   "p1w": 0.911
   },
   {
    "t": "EQIX",
@@ -11305,14 +11294,14 @@
    "t": "FISV",
    "name": "Fiserv",
    "wa": null,
-   "kurs": 50.205,
-   "tag": -1.62,
+   "kurs": 50.21,
+   "tag": -1.61,
    "dd": -28.1,
-   "a90": -3.05,
-   "a200": -6.03,
+   "a90": -3.04,
+   "a200": -6.02,
    "rsi": 43.2,
    "p3m": 10.7,
-   "ytd": -25.3,
+   "ytd": -25.2,
    "listen": [
     "google_beobachtungsliste"
    ],
@@ -11321,7 +11310,7 @@
    "hoch52": 69.85,
    "tief52": 44.36,
    "ma200": 53.426,
-   "p1w": 3.05
+   "p1w": 3.06
   },
   {
    "t": "GWW",
@@ -11527,14 +11516,14 @@
    "t": "J36.SI",
    "name": "Jardine Matheson Holdings",
    "wa": null,
-   "kurs": 62.38,
-   "tag": 1.61,
-   "dd": -21.8,
-   "a90": 6.28,
-   "a200": -0.924,
-   "rsi": 63.6,
-   "p3m": 17.0,
-   "ytd": -5.68,
+   "kurs": 62.09,
+   "tag": 1.14,
+   "dd": -22.2,
+   "a90": 5.79,
+   "a200": -1.38,
+   "rsi": 62.6,
+   "p3m": 16.4,
+   "ytd": -6.12,
    "listen": [
     "google_beobachtungsliste"
    ],
@@ -11542,21 +11531,21 @@
    "aus": false,
    "hoch52": 79.784,
    "tief52": 53.32,
-   "ma200": 62.962,
-   "p1w": 5.85
+   "ma200": 62.96,
+   "p1w": 5.36
   },
   {
    "t": "6861.T",
    "name": "Keyence",
    "wa": null,
-   "kurs": 15580.0,
-   "tag": -0.224,
+   "kurs": 15575.0,
+   "tag": -0.256,
    "dd": -10.8,
-   "a90": 0.71,
-   "a200": 4.61,
-   "rsi": 55.0,
-   "p3m": -1.99,
-   "ytd": 38.7,
+   "a90": 0.678,
+   "a200": 4.58,
+   "rsi": 54.9,
+   "p3m": -2.02,
+   "ytd": 38.6,
    "listen": [
     "google_beobachtungsliste"
    ],
@@ -11565,7 +11554,7 @@
    "hoch52": 17457.0,
    "tief52": 10557.0,
    "ma200": 14894.0,
-   "p1w": 1.86
+   "p1w": 1.83
   },
   {
    "t": "KKR",
@@ -11817,14 +11806,14 @@
    "t": "SDZ.SW",
    "name": "Sandoz",
    "wa": null,
-   "kurs": 83.12,
-   "tag": -1.24,
-   "dd": -4.35,
-   "a90": 8.06,
-   "a200": 16.9,
-   "rsi": 51.1,
-   "p3m": 15.4,
-   "ytd": 45.5,
+   "kurs": 83.1,
+   "tag": -0.0241,
+   "dd": -4.37,
+   "a90": 7.88,
+   "a200": 16.7,
+   "rsi": 51.0,
+   "p3m": 17.3,
+   "ytd": 45.4,
    "listen": [
     "google_beobachtungsliste"
    ],
@@ -11832,8 +11821,8 @@
    "aus": false,
    "hoch52": 86.9,
    "tief52": 56.533,
-   "ma200": 71.109,
-   "p1w": 1.74
+   "ma200": 71.215,
+   "p1w": 1.59
   },
   {
    "t": "SERV",
@@ -12042,14 +12031,14 @@
    "t": "TEN.MI",
    "name": "Tenaris S.A.",
    "wa": null,
-   "kurs": 29.41,
-   "tag": 0.788,
+   "kurs": 29.59,
+   "tag": 0.612,
    "dd": 0.0,
-   "a90": 16.1,
-   "a200": 18.3,
-   "rsi": 70.4,
-   "p3m": 23.9,
-   "ytd": 86.6,
+   "a90": 16.4,
+   "a200": 18.9,
+   "rsi": 71.3,
+   "p3m": 24.4,
+   "ytd": 87.7,
    "listen": [
     "google_beobachtungsliste",
     "google_bloch_live",
@@ -12057,10 +12046,10 @@
    ],
    "gruppe": null,
    "aus": false,
-   "hoch52": 29.41,
+   "hoch52": 29.59,
    "tief52": 16.083,
-   "ma200": 24.855,
-   "p1w": 5.22
+   "ma200": 24.888,
+   "p1w": 4.63
   },
   {
    "t": "TENB",
@@ -12111,23 +12100,23 @@
    "t": "VACN.SW",
    "name": "VAT Group",
    "wa": null,
-   "kurs": 475.8,
-   "tag": -0.606,
-   "dd": -32.9,
-   "a90": -16.5,
-   "a200": -19.4,
-   "rsi": 42.2,
-   "p3m": -30.0,
-   "ytd": 24.8,
+   "kurs": 472.3,
+   "tag": -0.736,
+   "dd": -33.4,
+   "a90": -16.9,
+   "a200": -20.0,
+   "rsi": 40.9,
+   "p3m": -30.6,
+   "ytd": 23.9,
    "listen": [
     "google_beobachtungsliste"
    ],
    "gruppe": null,
    "aus": false,
    "hoch52": 709.6,
-   "tief52": 380.15,
-   "ma200": 590.52,
-   "p1w": -2.1
+   "tief52": 381.24,
+   "ma200": 590.39,
+   "p1w": -2.48
   },
   {
    "t": "VEEV",
@@ -12333,7 +12322,7 @@
   {
    "t": "SMH",
    "name": "Halbleiter",
-   "rel1m": -0.252,
+   "rel1m": -0.214,
    "rel3m": -23.3,
    "a200": -16.0
   },
