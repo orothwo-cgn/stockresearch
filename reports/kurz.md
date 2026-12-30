@@ -1,9 +1,9 @@
-# Kurzfassung 30.12.2026 22:07
+# Kurzfassung 30.12.2026 22:11
 
 **Markt:** Nasdaq 100 -0,7 % (200T -2,8 %), S&P 500 -0,8 % (200T -1,0 %), DAX +0,3 % (200T +5,7 %)
 **Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 44 (Angst, Vorwoche 52), VIX 16,9
 **Zinsen:** US 10 Jahre 5,06 % (90T 5,00 %, 200T 4,71 %, Hoch 12 M 5,31 %), 30 Jahre 5,47 %, Kurve 10J−3M +0,75
-**Depot:** 351.749 € (+1.050 € heute), seit Kauf +67,0 %
+**Depot:** 351.752 € (+1.052 € heute), seit Kauf +67,0 %
 **Schwächste:** Generate Biomedicines -9,2 %, LUMEN TECHNOLOGIES DL -3,9 %, The Trade Desk Inc. -3,8 %, CIRCLE INT.GRP A DL-,0 -3,8 %
 **Stärkste:** SENTINELONE INC.A -,00 +7,8 %, IonQ Inc. +5,9 %, CLOUDFLARE INC. A DL-, +4,9 %, Okta Inc. +4,8 %
 
@@ -41,4 +41,4 @@
 - Schneider Electric: 237,55 €, Zone 228,00 € (+4,2 %)
 - HSBC: 14,58 €, Zone 15,10 € (-3,4 %)
 
-Weitere Hinweise: 3 neu, 322 aktiv. Vollständig: reports/2026-12-30_2207.md
+Weitere Hinweise: 0 neu, 322 aktiv. Vollständig: reports/2026-12-30_2211.md
