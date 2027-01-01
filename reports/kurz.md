@@ -1,9 +1,9 @@
-# Kurzfassung 01.01.2027 23:41
+# Kurzfassung 02.01.2027 00:11
 
 **Markt:** Nasdaq 100 -1,1 % (200T -3,9 %), S&P 500 -0,9 % (200T -1,9 %), DAX +0,3 % (200T +5,7 %)
 **Stimmung:** Crash-Muster Korrektur (45/100), Fear & Greed 41 (Angst, Vorwoche 52), VIX 17,7
 **Zinsen:** US 10 Jahre 5,20 % (90T 5,01 %, 200T 4,72 %, Hoch 12 M 5,31 %), 30 Jahre 5,58 %, Kurve 10J−3M +0,89
-**Depot:** 351.285 € (-1.649 € heute), seit Kauf +66,8 %
+**Depot:** 351.276 € (-1.649 € heute), seit Kauf +66,8 %
 **Schwächste:** IonQ Inc. -4,2 %, Applied Optoelectronic -3,2 %, Honeywell Internationa -2,5 %, Onto Innovation Inc. -2,5 %
 **Stärkste:** Kingsoft Cloud Holding +6,2 %, The Trade Desk Inc. +2,1 %, Trend Micro Inc. +2,1 %, SNOWFLAKE INC. DL-,000 +1,9 %
 
@@ -40,4 +40,4 @@
 - Schneider Electric: 237,75 €, Zone 228,00 € (+4,3 %)
 - HSBC: 14,62 €, Zone 15,10 € (-3,2 %)
 
-Weitere Hinweise: 0 neu, 332 aktiv. Vollständig: reports/2027-01-01_2341.md
+Weitere Hinweise: 0 neu, 332 aktiv. Vollständig: reports/2027-01-02_0011.md
