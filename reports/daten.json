@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027 21:11",
+ "stand": "01.01.2027 21:41",
  "depot": {
   "wert": 351101.83,
   "einstand": 210657.14
@@ -89,11 +89,16 @@
   "rating": "Angst",
   "vorwoche": 52.4,
   "vormonat": 32.5,
-  "stand": "2027-01-01T21:11",
+  "stand": "2027-01-01T21:41",
   "aus_cache": false
  },
  "neu_wichtig": [],
- "neu_weitere": [],
+ "neu_weitere": [
+  "Oracle (ORCL): Dividendenrendite 1,80 % liegt deutlich über dem 5-Jahres-Schnitt von 1,21 %.",
+  "Hermès (RMS.PA): Dividendenrendite 1,51 % liegt deutlich über dem 5-Jahres-Schnitt von 0,68 %.",
+  "Abbott Laboratories (ABT): Dividendenrendite 2,44 % liegt deutlich über dem 5-Jahres-Schnitt von 1,89 %.",
+  "PepsiCo (PEP): Dividendenrendite 4,25 % liegt deutlich über dem 5-Jahres-Schnitt von 3,09 %."
+ ],
  "aktiv": [
   {
    "text": "Nasdaq 100 notiert unter der 200-Tage-Linie (-3,9 %).",
@@ -141,6 +146,10 @@
   },
   {
    "text": "Oracle (ORCL) notiert unter der 90-Tage-Linie (-13,2 %).",
+   "wichtig": false
+  },
+  {
+   "text": "Oracle (ORCL): Dividendenrendite 1,80 % liegt deutlich über dem 5-Jahres-Schnitt von 1,21 %.",
    "wichtig": false
   },
   {
@@ -312,6 +321,10 @@
    "wichtig": false
   },
   {
+   "text": "Hermès (RMS.PA): Dividendenrendite 1,51 % liegt deutlich über dem 5-Jahres-Schnitt von 0,68 %.",
+   "wichtig": false
+  },
+  {
    "text": "Jazz Pharmaceuticals (JAZZ) nähert sich der 200-Tage-Linie: 0,7 % darüber.",
    "wichtig": false
   },
@@ -404,6 +417,10 @@
    "wichtig": false
   },
   {
+   "text": "Abbott Laboratories (ABT): Dividendenrendite 2,44 % liegt deutlich über dem 5-Jahres-Schnitt von 1,89 %.",
+   "wichtig": false
+  },
+  {
    "text": "HSBC (HSBA.L) liegt 23,9 % unter dem 52-Wochen-Hoch (Stufe 15 %).",
    "wichtig": false
   },
@@ -421,6 +438,10 @@
   },
   {
    "text": "PepsiCo (PEP) nähert sich der 200-Tage-Linie: 0,0 % darüber.",
+   "wichtig": false
+  },
+  {
+   "text": "PepsiCo (PEP): Dividendenrendite 4,25 % liegt deutlich über dem 5-Jahres-Schnitt von 3,09 %.",
    "wichtig": false
   },
   {
@@ -1437,7 +1458,15 @@
     186,
     175
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Zyklischer Konsum",
+    "branche": "Internet Retail",
+    "land": "United States",
+    "div": 0.0,
+    "kgv": 21.81,
+    "kgv_fwd": 24.7,
+    "zahlen": "2027-02-04"
+   },
    "depot": {
     "wert": 9980.02,
     "gew": 2.84,
@@ -1483,13 +1512,24 @@
     282,
     251
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Technologie",
+    "branche": "Consumer Electronics",
+    "land": "United States",
+    "div": 0.32,
+    "div5j": 0.46,
+    "kgv": 37.56,
+    "kgv_fwd": 31.91,
+    "zahlen": "2027-01-28",
+    "exdiv": "2026-11-12"
+   },
    "depot": {
     "wert": 1278.75,
     "gew": 0.364,
     "erg": 64.09,
     "stueck": 4.0,
-    "einstand": 779.3
+    "einstand": 779.3,
+    "div_eur": 4.092
    },
    "p1w": -1.49,
    "ab": {
@@ -1529,13 +1569,23 @@
     516,
     467
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Kommunikation",
+    "branche": "Internet Content & Information",
+    "land": "United States",
+    "div": 0.3,
+    "kgv": 23.99,
+    "kgv_fwd": 19.77,
+    "zahlen": "2027-01-27",
+    "exdiv": "2026-12-14"
+   },
    "depot": {
     "wert": 7444.532,
     "gew": 2.12,
     "erg": 35.56,
     "stueck": 11.172,
-    "einstand": 5491.86
+    "einstand": 5491.86,
+    "div_eur": 22.334
    },
    "p1w": -3.71,
    "ab": {
@@ -1575,13 +1625,24 @@
     447,
     398
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Technologie",
+    "branche": "Software - Infrastructure",
+    "land": "United States",
+    "div": 0.86,
+    "div5j": 0.78,
+    "kgv": 23.87,
+    "kgv_fwd": 18.84,
+    "zahlen": "2027-01-27",
+    "exdiv": "2027-02-18"
+   },
    "depot": {
     "wert": 4987.483,
     "gew": 1.42,
     "erg": 24.21,
     "stueck": 11.508,
-    "einstand": 4015.28
+    "einstand": 4015.28,
+    "div_eur": 42.892
    },
    "p1w": -0.63,
    "ab": {
@@ -1618,13 +1679,24 @@
    "hoch52": 246.38,
    "tief52": 94.8,
    "ma200": 146.51,
-   "sd": {},
+   "sd": {
+    "sektor": "Technologie",
+    "branche": "Software - Infrastructure",
+    "land": "United States",
+    "div": 1.8,
+    "div5j": 1.21,
+    "kgv": 18.95,
+    "kgv_fwd": 10.22,
+    "zahlen": "2027-03-11",
+    "exdiv": "2027-01-08"
+   },
    "depot": {
     "wert": 2630.815,
     "gew": 0.749,
     "erg": -25.56,
     "stueck": 25.0,
-    "einstand": 3534.34
+    "einstand": 3534.34,
+    "div_eur": 47.355
    },
    "p1w": -5.75,
    "ab": {
@@ -1665,13 +1737,23 @@
     240,
     223
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Kommunikation",
+    "branche": "Internet Content & Information",
+    "land": "United States",
+    "div": 0.31,
+    "kgv": 14.7,
+    "kgv_fwd": 18.18,
+    "zahlen": "2027-02-03",
+    "exdiv": "2026-12-07"
+   },
    "depot": {
     "wert": 13593.57,
     "gew": 3.87,
     "erg": 75.64,
     "stueck": 51.0,
-    "einstand": 7739.29
+    "einstand": 7739.29,
+    "div_eur": 42.14
    },
    "p1w": -2.82,
    "ab": {
@@ -1711,7 +1793,15 @@
     140,
     130
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Technologie",
+    "branche": "Software - Infrastructure",
+    "land": "United States",
+    "div": 0.0,
+    "kgv": 138.5,
+    "kgv_fwd": 82.05,
+    "zahlen": "2027-02-01"
+   },
    "depot": {
     "wert": 9976.437,
     "gew": 2.84,
@@ -1757,7 +1847,15 @@
     195,
     174
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Technologie",
+    "branche": "Software - Infrastructure",
+    "land": "United States",
+    "div": 0.0,
+    "kgv": 2246.0,
+    "kgv_fwd": 162.4,
+    "zahlen": "2027-03-02"
+   },
    "depot": {
     "wert": 6416.422,
     "gew": 1.83,
@@ -1802,7 +1900,14 @@
     217,
     201
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Technologie",
+    "branche": "Software - Infrastructure",
+    "land": "United States",
+    "div": 0.0,
+    "kgv_fwd": 211.4,
+    "zahlen": "2027-02-09"
+   },
    "depot": {
     "wert": 5834.183,
     "gew": 1.66,
@@ -1838,7 +1943,15 @@
     154,
     142
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Technologie",
+    "branche": "Software - Application",
+    "land": "United States",
+    "div": 0.0,
+    "kgv": 275.0,
+    "kgv_fwd": 62.77,
+    "zahlen": "2027-02-11"
+   },
    "depot": {
     "wert": 951.1591,
     "gew": 0.271,
@@ -1876,7 +1989,15 @@
     107,
     99
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Technologie",
+    "branche": "Software - Infrastructure",
+    "land": "United States",
+    "div": 0.0,
+    "kgv": 69.83,
+    "kgv_fwd": 54.74,
+    "zahlen": "2027-02-04"
+   },
    "depot": {
     "wert": 7694.812,
     "gew": 2.19,
@@ -1921,7 +2042,15 @@
     165,
     153
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Technologie",
+    "branche": "Software - Infrastructure",
+    "land": "United States",
+    "div": 0.0,
+    "kgv": 21.16,
+    "kgv_fwd": 25.45,
+    "zahlen": "2027-02-11"
+   },
    "depot": {
     "wert": 1652.599,
     "gew": 0.471,
@@ -1959,7 +2088,15 @@
     64.5,
     60
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Technologie",
+    "branche": "Software - Application",
+    "land": "United States",
+    "div": 0.0,
+    "kgv": 58.73,
+    "kgv_fwd": 17.06,
+    "zahlen": "2027-01-27"
+   },
    "depot": {
     "wert": 1779.297,
     "gew": 0.507,
@@ -2007,13 +2144,23 @@
     141,
     136
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Technologie",
+    "branche": "Software - Application",
+    "land": "United States",
+    "div": 1.15,
+    "kgv": 13.59,
+    "kgv_fwd": 9.472,
+    "zahlen": "2027-02-24",
+    "exdiv": "2026-12-17"
+   },
    "depot": {
     "wert": 1879.185,
     "gew": 0.535,
     "erg": -17.88,
     "stueck": 13.0,
-    "einstand": 2288.38
+    "einstand": 2288.38,
+    "div_eur": 21.611
    },
    "p1w": -0.826,
    "ab": {
@@ -2052,20 +2199,31 @@
     185,
     170
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Industrie",
+    "branche": "Electrical Equipment & Parts",
+    "land": "United States",
+    "div": 0.16,
+    "div5j": 0.07,
+    "kgv": 35.37,
+    "kgv_fwd": 17.74,
+    "zahlen": "2027-02-10",
+    "exdiv": "2026-11-24"
+   },
    "depot": {
     "wert": 6843.654,
     "gew": 1.95,
     "erg": 52.87,
     "stueck": 41.0,
-    "einstand": 4476.84
+    "einstand": 4476.84,
+    "div_eur": 10.95
    },
    "p1w": -5.8
   },
   {
    "t": "KLAC",
    "name": "KLA",
-   "wa": null,
+   "wa": "USD",
    "kurs": 134.24,
    "tag": -2.22,
    "dd": -55.4,
@@ -2081,6 +2239,8 @@
    ],
    "gruppe": "wartebank",
    "aus": false,
+   "keur": 127.22,
+   "fx": 0.9477,
    "hoch52": 300.91,
    "tief52": 120.88,
    "ma200": 180.86,
@@ -2090,7 +2250,17 @@
     123.5,
     119.6
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Technologie",
+    "branche": "Semiconductor Equipment & Materials",
+    "land": "United States",
+    "div": 0.69,
+    "div5j": 0.77,
+    "kgv": 33.31,
+    "kgv_fwd": 19.04,
+    "zahlen": "2027-01-28",
+    "exdiv": "2026-11-16"
+   },
    "p1w": -4.5,
    "ab": {
     "l1": 110.0,
@@ -2132,7 +2302,15 @@
     168.5,
     163
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Technologie",
+    "branche": "Semiconductor Equipment & Materials",
+    "land": "United States",
+    "div": 0.0,
+    "kgv": 54.11,
+    "kgv_fwd": 12.75,
+    "zahlen": "2027-02-18"
+   },
    "depot": {
     "wert": 155.8872,
     "gew": 0.0444,
@@ -2169,20 +2347,30 @@
     107,
     96
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Technologie",
+    "branche": "Semiconductor Equipment & Materials",
+    "land": "United States",
+    "div": 0.3,
+    "kgv": 39.65,
+    "kgv_fwd": 17.44,
+    "zahlen": "2027-02-25",
+    "exdiv": "2027-02-26"
+   },
    "depot": {
     "wert": 717.969,
     "gew": 0.204,
     "erg": -17.74,
     "stueck": 7.183,
-    "einstand": 872.84
+    "einstand": 872.84,
+    "div_eur": 2.1539
    },
    "p1w": -3.46
   },
   {
    "t": "TER",
    "name": "Teradyne",
-   "wa": null,
+   "wa": "USD",
    "kurs": 215.25,
    "tag": -0.889,
    "dd": -55.5,
@@ -2194,6 +2382,8 @@
    "listen": [],
    "gruppe": "wartebank",
    "aus": false,
+   "keur": 203.99,
+   "fx": 0.9477,
    "hoch52": 483.35,
    "tief52": 193.21,
    "ma200": 338.16,
@@ -2201,13 +2391,23 @@
     287,
     257
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Technologie",
+    "branche": "Semiconductor Equipment & Materials",
+    "land": "United States",
+    "div": 0.24,
+    "div5j": 0.31,
+    "kgv": 24.74,
+    "kgv_fwd": 17.7,
+    "zahlen": "2027-01-27",
+    "exdiv": "2026-11-23"
+   },
    "p1w": -4.92
   },
   {
    "t": "ALAB",
    "name": "Astera Labs",
-   "wa": null,
+   "wa": "USD",
    "kurs": 193.04,
    "tag": -1.02,
    "dd": -60.0,
@@ -2223,6 +2423,8 @@
    ],
    "gruppe": "wartebank",
    "aus": false,
+   "keur": 182.94,
+   "fx": 0.9477,
    "hoch52": 483.02,
    "tief52": 100.27,
    "ma200": 268.77,
@@ -2231,7 +2433,15 @@
     211,
     187
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Technologie",
+    "branche": "Semiconductors",
+    "land": "United States",
+    "div": 0.0,
+    "kgv": 76.3,
+    "kgv_fwd": 26.69,
+    "zahlen": "2027-02-09"
+   },
    "p1w": -8.93
   },
   {
@@ -2262,13 +2472,24 @@
     198,
     170
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Technologie",
+    "branche": "Semiconductors",
+    "land": "United States",
+    "div": 0.15,
+    "div5j": 0.28,
+    "kgv": 97.21,
+    "kgv_fwd": 17.95,
+    "zahlen": "2027-03-04",
+    "exdiv": "2027-01-08"
+   },
    "depot": {
     "wert": 3095.51,
     "gew": 0.882,
     "erg": 133.9,
     "stueck": 21.0,
-    "einstand": 1323.35
+    "einstand": 1323.35,
+    "div_eur": 4.6433
    },
    "p1w": -5.49,
    "ab": {
@@ -2307,13 +2528,24 @@
    "zonen": [
     1250
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Zyklischer Konsum",
+    "branche": "Luxury Goods",
+    "land": "France",
+    "div": 1.51,
+    "div5j": 0.68,
+    "kgv": 28.01,
+    "kgv_fwd": 25.18,
+    "zahlen": "2027-02-12",
+    "exdiv": "2026-04-21"
+   },
    "depot": {
     "wert": 691.0365,
     "gew": 0.197,
     "erg": -28.15,
     "stueck": 0.579,
-    "einstand": 961.83
+    "einstand": 961.83,
+    "div_eur": 10.435
    },
    "p1w": 0.0,
    "ab": {
@@ -2329,7 +2561,7 @@
   {
    "t": "JAZZ",
    "name": "Jazz Pharmaceuticals",
-   "wa": null,
+   "wa": "USD",
    "kurs": 232.42,
    "tag": -0.0516,
    "dd": -11.2,
@@ -2341,6 +2573,8 @@
    "listen": [],
    "gruppe": "beobachtung",
    "aus": false,
+   "keur": 220.26,
+   "fx": 0.9477,
    "hoch52": 261.62,
    "tief52": 160.25,
    "ma200": 230.73,
@@ -2348,7 +2582,15 @@
     160,
     144
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Gesundheit",
+    "branche": "Biotechnology",
+    "land": "Ireland",
+    "div": 0.0,
+    "kgv": 68.76,
+    "kgv_fwd": 8.688,
+    "zahlen": "2027-02-23"
+   },
    "p1w": -2.71
   },
   {
@@ -2371,7 +2613,14 @@
    "hoch52": 21.71,
    "tief52": 7.97,
    "ma200": 12.565,
-   "sd": {},
+   "sd": {
+    "sektor": "Zyklischer Konsum",
+    "branche": "Auto Manufacturers",
+    "land": "China",
+    "div": 0.0,
+    "kgv_fwd": -47.33,
+    "zahlen": "2027-03-18"
+   },
    "depot": {
     "wert": 211.5266,
     "gew": 0.0602,
@@ -2384,7 +2633,7 @@
   {
    "t": "FFIV",
    "name": "F5 Networks",
-   "wa": null,
+   "wa": "USD",
    "kurs": 466.28,
    "tag": 0.0987,
    "dd": -2.82,
@@ -2396,6 +2645,8 @@
    "listen": [],
    "gruppe": "beobachtung",
    "aus": false,
+   "keur": 441.89,
+   "fx": 0.9477,
    "hoch52": 479.83,
    "tief52": 255.26,
    "ma200": 382.98,
@@ -2403,13 +2654,21 @@
     255,
     235
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Technologie",
+    "branche": "Software - Infrastructure",
+    "land": "United States",
+    "div": 0.0,
+    "kgv": 36.26,
+    "kgv_fwd": 24.13,
+    "zahlen": "2027-01-26"
+   },
    "p1w": 4.07
   },
   {
    "t": "BNY",
    "name": "BNY Mellon",
-   "wa": null,
+   "wa": "USD",
    "kurs": 138.68,
    "tag": -1.13,
    "dd": -15.5,
@@ -2421,6 +2680,8 @@
    "listen": [],
    "gruppe": "beobachtung",
    "aus": false,
+   "keur": 131.43,
+   "fx": 0.9477,
    "hoch52": 164.13,
    "tief52": 113.26,
    "ma200": 144.03,
@@ -2428,13 +2689,23 @@
     118,
     109
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Finanzen",
+    "branche": "Banks - Diversified",
+    "land": "United States",
+    "div": 1.67,
+    "div5j": 2.3,
+    "kgv": 15.29,
+    "kgv_fwd": 13.36,
+    "zahlen": "2027-01-15",
+    "exdiv": "2026-10-26"
+   },
    "p1w": -1.84
   },
   {
    "t": "BN",
    "name": "Brookfield Corporation",
-   "wa": null,
+   "wa": "USD",
    "kurs": 41.48,
    "tag": -2.4,
    "dd": -15.1,
@@ -2446,6 +2717,8 @@
    "listen": [],
    "gruppe": "beobachtung",
    "aus": false,
+   "keur": 39.311,
+   "fx": 0.9477,
    "hoch52": 48.831,
    "tief52": 35.888,
    "ma200": 41.703,
@@ -2453,13 +2726,23 @@
     32,
     29.5
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Finanzen",
+    "branche": "Asset Management",
+    "land": "Canada",
+    "div": 0.67,
+    "div5j": 0.74,
+    "kgv": 41.07,
+    "kgv_fwd": 11.49,
+    "zahlen": "2027-02-11",
+    "exdiv": "2026-12-16"
+   },
    "p1w": -1.17
   },
   {
    "t": "FSLR",
    "name": "First Solar",
-   "wa": null,
+   "wa": "USD",
    "kurs": 147.05,
    "tag": 0.348,
    "dd": -53.8,
@@ -2474,6 +2757,8 @@
    ],
    "gruppe": "beobachtung",
    "aus": false,
+   "keur": 139.36,
+   "fx": 0.9477,
    "hoch52": 318.25,
    "tief52": 137.59,
    "ma200": 202.39,
@@ -2481,7 +2766,15 @@
     141,
     130
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Technologie",
+    "branche": "Solar",
+    "land": "United States",
+    "div": 0.0,
+    "kgv": 8.505,
+    "kgv_fwd": 6.365,
+    "zahlen": "2027-02-23"
+   },
    "p1w": -2.43,
    "ab": {
     "l1": 152.0,
@@ -2521,7 +2814,15 @@
     20.5,
     19
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Technologie",
+    "branche": "Solar",
+    "land": "United States",
+    "div": 0.0,
+    "kgv": 31.97,
+    "kgv_fwd": 16.96,
+    "zahlen": "2027-02-02"
+   },
    "depot": {
     "wert": 507.4933,
     "gew": 0.145,
@@ -2543,7 +2844,7 @@
   {
    "t": "SYK",
    "name": "Stryker",
-   "wa": null,
+   "wa": "USD",
    "kurs": 289.61,
    "tag": -0.648,
    "dd": -24.4,
@@ -2555,10 +2856,22 @@
    "listen": [],
    "gruppe": "zurueckgestellt",
    "aus": false,
+   "keur": 274.46,
+   "fx": 0.9477,
    "hoch52": 382.96,
    "tief52": 268.05,
    "ma200": 310.21,
-   "sd": {},
+   "sd": {
+    "sektor": "Gesundheit",
+    "branche": "Medical Devices",
+    "land": "United States",
+    "div": 1.27,
+    "div5j": 1.0,
+    "kgv": 30.84,
+    "kgv_fwd": 17.8,
+    "zahlen": "2027-01-28",
+    "exdiv": "2026-12-31"
+   },
    "p1w": -1.66
   },
   {
@@ -2589,13 +2902,24 @@
     275,
     254
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Technologie",
+    "branche": "Semiconductors",
+    "land": "United States",
+    "div": 0.74,
+    "div5j": 1.2,
+    "kgv": 41.55,
+    "kgv_fwd": 12.57,
+    "zahlen": "2027-03-03",
+    "exdiv": "2026-12-21"
+   },
    "depot": {
     "wert": 366.6177,
     "gew": 0.104,
     "erg": 6.005,
     "stueck": 1.0,
-    "einstand": 345.85
+    "einstand": 345.85,
+    "div_eur": 2.713
    },
    "p1w": -3.2,
    "ab": {
@@ -2632,13 +2956,24 @@
     228,
     210
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Industrie",
+    "branche": "Specialty Industrial Machinery",
+    "land": "France",
+    "div": 1.77,
+    "div5j": 1.72,
+    "kgv": 28.58,
+    "kgv_fwd": 18.86,
+    "zahlen": "2027-02-18",
+    "exdiv": "2026-05-11"
+   },
    "depot": {
     "wert": 475.5,
     "gew": 0.135,
     "erg": -8.61,
     "stueck": 2.0,
-    "einstand": 520.3
+    "einstand": 520.3,
+    "div_eur": 8.4163
    },
    "p1w": 0.806
   },
@@ -2669,13 +3004,24 @@
     328,
     310
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Finanzen",
+    "branche": "Credit Services",
+    "land": "United States",
+    "div": 0.72,
+    "div5j": 0.71,
+    "kgv": 35.25,
+    "kgv_fwd": 25.35,
+    "zahlen": "2027-01-26",
+    "exdiv": "2026-11-10"
+   },
    "depot": {
     "wert": 3038.32,
     "gew": 0.865,
     "erg": 42.59,
     "stueck": 7.383,
-    "einstand": 2130.84
+    "einstand": 2130.84,
+    "div_eur": 21.876
    },
    "p1w": -1.48,
    "ab": {
@@ -2712,13 +3058,24 @@
     237,
     224
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Technologie",
+    "branche": "Software - Application",
+    "land": "United States",
+    "div": 2.39,
+    "div5j": 2.07,
+    "kgv": 28.17,
+    "kgv_fwd": 23.5,
+    "zahlen": "2027-01-27",
+    "exdiv": "2026-12-11"
+   },
    "depot": {
     "wert": 602.2823,
     "gew": 0.172,
     "erg": 32.82,
     "stueck": 2.0,
-    "einstand": 453.45
+    "einstand": 453.45,
+    "div_eur": 14.395
    },
    "p1w": 1.68
   },
@@ -2748,20 +3105,31 @@
     78,
     72
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Gesundheit",
+    "branche": "Medical Devices",
+    "land": "United States",
+    "div": 2.44,
+    "div5j": 1.89,
+    "kgv": 41.05,
+    "kgv_fwd": 18.55,
+    "zahlen": "2027-01-28",
+    "exdiv": "2027-01-15"
+   },
    "depot": {
     "wert": 417.0259,
     "gew": 0.119,
     "erg": 37.38,
     "stueck": 4.0,
-    "einstand": 303.56
+    "einstand": 303.56,
+    "div_eur": 10.175
    },
    "p1w": 3.03
   },
   {
    "t": "SHY",
    "name": "US-Staatsanleihen 1-3 Jahre (iShares SHY)",
-   "wa": null,
+   "wa": "USD",
    "kurs": 80.92,
    "tag": -0.283,
    "dd": -0.386,
@@ -2773,16 +3141,22 @@
    "listen": [],
    "gruppe": "anleihen",
    "aus": false,
+   "keur": 76.688,
+   "fx": 0.9477,
    "hoch52": 81.234,
    "tief52": 79.765,
    "ma200": 80.498,
-   "sd": {},
+   "sd": {
+    "sektor": "ETF / Fonds",
+    "div": 3.6,
+    "kgv": 3678.0
+   },
    "p1w": -0.197
   },
   {
    "t": "IEF",
    "name": "US-Staatsanleihen 7-10 Jahre (iShares IEF)",
-   "wa": null,
+   "wa": "USD",
    "kurs": 89.62,
    "tag": -1.02,
    "dd": -5.09,
@@ -2794,16 +3168,21 @@
    "listen": [],
    "gruppe": "anleihen",
    "aus": false,
+   "keur": 84.933,
+   "fx": 0.9477,
    "hoch52": 94.428,
    "tief52": 87.999,
    "ma200": 91.086,
-   "sd": {},
+   "sd": {
+    "sektor": "ETF / Fonds",
+    "div": 4.06
+   },
    "p1w": -1.25
   },
   {
    "t": "TLT",
    "name": "US-Staatsanleihen 20+ Jahre (iShares TLT)",
-   "wa": null,
+   "wa": "USD",
    "kurs": 77.79,
    "tag": -1.74,
    "dd": -10.6,
@@ -2815,10 +3194,16 @@
    "listen": [],
    "gruppe": "anleihen",
    "aus": false,
+   "keur": 73.722,
+   "fx": 0.9477,
    "hoch52": 87.022,
    "tief52": 76.171,
    "ma200": 81.299,
-   "sd": {},
+   "sd": {
+    "sektor": "ETF / Fonds",
+    "div": 4.8,
+    "kgv_fwd": -3890.0
+   },
    "p1w": -2.63
   },
   {
@@ -2849,13 +3234,24 @@
     13.3,
     11.95
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Finanzen",
+    "branche": "Banks - Diversified",
+    "land": "United Kingdom",
+    "div": 2.53,
+    "div5j": 4.79,
+    "kgv": 10.66,
+    "kgv_fwd": 8.721,
+    "zahlen": "2027-02-23",
+    "exdiv": "2026-11-05"
+   },
    "depot": {
     "wert": 16899.58,
     "gew": 4.81,
     "erg": 129.0,
     "stueck": 1156.0,
-    "einstand": 7379.93
+    "einstand": 7379.93,
+    "div_eur": 427.56
    },
    "p1w": 1.22
   },
@@ -2886,13 +3282,24 @@
     380,
     350
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Finanzen",
+    "branche": "Insurance - Diversified",
+    "land": "Germany",
+    "div": 3.52,
+    "div5j": 4.64,
+    "kgv": 15.94,
+    "kgv_fwd": 14.56,
+    "zahlen": "2027-02-24",
+    "exdiv": "2026-05-08"
+   },
    "depot": {
     "wert": 49612.8,
     "gew": 14.1,
     "erg": 196.2,
     "stueck": 102.0,
-    "einstand": 16747.48
+    "einstand": 16747.48,
+    "div_eur": 1746.4
    },
    "p1w": 4.09,
    "ab": {
@@ -2932,13 +3339,24 @@
     538,
     495
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Finanzen",
+    "branche": "Insurance - Reinsurance",
+    "land": "Germany",
+    "div": 4.0,
+    "div5j": 3.55,
+    "kgv": 11.26,
+    "kgv_fwd": 11.46,
+    "zahlen": "2027-02-25",
+    "exdiv": "2026-04-30"
+   },
    "depot": {
     "wert": 3223.8,
     "gew": 0.918,
     "erg": 24.61,
     "stueck": 5.373,
-    "einstand": 2587.19
+    "einstand": 2587.19,
+    "div_eur": 128.95
    },
    "p1w": 3.27,
    "ab": {
@@ -2975,13 +3393,24 @@
     44.5,
     41.0
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Basiskonsum",
+    "branche": "Tobacco",
+    "land": "United Kingdom",
+    "div": 5.37,
+    "div5j": 6.92,
+    "kgv": 15.69,
+    "kgv_fwd": 11.81,
+    "zahlen": "2027-02-11",
+    "exdiv": "2026-12-24"
+   },
    "depot": {
     "wert": 3239.778,
     "gew": 0.923,
     "erg": 61.45,
     "stueck": 59.0,
-    "einstand": 2006.7
+    "einstand": 2006.7,
+    "div_eur": 173.98
    },
    "p1w": 1.82
   },
@@ -3011,13 +3440,24 @@
     56,
     51
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Basiskonsum",
+    "branche": "Tobacco",
+    "land": "United States",
+    "div": 5.8,
+    "div5j": 7.31,
+    "kgv": 15.8,
+    "kgv_fwd": 12.88,
+    "zahlen": "2027-01-28",
+    "exdiv": "2026-12-28"
+   },
    "depot": {
     "wert": 217.8099,
     "gew": 0.062,
     "erg": 26.33,
     "stueck": 3.0,
-    "einstand": 172.41
+    "einstand": 172.41,
+    "div_eur": 12.633
    },
    "p1w": 1.16
   },
@@ -3047,13 +3487,24 @@
     137,
     126
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Basiskonsum",
+    "branche": "Household & Personal Products",
+    "land": "United States",
+    "div": 2.52,
+    "div5j": 2.51,
+    "kgv": 26.0,
+    "kgv_fwd": 23.21,
+    "zahlen": "2027-01-22",
+    "exdiv": "2026-10-23"
+   },
    "depot": {
     "wert": 2290.42,
     "gew": 0.652,
     "erg": 34.41,
     "stueck": 14.0,
-    "einstand": 1704.06
+    "einstand": 1704.06,
+    "div_eur": 57.719
    },
    "p1w": -1.43,
    "ab": {
@@ -3092,13 +3543,24 @@
     200,
     185
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Zyklischer Konsum",
+    "branche": "Restaurants",
+    "land": "United States",
+    "div": 2.68,
+    "div5j": 2.27,
+    "kgv": 22.83,
+    "kgv_fwd": 21.18,
+    "zahlen": "2027-02-11",
+    "exdiv": "2026-12-01"
+   },
    "depot": {
     "wert": 1175.053,
     "gew": 0.335,
     "erg": 30.44,
     "stueck": 4.297,
-    "einstand": 900.86
+    "einstand": 900.86,
+    "div_eur": 31.491
    },
    "p1w": 1.3,
    "ab": {
@@ -3114,7 +3576,7 @@
   {
    "t": "KO",
    "name": "Coca-Cola",
-   "wa": null,
+   "wa": "USD",
    "kurs": 93.24,
    "tag": -0.924,
    "dd": -5.75,
@@ -3128,6 +3590,8 @@
    ],
    "gruppe": "dividende",
    "aus": false,
+   "keur": 88.364,
+   "fx": 0.9477,
    "hoch52": 98.93,
    "tief52": 65.887,
    "ma200": 85.176,
@@ -3135,7 +3599,17 @@
     69,
     63
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Basiskonsum",
+    "branche": "Beverages - Non-Alcoholic",
+    "land": "United States",
+    "div": 2.27,
+    "div5j": 2.8,
+    "kgv": 27.5,
+    "kgv_fwd": 26.45,
+    "zahlen": "2027-02-09",
+    "exdiv": "2026-12-01"
+   },
    "p1w": -0.374,
    "ab": {
     "l1": 61.0,
@@ -3175,13 +3649,24 @@
     110,
     102
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Basiskonsum",
+    "branche": "Beverages - Non-Alcoholic",
+    "land": "United States",
+    "div": 4.25,
+    "div5j": 3.09,
+    "kgv": 17.52,
+    "kgv_fwd": 16.28,
+    "zahlen": "2027-02-10",
+    "exdiv": "2026-12-04"
+   },
    "depot": {
     "wert": 1187.79,
     "gew": 0.338,
     "erg": 10.55,
     "stueck": 9.0,
-    "einstand": 1074.4
+    "einstand": 1074.4,
+    "div_eur": 50.481
    },
    "p1w": -0.315,
    "ab": {
@@ -3197,7 +3682,7 @@
   {
    "t": "NEE",
    "name": "NextEra Energy",
-   "wa": null,
+   "wa": "USD",
    "kurs": 82.25,
    "tag": -1.05,
    "dd": -14.1,
@@ -3209,6 +3694,8 @@
    "listen": [],
    "gruppe": "dividende",
    "aus": false,
+   "keur": 77.948,
+   "fx": 0.9477,
    "hoch52": 95.74,
    "tief52": 74.939,
    "ma200": 85.012,
@@ -3216,13 +3703,23 @@
     68,
     62
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Versorger",
+    "branche": "Utilities - Regulated Electric",
+    "land": "United States",
+    "div": 3.03,
+    "div5j": 2.55,
+    "kgv": 14.74,
+    "kgv_fwd": 18.82,
+    "zahlen": "2027-01-27",
+    "exdiv": "2026-11-27"
+   },
    "p1w": -1.53
   },
   {
    "t": "BIP",
    "name": "Brookfield Infrastructure",
-   "wa": null,
+   "wa": "USD",
    "kurs": 50.22,
    "tag": -1.36,
    "dd": -1.72,
@@ -3236,6 +3733,8 @@
    ],
    "gruppe": "dividende",
    "aus": false,
+   "keur": 47.593,
+   "fx": 0.9477,
    "hoch52": 51.1,
    "tief52": 31.941,
    "ma200": 38.319,
@@ -3243,7 +3742,17 @@
     30.5,
     28.5
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Versorger",
+    "branche": "Utilities - Diversified",
+    "land": "United States",
+    "div": 3.62,
+    "div5j": 4.51,
+    "kgv": 358.7,
+    "kgv_fwd": 57.04,
+    "zahlen": "2027-01-28",
+    "exdiv": "2026-11-30"
+   },
    "p1w": -0.318
   },
   {
@@ -3275,13 +3784,24 @@
     182,
     163
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Gesundheit",
+    "branche": "Drug Manufacturers - General",
+    "land": "United States",
+    "div": 2.08,
+    "div5j": 2.65,
+    "kgv": 39.01,
+    "kgv_fwd": 22.86,
+    "zahlen": "2027-01-26",
+    "exdiv": "2026-11-24"
+   },
    "depot": {
     "wert": 1218.221,
     "gew": 0.347,
     "erg": 83.65,
     "stueck": 5.0,
-    "einstand": 663.34
+    "einstand": 663.34,
+    "div_eur": 25.339
    },
    "p1w": 0.359,
    "ab": {
@@ -3297,7 +3817,7 @@
   {
    "t": "O",
    "name": "Realty Income",
-   "wa": null,
+   "wa": "USD",
    "kurs": 57.68,
    "tag": -1.63,
    "dd": -10.7,
@@ -3309,6 +3829,8 @@
    "listen": [],
    "gruppe": "dividende",
    "aus": false,
+   "keur": 54.663,
+   "fx": 0.9477,
    "hoch52": 64.589,
    "tief52": 52.609,
    "ma200": 59.171,
@@ -3316,7 +3838,17 @@
     44.8,
     42.1
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Immobilien",
+    "branche": "REIT - Retail",
+    "land": "United States",
+    "div": 5.71,
+    "div5j": 5.12,
+    "kgv": 39.51,
+    "kgv_fwd": 35.63,
+    "zahlen": "2027-02-23",
+    "exdiv": "2026-12-31"
+   },
    "p1w": -1.94
   },
   {
@@ -3343,13 +3875,24 @@
     46,
     44
    ],
-   "sd": {},
+   "sd": {
+    "sektor": "Finanzen",
+    "branche": "Asset Management",
+    "land": "United States",
+    "div": 7.38,
+    "div5j": 6.49,
+    "kgv": 12.4,
+    "kgv_fwd": 15.74,
+    "zahlen": "2027-02-25",
+    "exdiv": "2027-01-08"
+   },
    "depot": {
     "wert": 4159.92,
     "gew": 1.18,
     "erg": 21.4,
     "stueck": 73.0,
-    "einstand": 3426.52
+    "einstand": 3426.52,
+    "div_eur": 307.0
    },
    "p1w": 1.33
   },
@@ -4067,7 +4610,7 @@
    "keur": 52.408,
    "fx": 0.9477,
    "hoch52": 66.628,
-   "tief52": 50.817,
+   "tief52": 50.818,
    "ma200": 58.824,
    "sd": {
     "branche": "Drug Manufacturers - General",
