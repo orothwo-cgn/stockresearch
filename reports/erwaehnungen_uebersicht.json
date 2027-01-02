@@ -1,11 +1,11 @@
 {
  "fenster_tage": 30,
- "videos": 798,
+ "videos": 801,
  "titel": [
   {
    "ticker": "NVDA",
    "name": "Nvidia",
-   "anzahl": 79,
+   "anzahl": 73,
    "kanaele": [
     "Beating Beta",
     "Depot-Duell",
@@ -15,12 +15,12 @@
     "Wir lieben Aktien",
     "aktienlust"
    ],
-   "hauptthema": 50,
+   "hauptthema": 48,
    "tendenzen": {
-    "neutral": 23,
-    "kaufen": 16,
+    "neutral": 19,
+    "kaufen": 15,
     "nachkaufen": 1,
-    "beobachten": 32,
+    "beobachten": 31,
     "halten": 5,
     "meiden": 2
    },
@@ -62,7 +62,7 @@
   {
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "anzahl": 50,
+   "anzahl": 49,
    "kanaele": [
     "Beating Beta",
     "Depot-Duell",
@@ -76,7 +76,7 @@
    "tendenzen": {
     "beobachten": 6,
     "neutral": 3,
-    "kaufen": 35,
+    "kaufen": 34,
     "nachkaufen": 2,
     "halten": 4
    },
@@ -130,14 +130,22 @@
    ],
    "hauptthema": 9,
    "tendenzen": {
+    "neutral": 9,
     "beobachten": 5,
-    "kaufen": 12,
+    "kaufen": 11,
     "halten": 2,
     "verkaufen": 1,
-    "neutral": 8,
     "nachkaufen": 1
    },
    "letzte": [
+    {
+     "datum": "2027-01-02",
+     "kanal": "Investflow",
+     "tendenz": "neutral",
+     "these": "Beispiel für ein leicht verständliches Geschäft, keine Kaufempfehlung.",
+     "kaufzone_oder_ziel": null,
+     "titel": "So würde ich 2027 mit Aktien & ETFs starten (Mein Plan)"
+    },
     {
      "datum": "2026-12-30",
      "kanal": "Wir lieben Aktien",
@@ -161,14 +169,6 @@
      "these": "Aus seiner Sicht glänzend positioniert.",
      "kaufzone_oder_ziel": null,
      "titel": "Angriff auf Kuba, verschärfte Chip-Kontrollen: Ausverkauf zum Jahresende?!"
-    },
-    {
-     "datum": "2026-12-28",
-     "kanal": "Investflow",
-     "tendenz": "halten",
-     "these": "Platz 39: gleichmäßig rund 10 % Dividendenwachstum pro Jahr, Startrendite unter 1 %.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Die 100 besten Dividendenwachstumsaktien (4 sind IMMER Top 10)"
     }
    ]
   },
@@ -241,13 +241,21 @@
    ],
    "hauptthema": 6,
    "tendenzen": {
+    "neutral": 5,
     "halten": 4,
     "kaufen": 6,
     "beobachten": 2,
-    "nachkaufen": 2,
-    "neutral": 5
+    "nachkaufen": 2
    },
    "letzte": [
+    {
+     "datum": "2027-01-02",
+     "kanal": "Investflow",
+     "tendenz": "neutral",
+     "these": "Beispiel für ein leicht verständliches Geschäft, keine Kaufempfehlung.",
+     "kaufzone_oder_ziel": null,
+     "titel": "So würde ich 2027 mit Aktien & ETFs starten (Mein Plan)"
+    },
     {
      "datum": "2026-12-30",
      "kanal": "aktienlust",
@@ -271,14 +279,6 @@
      "these": "Unter den großen Tech-Werten, die gelitten haben und „super interessant“ seien.",
      "kaufzone_oder_ziel": null,
      "titel": "Rückblick und Ausblick auf 2027: Bonitätsprofi Fair Isaac kollabierte um 62%. Jetzt eine Chance?"
-    },
-    {
-     "datum": "2026-12-27",
-     "kanal": "InvestIngenieur",
-     "tendenz": "nachkaufen",
-     "these": "Favorit Platz 1: breit aufgestellt, AWS +39 %, eigene KI-Chips, aber sehr hohe Investitionen; will Position bei kleinem Rücksetzer ausbauen.",
-     "kaufzone_oder_ziel": "JPMorgan-Ziel 365 $ (+33 %)",
-     "titel": "Bis zu 195 % Kurspotenzial! JPMorgans beste Aktien für 2027 enthüllt"
     }
    ]
   },
@@ -551,7 +551,7 @@
   {
    "ticker": "BRK-B",
    "name": "Berkshire Hathaway",
-   "anzahl": 9,
+   "anzahl": 7,
    "kanaele": [
     "Beating Beta",
     "Depot-Duell",
@@ -559,12 +559,11 @@
     "Wir lieben Aktien",
     "aktienlust"
    ],
-   "hauptthema": 4,
+   "hauptthema": 2,
    "tendenzen": {
     "nachkaufen": 1,
     "neutral": 3,
-    "kaufen": 4,
-    "halten": 1
+    "kaufen": 3
    },
    "letzte": [
     {
@@ -604,7 +603,7 @@
   {
    "ticker": "TSM",
    "name": "TSMC",
-   "anzahl": 12,
+   "anzahl": 9,
    "kanaele": [
     "Beating Beta",
     "Investflow",
@@ -612,13 +611,13 @@
     "Wir lieben Aktien",
     "aktienlust"
    ],
-   "hauptthema": 2,
+   "hauptthema": 0,
    "tendenzen": {
     "beobachten": 2,
-    "neutral": 5,
+    "neutral": 3,
     "halten": 1,
     "nachkaufen": 1,
-    "kaufen": 3
+    "kaufen": 2
    },
    "letzte": [
     {
@@ -656,6 +655,59 @@
    ]
   },
   {
+   "ticker": "ALV.DE",
+   "name": "Allianz",
+   "anzahl": 9,
+   "kanaele": [
+    "Depot-Duell",
+    "InvestIngenieur",
+    "Investflow",
+    "Wir lieben Aktien",
+    "aktienlust"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "neutral": 1,
+    "halten": 3,
+    "beobachten": 3,
+    "kaufen": 2
+   },
+   "letzte": [
+    {
+     "datum": "2027-01-02",
+     "kanal": "Investflow",
+     "tendenz": "neutral",
+     "these": "Beispiel für ein leicht verständliches Geschäft, keine Kaufempfehlung.",
+     "kaufzone_oder_ziel": null,
+     "titel": "So würde ich 2027 mit Aktien & ETFs starten (Mein Plan)"
+    },
+    {
+     "datum": "2026-12-30",
+     "kanal": "aktienlust",
+     "tendenz": "halten",
+     "these": "Solider, höher gewichteter Dividendenwert, der mit Kursentwicklung und Dividende auf gut 10 bis 12 % Rendite kommen könne.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Mach 2027 zu deinem Börsenjahr – mit GoldenEye!"
+    },
+    {
+     "datum": "2026-12-28",
+     "kanal": "Depot-Duell",
+     "tendenz": "halten",
+     "these": "Eine der wenigen deutschen Aktien im Depot, unabhängig von Strompreisen und Standort.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Aktien kaufen 2027: Value oder KI? Leber vs. Rappold"
+    },
+    {
+     "datum": "2026-12-22",
+     "kanal": "aktienlust",
+     "tendenz": "beobachten",
+     "these": "Toller Dividendenzahler, aber gerade sehr teuer; der Sprecher hofft auf niedrigere Kurse.",
+     "kaufzone_oder_ziel": null,
+     "titel": "🔥 Top-Tipps 2027 – Darauf setzen die Börsenprofis! Aktien, ETFs und Co."
+    }
+   ]
+  },
+  {
    "ticker": "V",
    "name": "Visa",
    "anzahl": 8,
@@ -668,12 +720,20 @@
    ],
    "hauptthema": 0,
    "tendenzen": {
-    "neutral": 4,
+    "neutral": 5,
     "beobachten": 1,
     "halten": 1,
-    "kaufen": 2
+    "kaufen": 1
    },
    "letzte": [
+    {
+     "datum": "2027-01-02",
+     "kanal": "Investflow",
+     "tendenz": "neutral",
+     "these": "Beispiel für ein leicht verständliches Geschäft, keine Kaufempfehlung.",
+     "kaufzone_oder_ziel": null,
+     "titel": "So würde ich 2027 mit Aktien & ETFs starten (Mein Plan)"
+    },
     {
      "datum": "2026-12-28",
      "kanal": "Investflow",
@@ -697,14 +757,6 @@
      "these": "Toller Dauerläufer, auf aktuellem Niveau nicht interessant.",
      "kaufzone_oder_ziel": null,
      "titel": "Auf DIESE Aktien setzen Börsen-Milliardäre in 2027"
-    },
-    {
-     "datum": "2026-12-20",
-     "kanal": "InvestIngenieur",
-     "tendenz": "neutral",
-     "these": "Netzwerkeffekt, niedrige Quote 24 %, Dividendenwachstum 16 % p. a.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Buy & Hold wie Warren Buffett: 20 Dividenden Aktien für die Ewigkeit!"
     }
    ]
   },
@@ -1034,13 +1086,20 @@
    ],
    "hauptthema": 3,
    "tendenzen": {
+    "neutral": 6,
     "beobachten": 3,
     "kaufen": 2,
-    "halten": 1,
-    "neutral": 5,
-    "meiden": 1
+    "halten": 1
    },
    "letzte": [
+    {
+     "datum": "2027-01-02",
+     "kanal": "Investflow",
+     "tendenz": "neutral",
+     "these": "Beispiel für ein leicht verständliches Geschäft, keine Kaufempfehlung.",
+     "kaufzone_oder_ziel": null,
+     "titel": "So würde ich 2027 mit Aktien & ETFs starten (Mein Plan)"
+    },
     {
      "datum": "2026-12-29",
      "kanal": "Wir lieben Aktien",
@@ -1064,14 +1123,6 @@
      "these": "Platz 2: stärkste Marke, 64 Jahre Dividendensteigerung, Rendite 2,3 %.",
      "kaufzone_oder_ziel": null,
      "titel": "Buy & Hold wie Warren Buffett: 20 Dividenden Aktien für die Ewigkeit!"
-    },
-    {
-     "datum": "2026-12-20",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "halten",
-     "these": "KGV 28, Mittelfeld, aktuell kein interessantes Kaufniveau.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Aktiencrash 2027? Dieses Warnsignal ignorieren alle!"
     }
    ]
   },
@@ -1181,7 +1232,7 @@
   {
    "ticker": "AVGO",
    "name": "Broadcom",
-   "anzahl": 13,
+   "anzahl": 12,
    "kanaele": [
     "Beating Beta",
     "Investflow",
@@ -1190,7 +1241,7 @@
    ],
    "hauptthema": 2,
    "tendenzen": {
-    "beobachten": 5,
+    "beobachten": 4,
     "neutral": 3,
     "kaufen": 5
    },
@@ -1226,57 +1277,6 @@
      "these": "34er KGV, für 2029 aber unter 10 erwartet.",
      "kaufzone_oder_ziel": null,
      "titel": "Bei DIESEN Aktien startet JETZT der Turnaround"
-    }
-   ]
-  },
-  {
-   "ticker": "MA",
-   "name": "Mastercard",
-   "anzahl": 7,
-   "kanaele": [
-    "InvestIngenieur",
-    "Investflow",
-    "Wir lieben Aktien",
-    "aktienlust"
-   ],
-   "hauptthema": 2,
-   "tendenzen": {
-    "neutral": 2,
-    "kaufen": 4,
-    "beobachten": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-28",
-     "kanal": "Investflow",
-     "tendenz": "neutral",
-     "these": "Platz 3, vor Visa: Free Cashflow je Aktie wuchs um fast 20 % pro Jahr, nur 17 % davon ausgeschüttet; Rendite unter 0,6 %.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Die 100 besten Dividendenwachstumsaktien (4 sind IMMER Top 10)"
-    },
-    {
-     "datum": "2026-12-27",
-     "kanal": "InvestIngenieur",
-     "tendenz": "kaufen",
-     "these": "Favorit Platz 3: starker Burggraben, skalierbar, hohe Margen, stabil; JPMorgan zieht sie Visa vor.",
-     "kaufzone_oder_ziel": "JPMorgan-Ziel 755 $ (+10 %)",
-     "titel": "Bis zu 195 % Kurspotenzial! JPMorgans beste Aktien für 2027 enthüllt"
-    },
-    {
-     "datum": "2026-12-23",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Toller Dauerläufer, auf aktuellem Niveau nicht interessant.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Auf DIESE Aktien setzen Börsen-Milliardäre in 2027"
-    },
-    {
-     "datum": "2026-12-19",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "Der Sprecher ist ein großer Fan; Ackman hat um 10 bis 15 % reduziert. Mastercard und Visa dienen im Portfolio dazu, die Volatilität zu senken.",
-     "kaufzone_oder_ziel": null,
-     "titel": "BÖRSEN-MILLIARDÄR kauft diese Aktien für 2027"
     }
    ]
   },
@@ -1329,6 +1329,57 @@
      "these": "Stark gefallen, 4,3 % Dividende, KGV 17; für ihn eine Nachkaufchance.",
      "kaufzone_oder_ziel": null,
      "titel": "Nike, Carnival, Nvidia, SanDisk, Micron: Brutal abgestürzt + günstig. Carnival spurtet nach Covid"
+    }
+   ]
+  },
+  {
+   "ticker": "MA",
+   "name": "Mastercard",
+   "anzahl": 6,
+   "kanaele": [
+    "InvestIngenieur",
+    "Investflow",
+    "Wir lieben Aktien",
+    "aktienlust"
+   ],
+   "hauptthema": 2,
+   "tendenzen": {
+    "neutral": 2,
+    "kaufen": 3,
+    "beobachten": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-28",
+     "kanal": "Investflow",
+     "tendenz": "neutral",
+     "these": "Platz 3, vor Visa: Free Cashflow je Aktie wuchs um fast 20 % pro Jahr, nur 17 % davon ausgeschüttet; Rendite unter 0,6 %.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Die 100 besten Dividendenwachstumsaktien (4 sind IMMER Top 10)"
+    },
+    {
+     "datum": "2026-12-27",
+     "kanal": "InvestIngenieur",
+     "tendenz": "kaufen",
+     "these": "Favorit Platz 3: starker Burggraben, skalierbar, hohe Margen, stabil; JPMorgan zieht sie Visa vor.",
+     "kaufzone_oder_ziel": "JPMorgan-Ziel 755 $ (+10 %)",
+     "titel": "Bis zu 195 % Kurspotenzial! JPMorgans beste Aktien für 2027 enthüllt"
+    },
+    {
+     "datum": "2026-12-23",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Toller Dauerläufer, auf aktuellem Niveau nicht interessant.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Auf DIESE Aktien setzen Börsen-Milliardäre in 2027"
+    },
+    {
+     "datum": "2026-12-19",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "neutral",
+     "these": "Der Sprecher ist ein großer Fan; Ackman hat um 10 bis 15 % reduziert. Mastercard und Visa dienen im Portfolio dazu, die Volatilität zu senken.",
+     "kaufzone_oder_ziel": null,
+     "titel": "BÖRSEN-MILLIARDÄR kauft diese Aktien für 2027"
     }
    ]
   },
@@ -1591,57 +1642,6 @@
    ]
   },
   {
-   "ticker": "ALV.DE",
-   "name": "Allianz",
-   "anzahl": 8,
-   "kanaele": [
-    "Depot-Duell",
-    "InvestIngenieur",
-    "Wir lieben Aktien",
-    "aktienlust"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "halten": 3,
-    "beobachten": 3,
-    "kaufen": 2
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-30",
-     "kanal": "aktienlust",
-     "tendenz": "halten",
-     "these": "Solider, höher gewichteter Dividendenwert, der mit Kursentwicklung und Dividende auf gut 10 bis 12 % Rendite kommen könne.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Mach 2027 zu deinem Börsenjahr – mit GoldenEye!"
-    },
-    {
-     "datum": "2026-12-28",
-     "kanal": "Depot-Duell",
-     "tendenz": "halten",
-     "these": "Eine der wenigen deutschen Aktien im Depot, unabhängig von Strompreisen und Standort.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Aktien kaufen 2027: Value oder KI? Leber vs. Rappold"
-    },
-    {
-     "datum": "2026-12-22",
-     "kanal": "aktienlust",
-     "tendenz": "beobachten",
-     "these": "Toller Dividendenzahler, aber gerade sehr teuer; der Sprecher hofft auf niedrigere Kurse.",
-     "kaufzone_oder_ziel": null,
-     "titel": "🔥 Top-Tipps 2027 – Darauf setzen die Börsenprofis! Aktien, ETFs und Co."
-    },
-    {
-     "datum": "2026-12-20",
-     "kanal": "InvestIngenieur",
-     "tendenz": "beobachten",
-     "these": "Rendite 3,7 %, niedrige Ausschüttungsquote, aber erst 17 Jahre ohne Senkung; Sprecher fand seit Depot-Neustart keinen guten Kaufzeitpunkt.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Buy & Hold wie Warren Buffett: 20 Dividenden Aktien für die Ewigkeit!"
-    }
-   ]
-  },
-  {
    "ticker": "SAP.DE",
    "name": "SAP",
    "anzahl": 7,
@@ -1797,7 +1797,7 @@
   {
    "ticker": "MC.PA",
    "name": "LVMH",
-   "anzahl": 11,
+   "anzahl": 10,
    "kanaele": [
     "Investflow",
     "Wir lieben Aktien",
@@ -1807,7 +1807,7 @@
    "tendenzen": {
     "beobachten": 8,
     "halten": 1,
-    "kaufen": 2
+    "kaufen": 1
    },
    "letzte": [
     {
@@ -1841,57 +1841,6 @@
      "these": "Als Turnaround-Kandidat gefällt sie ihm deutlich besser als Nike (frühere große Korrekturen, bessere Unterstützungszone).",
      "kaufzone_oder_ziel": null,
      "titel": "8 Aktien im Check: Schafft Novo Nordisk den Ausbruch?"
-    }
-   ]
-  },
-  {
-   "ticker": "ASML.AS",
-   "name": "ASML",
-   "anzahl": 16,
-   "kanaele": [
-    "Investflow",
-    "Wir lieben Aktien",
-    "aktienlust"
-   ],
-   "hauptthema": 4,
-   "tendenzen": {
-    "neutral": 4,
-    "beobachten": 6,
-    "halten": 3,
-    "kaufen": 3
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-31",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "Würde er Speicherchips vorziehen, weil der Trend solider und weniger zyklisch ist.",
-     "kaufzone_oder_ziel": null,
-     "titel": "8 Aktien im Check: DIESE MUSST du 2027 kennen!"
-    },
-    {
-     "datum": "2026-12-28",
-     "kanal": "aktienlust",
-     "tendenz": "beobachten",
-     "these": "Technisch spannend, die Unterstützungen halten; die 200-Tage-Linie muss zurückerobert werden.",
-     "kaufzone_oder_ziel": "200-Tage-Linie als Marke",
-     "titel": "Angriff auf Kuba, verschärfte Chip-Kontrollen: Ausverkauf zum Jahresende?!"
-    },
-    {
-     "datum": "2026-12-25",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Schöner Dauerläufer, aber noch nicht tief genug korrigiert.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Bei DIESEN Aktien startet JETZT der Turnaround"
-    },
-    {
-     "datum": "2026-12-22",
-     "kanal": "Investflow",
-     "tendenz": "halten",
-     "these": "EUV-Monopol und Nachfrage über die Kapazität 2027/28 hinaus; dagegen stehen China (laut JP Morgan bis zu 10 % Umsatz 2028 durch den Match Act), wenige Großkunden und ein erwartetes KGV von rund 21.",
-     "kaufzone_oder_ziel": "Nachkauf nur bei größerer Übertreibung nach unten, keine Marke genannt",
-     "titel": "Warum Niemand ASML nachmachen kann - ASML Aktie jetzt kaufen?"
     }
    ]
   },
@@ -1991,6 +1940,57 @@
      "these": "Aufnahme in den Nasdaq 100, Indexkäufe ca. 12,7 Mrd. $; Einzelkauf nicht nötig, da über ETF ohnehin im Depot.",
      "kaufzone_oder_ziel": null,
      "titel": "Diese Aktie kauft dein ETF jetzt - ob du möchtest oder nicht"
+    }
+   ]
+  },
+  {
+   "ticker": "ASML.AS",
+   "name": "ASML",
+   "anzahl": 13,
+   "kanaele": [
+    "Investflow",
+    "Wir lieben Aktien",
+    "aktienlust"
+   ],
+   "hauptthema": 3,
+   "tendenzen": {
+    "neutral": 2,
+    "beobachten": 5,
+    "halten": 3,
+    "kaufen": 3
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-31",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "neutral",
+     "these": "Würde er Speicherchips vorziehen, weil der Trend solider und weniger zyklisch ist.",
+     "kaufzone_oder_ziel": null,
+     "titel": "8 Aktien im Check: DIESE MUSST du 2027 kennen!"
+    },
+    {
+     "datum": "2026-12-28",
+     "kanal": "aktienlust",
+     "tendenz": "beobachten",
+     "these": "Technisch spannend, die Unterstützungen halten; die 200-Tage-Linie muss zurückerobert werden.",
+     "kaufzone_oder_ziel": "200-Tage-Linie als Marke",
+     "titel": "Angriff auf Kuba, verschärfte Chip-Kontrollen: Ausverkauf zum Jahresende?!"
+    },
+    {
+     "datum": "2026-12-25",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Schöner Dauerläufer, aber noch nicht tief genug korrigiert.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Bei DIESEN Aktien startet JETZT der Turnaround"
+    },
+    {
+     "datum": "2026-12-22",
+     "kanal": "Investflow",
+     "tendenz": "halten",
+     "these": "EUV-Monopol und Nachfrage über die Kapazität 2027/28 hinaus; dagegen stehen China (laut JP Morgan bis zu 10 % Umsatz 2028 durch den Match Act), wenige Großkunden und ein erwartetes KGV von rund 21.",
+     "kaufzone_oder_ziel": "Nachkauf nur bei größerer Übertreibung nach unten, keine Marke genannt",
+     "titel": "Warum Niemand ASML nachmachen kann - ASML Aktie jetzt kaufen?"
     }
    ]
   },
@@ -2438,56 +2438,6 @@
    ]
   },
   {
-   "ticker": "VST",
-   "name": "Vistra",
-   "anzahl": 5,
-   "kanaele": [
-    "InvestIngenieur",
-    "Wir lieben Aktien",
-    "aktienlust"
-   ],
-   "hauptthema": 1,
-   "tendenzen": {
-    "neutral": 2,
-    "beobachten": 2,
-    "kaufen": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-27",
-     "kanal": "InvestIngenieur",
-     "tendenz": "neutral",
-     "these": "Strom vor allem aus Gas und Atomkraft.",
-     "kaufzone_oder_ziel": "JPMorgan-Ziel 228 $",
-     "titel": "Bis zu 195 % Kurspotenzial! JPMorgans beste Aktien für 2027 enthüllt"
-    },
-    {
-     "datum": "2026-12-23",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Spekulativ und schlecht einschätzbar; bei Ausbruch sehr positiv.",
-     "kaufzone_oder_ziel": "Ausbruch über 55 $ (so im Untertitel, möglicherweise Hörfehler)",
-     "titel": "Auf DIESE Aktien setzen Börsen-Milliardäre in 2027"
-    },
-    {
-     "datum": "2026-12-21",
-     "kanal": "aktienlust",
-     "tendenz": "kaufen",
-     "these": "Jens' Top-Pick für die Stromversorgung der Rechenzentren, weniger vom Uranpreis abhängig als Constellation.",
-     "kaufzone_oder_ziel": null,
-     "titel": "KI-Trade läuft wieder, aber… – Letzter Livestream in 2026!"
-    },
-    {
-     "datum": "2026-12-13",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Kurz- bis mittelfristig bullisch (KUV 2,2, erwartet 1,9 für 2028, Wachstum gestiegen), langfristig wegen der beispiellosen Rallye schlecht einschätzbar und nicht sein Favorit fürs langfristige Depot. Er würde den ersten Impuls abwarten und den Rücksetzer nach dem Ausbruch kaufen.",
-     "kaufzone_oder_ziel": "Ausbruch über ca. 137 bis 138 USD abwarten, dann Einstieg beim Rücksetzer",
-     "titel": "Peter Thiel kauft DIESE Aktien – weiß er mehr als wir?!"
-    }
-   ]
-  },
-  {
    "ticker": "INTC",
    "name": "Intel",
    "anzahl": 4,
@@ -2534,6 +2484,56 @@
      "these": "Der Sprecher ist als einziger größerer Chipwert in Intel investiert und nennt die Kursverluste der Chipwerte schmerzhaft.",
      "kaufzone_oder_ziel": null,
      "titel": "Was war Warren Buffetts Erfolgsgeheimnis? Nvidia im Sturzflug. Anleger gehen jetzt in Value-Werte"
+    }
+   ]
+  },
+  {
+   "ticker": "VST",
+   "name": "Vistra",
+   "anzahl": 4,
+   "kanaele": [
+    "InvestIngenieur",
+    "Wir lieben Aktien",
+    "aktienlust"
+   ],
+   "hauptthema": 1,
+   "tendenzen": {
+    "neutral": 1,
+    "beobachten": 2,
+    "kaufen": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-27",
+     "kanal": "InvestIngenieur",
+     "tendenz": "neutral",
+     "these": "Strom vor allem aus Gas und Atomkraft.",
+     "kaufzone_oder_ziel": "JPMorgan-Ziel 228 $",
+     "titel": "Bis zu 195 % Kurspotenzial! JPMorgans beste Aktien für 2027 enthüllt"
+    },
+    {
+     "datum": "2026-12-23",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Spekulativ und schlecht einschätzbar; bei Ausbruch sehr positiv.",
+     "kaufzone_oder_ziel": "Ausbruch über 55 $ (so im Untertitel, möglicherweise Hörfehler)",
+     "titel": "Auf DIESE Aktien setzen Börsen-Milliardäre in 2027"
+    },
+    {
+     "datum": "2026-12-21",
+     "kanal": "aktienlust",
+     "tendenz": "kaufen",
+     "these": "Jens' Top-Pick für die Stromversorgung der Rechenzentren, weniger vom Uranpreis abhängig als Constellation.",
+     "kaufzone_oder_ziel": null,
+     "titel": "KI-Trade läuft wieder, aber… – Letzter Livestream in 2026!"
+    },
+    {
+     "datum": "2026-12-13",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Kurz- bis mittelfristig bullisch (KUV 2,2, erwartet 1,9 für 2028, Wachstum gestiegen), langfristig wegen der beispiellosen Rallye schlecht einschätzbar und nicht sein Favorit fürs langfristige Depot. Er würde den ersten Impuls abwarten und den Rücksetzer nach dem Ausbruch kaufen.",
+     "kaufzone_oder_ziel": "Ausbruch über ca. 137 bis 138 USD abwarten, dann Einstieg beim Rücksetzer",
+     "titel": "Peter Thiel kauft DIESE Aktien – weiß er mehr als wir?!"
     }
    ]
   },
@@ -2674,7 +2674,7 @@
   {
    "ticker": "AMD",
    "name": "AMD",
-   "anzahl": 8,
+   "anzahl": 7,
    "kanaele": [
     "Beating Beta",
     "Wir lieben Aktien",
@@ -2682,7 +2682,7 @@
    ],
    "hauptthema": 0,
    "tendenzen": {
-    "neutral": 5,
+    "neutral": 4,
     "beobachten": 2,
     "kaufen": 1
    },
@@ -2920,6 +2920,56 @@
    ]
   },
   {
+   "ticker": "MCD",
+   "name": "McDonald's",
+   "anzahl": 4,
+   "kanaele": [
+    "InvestIngenieur",
+    "Investflow",
+    "aktienlust"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "neutral": 2,
+    "beobachten": 1,
+    "kaufen": 1
+   },
+   "letzte": [
+    {
+     "datum": "2027-01-02",
+     "kanal": "Investflow",
+     "tendenz": "neutral",
+     "these": "Beispiel für ein leicht verständliches Geschäft, keine Kaufempfehlung.",
+     "kaufzone_oder_ziel": null,
+     "titel": "So würde ich 2027 mit Aktien & ETFs starten (Mein Plan)"
+    },
+    {
+     "datum": "2026-12-26",
+     "kanal": "aktienlust",
+     "tendenz": "beobachten",
+     "these": "Konsumwerte haben korrigiert und ziehen wieder an; gute Ausgangslage für 2027.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Börse 2027: Auf diese Aktien setze ich JETZT!"
+    },
+    {
+     "datum": "2026-12-20",
+     "kanal": "InvestIngenieur",
+     "tendenz": "neutral",
+     "these": "Eigentlich Immobilienkonzern, 50 Jahre Steigerung, Rendite 2,7 %.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Buy & Hold wie Warren Buffett: 20 Dividenden Aktien für die Ewigkeit!"
+    },
+    {
+     "datum": "2026-12-11",
+     "kanal": "aktienlust",
+     "tendenz": "kaufen",
+     "these": "Dividendenaktie, die Kinder kennen.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Weihnachtsgeschenke: Hier lohnt es sich zuzugreifen!"
+    }
+   ]
+  },
+  {
    "ticker": "WM",
    "name": "Waste Management",
    "anzahl": 3,
@@ -2999,56 +3049,6 @@
      "these": "Braucht auf dem aktuellen Niveau eine neue Stabilisierung.",
      "kaufzone_oder_ziel": null,
      "titel": "Depot Roast: Was hältst du davon?"
-    }
-   ]
-  },
-  {
-   "ticker": "IREN",
-   "name": "IREN",
-   "anzahl": 8,
-   "kanaele": [
-    "Tim Schäfer",
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 5,
-   "tendenzen": {
-    "beobachten": 4,
-    "meiden": 2,
-    "neutral": 1,
-    "kaufen": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-29",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Neo Cloud mit verfügbarer Rechenleistung, im Vorteil, falls sich die GPU-Mietpreise stabilisieren.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Cathie Wood verkauft NVIDIA – und kauft DIESE Aktien!"
-    },
-    {
-     "datum": "2026-12-25",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "meiden",
-     "these": "Neo Cloud mit hohem Risiko: kurzfristiger Boden mit Verdopplungs- bis Verdreifachungsluft möglich, kommt aber nicht ins Langfristdepot.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Bei DIESEN Aktien startet JETZT der Turnaround"
-    },
-    {
-     "datum": "2026-12-22",
-     "kanal": "Tim Schäfer",
-     "tendenz": "neutral",
-     "these": "Starker Cloud-Umsatzausbau und 20 Mrd. Auftragsbuch, aber hohe Bewertung und 7 Mrd. Schulden; er kann es nicht einschätzen.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Chip-Aktien rutschen ab: Kongress beschließt strikte Export-Regeln. Ich behalte Intel + Sandisk"
-    },
-    {
-     "datum": "2026-12-19",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "kaufen",
-     "these": "Neo-Cloud-Anbieter, profitiert von knapper Rechenkapazität; nach -80 % Bodenbildung in der Unterstützung, laut Sprecher extrem spekulativ.",
-     "kaufzone_oder_ziel": "Bodenbildung vollendet über 17,30 $, Widerstand bei ca. 35 $",
-     "titel": "100% Potenzial bei DIESER Aktie?!"
     }
    ]
   },
@@ -3152,9 +3152,59 @@
    ]
   },
   {
+   "ticker": "IREN",
+   "name": "IREN",
+   "anzahl": 7,
+   "kanaele": [
+    "Tim Schäfer",
+    "Wir lieben Aktien"
+   ],
+   "hauptthema": 4,
+   "tendenzen": {
+    "beobachten": 3,
+    "meiden": 2,
+    "neutral": 1,
+    "kaufen": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-29",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Neo Cloud mit verfügbarer Rechenleistung, im Vorteil, falls sich die GPU-Mietpreise stabilisieren.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Cathie Wood verkauft NVIDIA – und kauft DIESE Aktien!"
+    },
+    {
+     "datum": "2026-12-25",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "meiden",
+     "these": "Neo Cloud mit hohem Risiko: kurzfristiger Boden mit Verdopplungs- bis Verdreifachungsluft möglich, kommt aber nicht ins Langfristdepot.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Bei DIESEN Aktien startet JETZT der Turnaround"
+    },
+    {
+     "datum": "2026-12-22",
+     "kanal": "Tim Schäfer",
+     "tendenz": "neutral",
+     "these": "Starker Cloud-Umsatzausbau und 20 Mrd. Auftragsbuch, aber hohe Bewertung und 7 Mrd. Schulden; er kann es nicht einschätzen.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Chip-Aktien rutschen ab: Kongress beschließt strikte Export-Regeln. Ich behalte Intel + Sandisk"
+    },
+    {
+     "datum": "2026-12-19",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "kaufen",
+     "these": "Neo-Cloud-Anbieter, profitiert von knapper Rechenkapazität; nach -80 % Bodenbildung in der Unterstützung, laut Sprecher extrem spekulativ.",
+     "kaufzone_oder_ziel": "Bodenbildung vollendet über 17,30 $, Widerstand bei ca. 35 $",
+     "titel": "100% Potenzial bei DIESER Aktie?!"
+    }
+   ]
+  },
+  {
    "ticker": "AAPL",
    "name": "Apple",
-   "anzahl": 9,
+   "anzahl": 8,
    "kanaele": [
     "Tim Schäfer",
     "Wir lieben Aktien"
@@ -3163,8 +3213,7 @@
    "tendenzen": {
     "beobachten": 3,
     "halten": 4,
-    "kaufen": 1,
-    "meiden": 1
+    "kaufen": 1
    },
    "letzte": [
     {
@@ -3198,103 +3247,6 @@
      "these": "Der Sprecher findet die Aktie gut.",
      "kaufzone_oder_ziel": null,
      "titel": "Dieses Depot ist NICHT gut diversifiziert"
-    }
-   ]
-  },
-  {
-   "ticker": "WMT",
-   "name": "Walmart",
-   "anzahl": 7,
-   "kanaele": [
-    "InvestIngenieur",
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 3,
-   "tendenzen": {
-    "neutral": 4,
-    "meiden": 2,
-    "beobachten": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-27",
-     "kanal": "InvestIngenieur",
-     "tendenz": "neutral",
-     "these": "Robustes Geschäft, Werbesparte +37 %, aber rund 40-faches erwartetes KGV.",
-     "kaufzone_oder_ziel": "JPMorgan-Ziel 145 $ (ca. +16 %)",
-     "titel": "Bis zu 195 % Kurspotenzial! JPMorgans beste Aktien für 2027 enthüllt"
-    },
-    {
-     "datum": "2026-12-20",
-     "kanal": "InvestIngenieur",
-     "tendenz": "neutral",
-     "these": "Größenvorteil im Einkauf, aber nur 0,8 % Rendite.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Buy & Hold wie Warren Buffett: 20 Dividenden Aktien für die Ewigkeit!"
-    },
-    {
-     "datum": "2026-12-20",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "meiden",
-     "these": "KGV 42 gegenüber historisch 20-30; -30 % oder lange Seitwärtsphase nötig, um Bewertung abzubauen.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Aktiencrash 2027? Dieses Warnsignal ignorieren alle!"
-    },
-    {
-     "datum": "2026-12-19",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "KGV rund 40; Geschäftsmodell gut einschätzbar, aber die Bewertung nach der Rallye ist absurd und eine Korrektur oder Seitwärtsphase möglich.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Ist die NVIDIA-Aktie viel zu günstig?"
-    }
-   ]
-  },
-  {
-   "ticker": "BE",
-   "name": "Bloom Energy",
-   "anzahl": 5,
-   "kanaele": [
-    "Beating Beta",
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 3,
-   "tendenzen": {
-    "beobachten": 2,
-    "kaufen": 3
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-24",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "KI-Energiewert, mittelfristig positiv nach Ausbruch, langfristig schlecht einschätzbar und nicht für sein Depot.",
-     "kaufzone_oder_ziel": "Ausbruch über 235 $",
-     "titel": "8 Aktien im Check: Kursexplosion in 2027?"
-    },
-    {
-     "datum": "2026-12-21",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "kaufen",
-     "these": "Sieht er positiv (Energieversorgung für KI).",
-     "kaufzone_oder_ziel": null,
-     "titel": "Dieses Depot kann sich 2027 verdoppeln?!"
-    },
-    {
-     "datum": "2026-12-17",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "kaufen",
-     "these": "Dauerhafter Profiteur des KI- und Rechenzentrumsthemas (Energie), starker mittelfristiger Aufwärtstrend, gesunde Korrektur, Abwärtstrend gebrochen; sehr spekulativ.",
-     "kaufzone_oder_ziel": "Über 237 $ Rallye in Richtung neuer Allzeithochs erwartet",
-     "titel": "Diese KI-Aktie jetzt kaufen?"
-    },
-    {
-     "datum": "2026-12-09",
-     "kanal": "Beating Beta",
-     "tendenz": "kaufen",
-     "these": "Strom ist ein echter Engpass; Elon Musk setzt laut Sprecher auf die Technologie.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Anlegern ist noch nicht bewusst, welche Chancen es jetzt gibt / Diese Aktien kauft Baki Irmak"
     }
    ]
   },
@@ -3344,6 +3296,55 @@
      "these": "Macht aktuell extrem hohe Gewinne, was das KGV drückt; Gewinne sollen mit nachlassendem CAPEX-Zyklus einbrechen.",
      "kaufzone_oder_ziel": null,
      "titel": "Emerging Markets: Die größte Kaufchance 2026?"
+    }
+   ]
+  },
+  {
+   "ticker": "WMT",
+   "name": "Walmart",
+   "anzahl": 5,
+   "kanaele": [
+    "InvestIngenieur",
+    "Wir lieben Aktien"
+   ],
+   "hauptthema": 3,
+   "tendenzen": {
+    "neutral": 3,
+    "meiden": 1,
+    "beobachten": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-27",
+     "kanal": "InvestIngenieur",
+     "tendenz": "neutral",
+     "these": "Robustes Geschäft, Werbesparte +37 %, aber rund 40-faches erwartetes KGV.",
+     "kaufzone_oder_ziel": "JPMorgan-Ziel 145 $ (ca. +16 %)",
+     "titel": "Bis zu 195 % Kurspotenzial! JPMorgans beste Aktien für 2027 enthüllt"
+    },
+    {
+     "datum": "2026-12-20",
+     "kanal": "InvestIngenieur",
+     "tendenz": "neutral",
+     "these": "Größenvorteil im Einkauf, aber nur 0,8 % Rendite.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Buy & Hold wie Warren Buffett: 20 Dividenden Aktien für die Ewigkeit!"
+    },
+    {
+     "datum": "2026-12-20",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "meiden",
+     "these": "KGV 42 gegenüber historisch 20-30; -30 % oder lange Seitwärtsphase nötig, um Bewertung abzubauen.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Aktiencrash 2027? Dieses Warnsignal ignorieren alle!"
+    },
+    {
+     "datum": "2026-12-19",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "KGV rund 40; Geschäftsmodell gut einschätzbar, aber die Bewertung nach der Rallye ist absurd und eine Korrektur oder Seitwärtsphase möglich.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Ist die NVIDIA-Aktie viel zu günstig?"
     }
    ]
   },
@@ -3495,6 +3496,54 @@
    ]
   },
   {
+   "ticker": "BE",
+   "name": "Bloom Energy",
+   "anzahl": 4,
+   "kanaele": [
+    "Beating Beta",
+    "Wir lieben Aktien"
+   ],
+   "hauptthema": 2,
+   "tendenzen": {
+    "beobachten": 1,
+    "kaufen": 3
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-24",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "KI-Energiewert, mittelfristig positiv nach Ausbruch, langfristig schlecht einschätzbar und nicht für sein Depot.",
+     "kaufzone_oder_ziel": "Ausbruch über 235 $",
+     "titel": "8 Aktien im Check: Kursexplosion in 2027?"
+    },
+    {
+     "datum": "2026-12-21",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "kaufen",
+     "these": "Sieht er positiv (Energieversorgung für KI).",
+     "kaufzone_oder_ziel": null,
+     "titel": "Dieses Depot kann sich 2027 verdoppeln?!"
+    },
+    {
+     "datum": "2026-12-17",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "kaufen",
+     "these": "Dauerhafter Profiteur des KI- und Rechenzentrumsthemas (Energie), starker mittelfristiger Aufwärtstrend, gesunde Korrektur, Abwärtstrend gebrochen; sehr spekulativ.",
+     "kaufzone_oder_ziel": "Über 237 $ Rallye in Richtung neuer Allzeithochs erwartet",
+     "titel": "Diese KI-Aktie jetzt kaufen?"
+    },
+    {
+     "datum": "2026-12-09",
+     "kanal": "Beating Beta",
+     "tendenz": "kaufen",
+     "these": "Strom ist ein echter Engpass; Elon Musk setzt laut Sprecher auf die Technologie.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Anlegern ist noch nicht bewusst, welche Chancen es jetzt gibt / Diese Aktien kauft Baki Irmak"
+    }
+   ]
+  },
+  {
    "ticker": "ICE",
    "name": "Intercontinental Exchange",
    "anzahl": 4,
@@ -3620,6 +3669,47 @@
      "these": "Fünf Jahre kaum Kursplus im Gegensatz zu anderen US-Banken, KBV 1,2, KGV 9 für nächstes Jahr, 2,7 % Dividende; Führungsdebatte um CEO Moynihan könnte Wende bringen.",
      "kaufzone_oder_ziel": null,
      "titel": "Nvidia + Micron sind nach Crash fast Value-Werte! Tesla sagt Fusion mit SpaceX!"
+    }
+   ]
+  },
+  {
+   "ticker": "VOW3.DE",
+   "name": "Volkswagen",
+   "anzahl": 3,
+   "kanaele": [
+    "Investflow",
+    "Wir lieben Aktien"
+   ],
+   "hauptthema": 2,
+   "tendenzen": {
+    "beobachten": 1,
+    "neutral": 1,
+    "meiden": 1
+   },
+   "letzte": [
+    {
+     "datum": "2027-01-02",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Aus der langfristigen Spanne nach unten gefallen; Massengeschäft und Konzernstruktur gefallen ihm weniger, die Bewertung auf Basis erholter Gewinne ist niedriger.",
+     "kaufzone_oder_ziel": "Erstes kleines Umkehrsignal über 70 €",
+     "titel": "Wenn DAS passiert, kaufe ich MASSIV deutsche Automobil-Aktien!"
+    },
+    {
+     "datum": "2026-12-16",
+     "kanal": "Investflow",
+     "tendenz": "neutral",
+     "these": "Platz 51 mit über 8 % Rendite; Gewinne und Margen schrumpfen, Kurs fast 40 % gefallen; Beispiel dafür, dass Punktesysteme das Geschäftsmodell kaum sehen.",
+     "kaufzone_oder_ziel": null,
+     "titel": "100 beliebtesten Dividendenaktien im Ranking (Riesen Überraschung)"
+    },
+    {
+     "datum": "2026-12-14",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "meiden",
+     "these": "-75 % in fünf bis sechs Jahren, kein Boden und keine Unterstützung in Sicht.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Volkswagen -75 %: Droht die Insolvenz?"
     }
    ]
   },
@@ -3927,6 +4017,46 @@
    ]
   },
   {
+   "ticker": "MBG.DE",
+   "name": "Mercedes-Benz",
+   "anzahl": 3,
+   "kanaele": [
+    "Wir lieben Aktien",
+    "aktienlust"
+   ],
+   "hauptthema": 1,
+   "tendenzen": {
+    "beobachten": 2,
+    "kaufen": 1
+   },
+   "letzte": [
+    {
+     "datum": "2027-01-02",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Starke Unterstützungszone, aber noch im Abwärtstrend; er will erst eine längere Stabilisierung oder einen Rücksetzer nach dem Trendbruch sehen.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Wenn DAS passiert, kaufe ich MASSIV deutsche Automobil-Aktien!"
+    },
+    {
+     "datum": "2026-12-28",
+     "kanal": "aktienlust",
+     "tendenz": "kaufen",
+     "these": "Nennt er ausdrücklich einen klaren Kauf.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Angriff auf Kuba, verschärfte Chip-Kontrollen: Ausverkauf zum Jahresende?!"
+    },
+    {
+     "datum": "2026-12-11",
+     "kanal": "aktienlust",
+     "tendenz": "beobachten",
+     "these": "Wie BMW: historisch niedrige Bewertung, Comeback 2027 denkbar.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Weihnachtsgeschenke: Hier lohnt es sich zuzugreifen!"
+    }
+   ]
+  },
+  {
    "ticker": "LUV",
    "name": "Southwest Airlines",
    "anzahl": 3,
@@ -3964,6 +4094,46 @@
      "these": "Boden ausgebildet, seitwärts; mit Momentum Luft nach oben.",
      "kaufzone_oder_ziel": null,
      "titel": "Iran-Krieg vor dem Ende: Das sind die GEWINNER und VERLIERER"
+    }
+   ]
+  },
+  {
+   "ticker": "RACE",
+   "name": "Ferrari",
+   "anzahl": 3,
+   "kanaele": [
+    "Investflow",
+    "Wir lieben Aktien"
+   ],
+   "hauptthema": 1,
+   "tendenzen": {
+    "neutral": 2,
+    "halten": 1
+   },
+   "letzte": [
+    {
+     "datum": "2027-01-02",
+     "kanal": "Investflow",
+     "tendenz": "neutral",
+     "these": "Beispiel für ein leicht verständliches Geschäft, keine Kaufempfehlung.",
+     "kaufzone_oder_ziel": null,
+     "titel": "So würde ich 2027 mit Aktien & ETFs starten (Mein Plan)"
+    },
+    {
+     "datum": "2026-12-28",
+     "kanal": "Investflow",
+     "tendenz": "halten",
+     "these": "Platz 7: 33 % Dividendenwachstum pro Jahr über fünf Jahre, aber Kürzung 2021.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Die 100 besten Dividendenwachstumsaktien (4 sind IMMER Top 10)"
+    },
+    {
+     "datum": "2026-12-25",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "neutral",
+     "these": "Hat sich im Luxussektor gut gehalten und ist deshalb als Turnaround-Kandidat nicht mehr so interessant.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Bei DIESEN Aktien startet JETZT der Turnaround"
     }
    ]
   },
@@ -4126,6 +4296,37 @@
    ]
   },
   {
+   "ticker": "BMW.DE",
+   "name": "BMW",
+   "anzahl": 2,
+   "kanaele": [
+    "Wir lieben Aktien",
+    "aktienlust"
+   ],
+   "hauptthema": 1,
+   "tendenzen": {
+    "beobachten": 2
+   },
+   "letzte": [
+    {
+     "datum": "2027-01-02",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Zweite Wahl: mögliche Bodenbildung an einer langfristigen Unterstützung, eventuell auch als langfristige Cashflow-Aktie; China-Auslieferungen gut 20 % im Minus.",
+     "kaufzone_oder_ziel": "Signal: nachhaltiger Ausbruch über 60 bis 65 €; lieber wäre ihm vorher die tiefere Unterstützung",
+     "titel": "Wenn DAS passiert, kaufe ich MASSIV deutsche Automobil-Aktien!"
+    },
+    {
+     "datum": "2026-12-11",
+     "kanal": "aktienlust",
+     "tendenz": "beobachten",
+     "these": "Bewertung deutscher Premiumhersteller historisch niedrig, Erneuerungsbedarf alter Flotten; zyklisch kaufen, wenn die Stimmung am Boden ist.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Weihnachtsgeschenke: Hier lohnt es sich zuzugreifen!"
+    }
+   ]
+  },
+  {
    "ticker": "DRO.AX",
    "name": "DroneShield",
    "anzahl": 2,
@@ -4186,70 +4387,6 @@
      "these": "Langfristiger Aufwärtstrend gebrochen, Trendstruktur nicht mehr sauber, viele Widerstandszonen mit hohem Volumen darüber; kurzfristig Turnaround, der bei Ausbruch über 92.000 CHF nachhaltig würde, dennoch würde der Sprecher eher andere Aktien ansehen.",
      "kaufzone_oder_ziel": "Ausbruch über 92.000 CHF als Signal für nachhaltigen Turnaround; Unterstützung um 78.000 CHF",
      "titel": "Lindt-Aktie: 50.000€ günstiger als zum Hoch"
-    }
-   ]
-  },
-  {
-   "ticker": "VOW3.DE",
-   "name": "Volkswagen",
-   "anzahl": 2,
-   "kanaele": [
-    "Investflow",
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 1,
-   "tendenzen": {
-    "neutral": 1,
-    "meiden": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-16",
-     "kanal": "Investflow",
-     "tendenz": "neutral",
-     "these": "Platz 51 mit über 8 % Rendite; Gewinne und Margen schrumpfen, Kurs fast 40 % gefallen; Beispiel dafür, dass Punktesysteme das Geschäftsmodell kaum sehen.",
-     "kaufzone_oder_ziel": null,
-     "titel": "100 beliebtesten Dividendenaktien im Ranking (Riesen Überraschung)"
-    },
-    {
-     "datum": "2026-12-14",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "meiden",
-     "these": "-75 % in fünf bis sechs Jahren, kein Boden und keine Unterstützung in Sicht.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Volkswagen -75 %: Droht die Insolvenz?"
-    }
-   ]
-  },
-  {
-   "ticker": "RACE",
-   "name": "Ferrari",
-   "anzahl": 2,
-   "kanaele": [
-    "Investflow",
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 1,
-   "tendenzen": {
-    "halten": 1,
-    "neutral": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-28",
-     "kanal": "Investflow",
-     "tendenz": "halten",
-     "these": "Platz 7: 33 % Dividendenwachstum pro Jahr über fünf Jahre, aber Kürzung 2021.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Die 100 besten Dividendenwachstumsaktien (4 sind IMMER Top 10)"
-    },
-    {
-     "datum": "2026-12-25",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "Hat sich im Luxussektor gut gehalten und ist deshalb als Turnaround-Kandidat nicht mehr so interessant.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Bei DIESEN Aktien startet JETZT der Turnaround"
     }
    ]
   },
@@ -4592,86 +4729,6 @@
    ]
   },
   {
-   "ticker": "JPM",
-   "name": "JPMorgan Chase",
-   "anzahl": 3,
-   "kanaele": [
-    "Tim Schäfer",
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "neutral": 2,
-    "meiden": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-25",
-     "kanal": "Tim Schäfer",
-     "tendenz": "neutral",
-     "these": "Nennt er eine tolle Bank.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Waste Conncetions: Mit einer Müllabfuhr 6.000% einfahren. Ein Stadtrundgang durch New York"
-    },
-    {
-     "datum": "2026-12-23",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "Gefällt ihm unter den Banken deutlich besser als Bank of America.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Auf DIESE Aktien setzen Börsen-Milliardäre in 2027"
-    },
-    {
-     "datum": "2026-12-02",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "meiden",
-     "these": "Nach Einschätzung des Sprechers ist die Aktie zu teuer und für Käufe auf dem Niveau uninteressant; sie soll erst deutlich Luft ablassen.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Michael Burry hält DIESE 10 Aktien für zu teuer"
-    }
-   ]
-  },
-  {
-   "ticker": "QCOM",
-   "name": "Qualcomm",
-   "anzahl": 3,
-   "kanaele": [
-    "Tim Schäfer",
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "neutral": 2,
-    "kaufen": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-23",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "Den Verkauf durch Tepper kann er nachvollziehen.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Auf DIESE Aktien setzen Börsen-Milliardäre in 2027"
-    },
-    {
-     "datum": "2026-12-18",
-     "kanal": "Tim Schäfer",
-     "tendenz": "kaufen",
-     "these": "Dividende 2,2 %, KGV 13, in 5 Jahren wenig Kursgewinn; 'gehört eigentlich ins Depot'.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Nike, Carnival, Nvidia, SanDisk, Micron: Brutal abgestürzt + günstig. Carnival spurtet nach Covid"
-    },
-    {
-     "datum": "2026-12-02",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "Qualcomm erzielt etwa 42 % des Umsatzes in China und fertigt bei TSMC, ist also doppelt abhängig.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Dieser Crash PULVERISIERT dein Depot!"
-    }
-   ]
-  },
-  {
    "ticker": "1211.HK",
    "name": "BYD",
    "anzahl": 3,
@@ -4787,47 +4844,6 @@
      "kanal": "aktienlust",
      "tendenz": "nachkaufen",
      "these": "Lange im Depot, kürzlich aufgestockt; transformiert sich u. a. Richtung Robotik.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Weihnachtsgeschenke: Hier lohnt es sich zuzugreifen!"
-    }
-   ]
-  },
-  {
-   "ticker": "MCD",
-   "name": "McDonald's",
-   "anzahl": 3,
-   "kanaele": [
-    "InvestIngenieur",
-    "aktienlust"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "beobachten": 1,
-    "neutral": 1,
-    "kaufen": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-26",
-     "kanal": "aktienlust",
-     "tendenz": "beobachten",
-     "these": "Konsumwerte haben korrigiert und ziehen wieder an; gute Ausgangslage für 2027.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Börse 2027: Auf diese Aktien setze ich JETZT!"
-    },
-    {
-     "datum": "2026-12-20",
-     "kanal": "InvestIngenieur",
-     "tendenz": "neutral",
-     "these": "Eigentlich Immobilienkonzern, 50 Jahre Steigerung, Rendite 2,7 %.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Buy & Hold wie Warren Buffett: 20 Dividenden Aktien für die Ewigkeit!"
-    },
-    {
-     "datum": "2026-12-11",
-     "kanal": "aktienlust",
-     "tendenz": "kaufen",
-     "these": "Dividendenaktie, die Kinder kennen.",
      "kaufzone_oder_ziel": null,
      "titel": "Weihnachtsgeschenke: Hier lohnt es sich zuzugreifen!"
     }
@@ -4952,70 +4968,6 @@
      "these": "Wie Atlassian aktuell wieder ein Kandidat zum Anpacken.",
      "kaufzone_oder_ziel": null,
      "titel": "KI-Trade läuft wieder, aber… – Letzter Livestream in 2026!"
-    }
-   ]
-  },
-  {
-   "ticker": "CCJ",
-   "name": "Cameco",
-   "anzahl": 2,
-   "kanaele": [
-    "Wir lieben Aktien",
-    "aktienlust"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "kaufen": 1,
-    "neutral": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-11",
-     "kanal": "aktienlust",
-     "tendenz": "kaufen",
-     "these": "Weltmarktführer Uran, Neubau von Kernreaktoren in Frankreich, USA, China; zum Schnäppchenpreis.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Weihnachtsgeschenke: Hier lohnt es sich zuzugreifen!"
-    },
-    {
-     "datum": "2026-12-02",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "Hängt am KI-Trade, keine schlechte Aktie, würde aber nicht in sein eigenes Portfolio kommen, da schlecht einschätzbar.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Depot Roast: Alles auf den KI-Trade?!"
-    }
-   ]
-  },
-  {
-   "ticker": "MS",
-   "name": "Morgan Stanley",
-   "anzahl": 2,
-   "kanaele": [
-    "Investflow",
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "neutral": 1,
-    "meiden": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-28",
-     "kanal": "Investflow",
-     "tendenz": "neutral",
-     "these": "Platz 8: in allen zehn Jahren erhöht, harte Kernkapitalquote knapp 15 %.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Die 100 besten Dividendenwachstumsaktien (4 sind IMMER Top 10)"
-    },
-    {
-     "datum": "2026-12-02",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "meiden",
-     "these": "Nach Einschätzung des Sprechers ist die Aktie zu teuer und für Käufe auf dem Niveau uninteressant; sie soll erst deutlich Luft ablassen.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Michael Burry hält DIESE 10 Aktien für zu teuer"
     }
    ]
   },
@@ -5499,6 +5451,38 @@
    ]
   },
   {
+   "ticker": "QCOM",
+   "name": "Qualcomm",
+   "anzahl": 2,
+   "kanaele": [
+    "Tim Schäfer",
+    "Wir lieben Aktien"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "neutral": 1,
+    "kaufen": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-23",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "neutral",
+     "these": "Den Verkauf durch Tepper kann er nachvollziehen.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Auf DIESE Aktien setzen Börsen-Milliardäre in 2027"
+    },
+    {
+     "datum": "2026-12-18",
+     "kanal": "Tim Schäfer",
+     "tendenz": "kaufen",
+     "these": "Dividende 2,2 %, KGV 13, in 5 Jahren wenig Kursgewinn; 'gehört eigentlich ins Depot'.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Nike, Carnival, Nvidia, SanDisk, Micron: Brutal abgestürzt + günstig. Carnival spurtet nach Covid"
+    }
+   ]
+  },
+  {
    "ticker": "UNP",
    "name": "Union Pacific",
    "anzahl": 2,
@@ -5590,6 +5574,37 @@
      "these": "Deep Value mit einstelligem KGV, fast 30 % unter Buchwert und geschätzt 4 % Dividende, aber Regulierung, Gewerkschaften und Streiks.",
      "kaufzone_oder_ziel": null,
      "titel": "Chip-Aktien rutschen ab: Kongress beschließt strikte Export-Regeln. Ich behalte Intel + Sandisk"
+    }
+   ]
+  },
+  {
+   "ticker": "JPM",
+   "name": "JPMorgan Chase",
+   "anzahl": 2,
+   "kanaele": [
+    "Tim Schäfer",
+    "Wir lieben Aktien"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "neutral": 2
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-25",
+     "kanal": "Tim Schäfer",
+     "tendenz": "neutral",
+     "these": "Nennt er eine tolle Bank.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Waste Conncetions: Mit einer Müllabfuhr 6.000% einfahren. Ein Stadtrundgang durch New York"
+    },
+    {
+     "datum": "2026-12-23",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "neutral",
+     "these": "Gefällt ihm unter den Banken deutlich besser als Bank of America.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Auf DIESE Aktien setzen Börsen-Milliardäre in 2027"
     }
    ]
   },
@@ -5690,15 +5705,61 @@
    ]
   },
   {
+   "ticker": "P911.DE",
+   "name": "Porsche AG",
+   "anzahl": 4,
+   "kanaele": [
+    "Wir lieben Aktien"
+   ],
+   "hauptthema": 4,
+   "tendenzen": {
+    "beobachten": 4
+   },
+   "letzte": [
+    {
+     "datum": "2027-01-02",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Favorit im Video: kein reiner Massenhersteller, Potenzial für höhere Margen, viel Volumen in der Seitwärtsphase; der Ausbruch fehlt noch.",
+     "kaufzone_oder_ziel": "Signal: Ausbruch über 49 bis 51 €",
+     "titel": "Wenn DAS passiert, kaufe ich MASSIV deutsche Automobil-Aktien!"
+    },
+    {
+     "datum": "2026-12-31",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Kein Abwärtsdruck mehr, große Investoren bauen anscheinend Positionen auf; er ist bullisch, der Boden ist aber erst mit dem Ausbruch fertig.",
+     "kaufzone_oder_ziel": "Signal: Ausbruch über 51 €",
+     "titel": "3 TURNAROUNDS für das Jahr 2027"
+    },
+    {
+     "datum": "2026-12-14",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Stabilisierung mit Volumen, interessanter als VW.",
+     "kaufzone_oder_ziel": "Ausbruch über 51 €",
+     "titel": "Volkswagen -75 %: Droht die Insolvenz?"
+    },
+    {
+     "datum": "2026-12-09",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Bilderbuch-Bodenbildung mit großem Volumen; Trendwende bei Ausbruch über das Hoch bei 51 Euro, derzeit spricht kaum jemand über die Aktie.",
+     "kaufzone_oder_ziel": "Trendwende bei Ausbruch über 51 €",
+     "titel": "Porsche-Aktie: Diese Chance solltest du kennen"
+    }
+   ]
+  },
+  {
    "ticker": "COST",
    "name": "Costco",
-   "anzahl": 6,
+   "anzahl": 5,
    "kanaele": [
     "Wir lieben Aktien"
    ],
    "hauptthema": 3,
    "tendenzen": {
-    "meiden": 2,
+    "meiden": 1,
     "beobachten": 2,
     "neutral": 2
    },
@@ -5734,44 +5795,6 @@
      "these": "Ehrlicherweise echt teuer.",
      "kaufzone_oder_ziel": null,
      "titel": "Costco ist mehr wert als zwei Netflix?!"
-    }
-   ]
-  },
-  {
-   "ticker": "P911.DE",
-   "name": "Porsche AG",
-   "anzahl": 3,
-   "kanaele": [
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 3,
-   "tendenzen": {
-    "beobachten": 3
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-31",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Kein Abwärtsdruck mehr, große Investoren bauen anscheinend Positionen auf; er ist bullisch, der Boden ist aber erst mit dem Ausbruch fertig.",
-     "kaufzone_oder_ziel": "Signal: Ausbruch über 51 €",
-     "titel": "3 TURNAROUNDS für das Jahr 2027"
-    },
-    {
-     "datum": "2026-12-14",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Stabilisierung mit Volumen, interessanter als VW.",
-     "kaufzone_oder_ziel": "Ausbruch über 51 €",
-     "titel": "Volkswagen -75 %: Droht die Insolvenz?"
-    },
-    {
-     "datum": "2026-12-09",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Bilderbuch-Bodenbildung mit großem Volumen; Trendwende bei Ausbruch über das Hoch bei 51 Euro, derzeit spricht kaum jemand über die Aktie.",
-     "kaufzone_oder_ziel": "Trendwende bei Ausbruch über 51 €",
-     "titel": "Porsche-Aktie: Diese Chance solltest du kennen"
     }
    ]
   },
@@ -6027,7 +6050,7 @@
   {
    "ticker": "BESI.AS",
    "name": "BE Semiconductor",
-   "anzahl": 11,
+   "anzahl": 10,
    "kanaele": [
     "Wir lieben Aktien"
    ],
@@ -6035,7 +6058,7 @@
    "tendenzen": {
     "neutral": 2,
     "beobachten": 7,
-    "kaufen": 2
+    "kaufen": 1
    },
    "letzte": [
     {
@@ -7309,28 +7332,6 @@
    ]
   },
   {
-   "ticker": "CPR.MI",
-   "name": "Campari",
-   "anzahl": 1,
-   "kanaele": [
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 1,
-   "tendenzen": {
-    "beobachten": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-31",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "beobachten",
-     "these": "Nach starkem Abverkauf der Alkoholbranche große Bodenbildung, die er als vollendet ansieht; bullisch.",
-     "kaufzone_oder_ziel": "Rallye Richtung 9 € möglich",
-     "titel": "3 TURNAROUNDS für das Jahr 2027"
-    }
-   ]
-  },
-  {
    "ticker": "ETN",
    "name": "Eaton",
    "anzahl": 1,
@@ -7415,6 +7416,50 @@
      "these": "Kein solider Dauerläufer, für einen Turnaround-Einstieg zu spät; starke Widerstandszone, er erwartet erst einen Rücksetzer.",
      "kaufzone_oder_ziel": null,
      "titel": "8 Aktien im Check: DIESE MUSST du 2027 kennen!"
+    }
+   ]
+  },
+  {
+   "ticker": "CPR.MI",
+   "name": "Campari",
+   "anzahl": 1,
+   "kanaele": [
+    "Wir lieben Aktien"
+   ],
+   "hauptthema": 1,
+   "tendenzen": {
+    "beobachten": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-31",
+     "kanal": "Wir lieben Aktien",
+     "tendenz": "beobachten",
+     "these": "Nach starkem Abverkauf der Alkoholbranche große Bodenbildung, die er als vollendet ansieht; bullisch.",
+     "kaufzone_oder_ziel": "Rallye Richtung 9 € möglich",
+     "titel": "3 TURNAROUNDS für das Jahr 2027"
+    }
+   ]
+  },
+  {
+   "ticker": null,
+   "name": "Welt-ETF",
+   "anzahl": 1,
+   "kanaele": [
+    "Investflow"
+   ],
+   "hauptthema": 1,
+   "tendenzen": {
+    "kaufen": 1
+   },
+   "letzte": [
+    {
+     "datum": "2027-01-02",
+     "kanal": "Investflow",
+     "tendenz": "kaufen",
+     "these": "Kern des Depots mit mindestens 50 %, weil kaum ein aktiver Fonds den Vergleichsindex schlägt und der MSCI World seit 1975 über 15 Jahre nie im Minus lag.",
+     "kaufzone_oder_ziel": null,
+     "titel": "So würde ich 2027 mit Aktien & ETFs starten (Mein Plan)"
     }
    ]
   },
@@ -7845,37 +7890,6 @@
    ]
   },
   {
-   "ticker": "MBG.DE",
-   "name": "Mercedes-Benz Group",
-   "anzahl": 2,
-   "kanaele": [
-    "aktienlust"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "kaufen": 1,
-    "beobachten": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-28",
-     "kanal": "aktienlust",
-     "tendenz": "kaufen",
-     "these": "Nennt er ausdrücklich einen klaren Kauf.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Angriff auf Kuba, verschärfte Chip-Kontrollen: Ausverkauf zum Jahresende?!"
-    },
-    {
-     "datum": "2026-12-11",
-     "kanal": "aktienlust",
-     "tendenz": "beobachten",
-     "these": "Wie BMW: historisch niedrige Bewertung, Comeback 2027 denkbar.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Weihnachtsgeschenke: Hier lohnt es sich zuzugreifen!"
-    }
-   ]
-  },
-  {
    "ticker": "XOM",
    "name": "ExxonMobil",
    "anzahl": 2,
@@ -8241,72 +8255,6 @@
      "these": "Beispiel für einen langfristig gut einschätzbaren Gesundheitswert, bei dem man weiß, was man in der Korrektur vor sich hat.",
      "kaufzone_oder_ziel": null,
      "titel": "Cathie Wood verkauft NVIDIA – und kauft DIESE Aktien!"
-    }
-   ]
-  },
-  {
-   "ticker": "NDX1.DE",
-   "name": "Nordex",
-   "anzahl": 1,
-   "kanaele": [
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "neutral": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-02",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "Passt als einzige nicht ins KI-Muster des Depots.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Depot Roast: Alles auf den KI-Trade?!"
-    }
-   ]
-  },
-  {
-   "ticker": "GE",
-   "name": "GE Aerospace",
-   "anzahl": 1,
-   "kanaele": [
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "neutral": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-02",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "Burry setzt auf fallende Kurse; der Sprecher sieht bei den hinteren Titeln Diskussionsspielraum.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Michael Burry hält DIESE 10 Aktien für zu teuer"
-    }
-   ]
-  },
-  {
-   "ticker": "LMT",
-   "name": "Lockheed Martin",
-   "anzahl": 1,
-   "kanaele": [
-    "Wir lieben Aktien"
-   ],
-   "hauptthema": 0,
-   "tendenzen": {
-    "neutral": 1
-   },
-   "letzte": [
-    {
-     "datum": "2026-12-02",
-     "kanal": "Wir lieben Aktien",
-     "tendenz": "neutral",
-     "these": "Beim Ukrainekrieg zählte Lockheed Martin als Rüstungswert zu den Profiteuren; als Parallele nennt der Sprecher Rüstungskonzerne auch bei einer Taiwan-Eskalation.",
-     "kaufzone_oder_ziel": null,
-     "titel": "Dieser Crash PULVERISIERT dein Depot!"
     }
    ]
   },
@@ -9587,22 +9535,22 @@
    ]
   },
   {
-   "ticker": "BMW.DE",
-   "name": "BMW",
+   "ticker": "CCJ",
+   "name": "Cameco",
    "anzahl": 1,
    "kanaele": [
     "aktienlust"
    ],
    "hauptthema": 0,
    "tendenzen": {
-    "beobachten": 1
+    "kaufen": 1
    },
    "letzte": [
     {
      "datum": "2026-12-11",
      "kanal": "aktienlust",
-     "tendenz": "beobachten",
-     "these": "Bewertung deutscher Premiumhersteller historisch niedrig, Erneuerungsbedarf alter Flotten; zyklisch kaufen, wenn die Stimmung am Boden ist.",
+     "tendenz": "kaufen",
+     "these": "Weltmarktführer Uran, Neubau von Kernreaktoren in Frankreich, USA, China; zum Schnäppchenpreis.",
      "kaufzone_oder_ziel": null,
      "titel": "Weihnachtsgeschenke: Hier lohnt es sich zuzugreifen!"
     }
@@ -12865,6 +12813,28 @@
    ]
   },
   {
+   "ticker": "MS",
+   "name": "Morgan Stanley",
+   "anzahl": 1,
+   "kanaele": [
+    "Investflow"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "neutral": 1
+   },
+   "letzte": [
+    {
+     "datum": "2026-12-28",
+     "kanal": "Investflow",
+     "tendenz": "neutral",
+     "these": "Platz 8: in allen zehn Jahren erhöht, harte Kernkapitalquote knapp 15 %.",
+     "kaufzone_oder_ziel": null,
+     "titel": "Die 100 besten Dividendenwachstumsaktien (4 sind IMMER Top 10)"
+    }
+   ]
+  },
+  {
    "ticker": "MSCI",
    "name": "MSCI",
    "anzahl": 1,
@@ -13257,6 +13227,28 @@
      "these": "Historische Ausnahme: Absturz u. a. wegen Klagen bei weiterlaufendem Geschäft, danach deutlich besser als Honeywell.",
      "kaufzone_oder_ziel": null,
      "titel": "Warum Turnaround-Aktien fast immer zur Falle werden!"
+    }
+   ]
+  },
+  {
+   "ticker": "ADS.DE",
+   "name": "Adidas",
+   "anzahl": 1,
+   "kanaele": [
+    "Investflow"
+   ],
+   "hauptthema": 0,
+   "tendenzen": {
+    "neutral": 1
+   },
+   "letzte": [
+    {
+     "datum": "2027-01-02",
+     "kanal": "Investflow",
+     "tendenz": "neutral",
+     "these": "Beispiel für ein leicht verständliches Geschäft, keine Kaufempfehlung.",
+     "kaufzone_oder_ziel": null,
+     "titel": "So würde ich 2027 mit Aktien & ETFs starten (Mein Plan)"
     }
    ]
   }
